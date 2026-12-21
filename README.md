@@ -30,21 +30,29 @@
 
 ### 1. 命令行快速查询（`curl` + `jq`）
 
-获取最新一季的周播追番表（按星期与时刻排序，输出中文名、播出时间与平台）：
+获取最新一季的周播追番表（按星期与时刻排序，输出中文名、播出时间与平台）。
+
+说明：较新的季度（如 `2026-10`）使用结构化的 `air.weekday` / `air.time`；部分早期季度与尚未生成周历的未来季度（如 `2027-01`）只有详表原文 `air.raw`（例如 `1/8周五深夜`），下面的 `jq` 会同时兼容两种来源。
 
 ```bash
 BASE="https://cdn.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data"
 
-# 从 index.json 取最新季度路径
-LATEST=$(curl -s "$BASE/index.json" | jq -r '.endpoints.seasons[-1].path')
+LATEST=$(curl -fsS --retry 3 --retry-all-errors -m 30 "$BASE/index.json" \
+  | jq -r '.endpoints.seasons[-1].path')
 
-# 列出该季有固定周播时刻的新番
-curl -s "$BASE/$LATEST" | jq -r '
+curl -fsS --retry 3 --retry-all-errors -m 30 "$BASE/$LATEST" | jq -r '
+  def wdn:   {"一":1,"二":2,"三":3,"四":4,"五":5,"六":6,"日":7};
+  def slotn: {"早间":0,"上午":1,"午间":2,"中午":2,"下午":3,"晚间":4,"深夜":5};
   .items
-  | map(select(.air.weekday != null))
-  | sort_by(.air.weekday, .air.time // "99:99")
+  | map(. + {
+      wd: (.air.weekday // ((.air.raw // "") | capture("周(?<c>[一二三四五六日])")? | wdn[.c])),
+      tm: (.air.time // ((.air.raw // "") | capture("(?<s>早间|上午|午间|中午|下午|晚间|深夜)")? |
+.s))
+    })
+  | map(select(.wd != null))
+  | sort_by(.wd, (if .tm then (slotn[.tm] // 9) else 9 end))
   | .[]
-  | "周\(.air.weekday) \(.air.time // "--:--") | \(.title) [\((.streams // []) | map(.platform) | unique | join(","))]"
+  | "周\(.wd) \(.tm // "--") | \(.title)"
 '
 ```
 
