@@ -10,8 +10,12 @@
 
 无需部署后端，直接通过 CDN 或 GitHub Raw 拉取 `data/` 下的 JSON 文件（自带 gzip/brotli 压缩，单季文件传输约 20 KB）：
 
-- **jsDelivr（推荐）**：`https://cdn.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data`
+- **自建 CDN（推荐）**：`https://raw.github.gumi.dev/ACGMN-I-Project/yuc-wiki-data/main/data`
+- **jsDelivr**：`https://cdn.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data`
+- **jsDelivr 备用镜像**：`https://gcore.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data`
 - **GitHub Raw**：`https://raw.githubusercontent.com/ACGMN-I-Project/yuc-wiki-data/main/data`
+
+> 注意：`BASE` 应指向 `data/` 目录本身，**不要**把 `index.json` 拼进 `BASE`。`cdn.jsdelivr.net` 在部分网络下可能偶发超时或连接重置，命令行请求建议优先使用 `raw.github.gumi.dev`，或带重试参数 / 改用 `gcore.jsdelivr.net`。
 
 ### 端点总览
 
@@ -35,25 +39,37 @@
 说明：较新的季度（如 `2026-10`）使用结构化的 `air.weekday` / `air.time`；部分早期季度与尚未生成周历的未来季度（如 `2027-01`）只有详表原文 `air.raw`（例如 `1/8周五深夜`），下面的 `jq` 会同时兼容两种来源。
 
 ```bash
-BASE="https://cdn.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data"
+BASE="https://raw.github.gumi.dev/ACGMN-I-Project/yuc-wiki-data/main/data"
 
+# 从 index.json 取最新季度路径
 LATEST=$(curl -fsS --retry 3 --retry-all-errors -m 30 "$BASE/index.json" \
   | jq -r '.endpoints.seasons[-1].path')
 
+# 列出该季可解析出星期的新番
 curl -fsS --retry 3 --retry-all-errors -m 30 "$BASE/$LATEST" | jq -r '
   def wdn:   {"一":1,"二":2,"三":3,"四":4,"五":5,"六":6,"日":7};
   def slotn: {"早间":0,"上午":1,"午间":2,"中午":2,"下午":3,"晚间":4,"深夜":5};
   .items
   | map(. + {
       wd: (.air.weekday // ((.air.raw // "") | capture("周(?<c>[一二三四五六日])")? | wdn[.c])),
-      tm: (.air.time // ((.air.raw // "") | capture("(?<s>早间|上午|午间|中午|下午|晚间|深夜)")? |
-.s))
+      tm: (.air.time // ((.air.raw // "") | capture("(?<s>早间|上午|午间|中午|下午|晚间|深夜)")? | .s))
     })
   | map(select(.wd != null))
-  | sort_by(.wd, (if .tm then (slotn[.tm] // 9) else 9 end))
+  | sort_by(.wd, (if .tm then (slotn[.tm] // 9) else 9 end), .tm)
   | .[]
   | "周\(.wd) \(.tm // "--") | \(.title)"
+    + ((.streams // []) | map(.platform) | unique
+       | if length > 0 then " [\(join(","))]" else "" end)
 '
+```
+
+备用入口：
+
+```bash
+# jsDelivr
+BASE="https://cdn.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data"
+# 或 jsDelivr 备用镜像
+BASE="https://gcore.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data"
 ```
 
 ### 2. 前端 / TypeScript（检索 + 按需加载详情）
@@ -61,7 +77,7 @@ curl -fsS --retry 3 --retry-all-errors -m 30 "$BASE/$LATEST" | jq -r '
 先拉取 `catalog.json` 在客户端过滤，用户点击某部作品时再按 `item.src` 请求对应的详细文件：
 
 ```ts
-const BASE = "https://cdn.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data";
+const BASE = "https://raw.github.gumi.dev/ACGMN-I-Project/yuc-wiki-data/main/data";
 
 // 1) 加载全局轻量目录并按关键字/标签搜索
 const catalog: CatalogDoc = await fetch(`${BASE}/catalog.json`).then((r) => r.json());
@@ -97,7 +113,7 @@ if (hits[0]) {
 ```python
 import requests
 
-BASE = "https://cdn.jsdelivr.net/gh/ACGMN-I-Project/yuc-wiki-data@main/data"
+BASE = "https://raw.github.gumi.dev/ACGMN-I-Project/yuc-wiki-data/main/data"
 movies = requests.get(f"{BASE}/movies.json", timeout=15).json()["items"]
 
 ranked = sorted(
