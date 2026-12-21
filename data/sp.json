@@ -1,0 +1,3313 @@
+{
+  "v": 4,
+  "type": "sp",
+  "source_url": "https://yuc.wiki/sp/",
+  "updated_at": "2026-12-05T16:13:26Z",
+  "built_at": "2026-12-21T15:36:27Z",
+  "count": 367,
+  "items": [
+    {
+      "id": "sp:1626b774",
+      "title": "药屋少女的呢喃 剧场版 亡妃的秘宝",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7a0f7e43e2187830e915d56b89546520512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-12-11",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:23a3d2d6",
+      "title": "业物语 火怜逢我",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/809ca38a11d5b9ef17d9763e8e95725a512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2026-12-31",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:145c6420",
+      "title": "GROTESQQQUE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2e6c2208cd184d8f72a806f394897f92512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-11-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:f400d340",
+      "title": "魔法公主明琪桃子 向着憧憬之梦 真心的二重奏",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/75865b08e8c492992f36666e2a535e9e512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2026-11-13",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:4cb12366",
+      "title": "乐园追放 心灵的共鸣",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f3fea5a560fad42e354d13bd8268239b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-11-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:39be026a",
+      "title": "继承风之人 剧场先行版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d2c39bcb68a6abd8961bf8af80479e93512995925.jpg",
+      "category": "sp",
+      "format": "剧场先行",
+      "date": "2026-11-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:617b6b04",
+      "title": "装甲骑兵 灰色的魔女#1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bf0972aef1f4764e58244c85ea43cffe512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-11-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:78fcc45b",
+      "title": "魔法使之夜",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/48453f6025cf5daa29afb2ce0f3a2de0512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-11-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a736d536",
+      "title": "章鱼哔的原罪 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/aadc7f7acae85d1088796a024f81cc12512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-11-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:aabe2022",
+      "title": "卡片战斗先导者 Divinez 命运星战篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bb6258204f2e3ccd642624c7e3d26fb4512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2026-10-02",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:29cad554",
+      "title": "决斗大师LOST 断罪的少年",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f1b20721ebc84c0d511739b54e5a9989512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2026-10-09",
+      "date_note": "起放送"
+    },
+    {
+      "id": "sp:e2e87c74",
+      "title": "致身处比任何地方 都更遥远的你",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f1ce78696ed6f8648e6fa668f12d2435512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-10-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:16c55a78",
+      "title": "少女与战车 最终章#5",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/21dc341e2da5c80c37ceac58e1bfb221512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2026-10-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:cddb262a",
+      "title": "青春猪头少年 不会梦到亲爱好朋友",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d841ecfec6ae538c3be75d234d2d30bb512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-10-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b8e6acd5",
+      "title": "BanG Dream! Ave Mujica prima aurora",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fa6a69d6110c72134c7714c36ee2d3f5512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-10-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e7fa3113",
+      "title": "来自深渊 新剧场版 #1 觉醒的神秘",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8f3472b3e4a6a40368547ea57a7d2c0d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-10-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9ffb6485",
+      "title": "前桥魔女 总集篇剧场版 见习魔女的Emo回忆",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ff66d6156a73d2e3158622e677002f50512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-10-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1a170461",
+      "title": "我的幸福婚姻 特别篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4ce08fb077f8853bcfb597906ba99c85512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2026-10-25",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:958ab190",
+      "title": "永远的大和号 REBEL3199 第7章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/35ff52fdf28e538323147416d296d673512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-10-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:af65c1f4",
+      "title": "只狼 NO DEFEAT",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e7f883c1f104c0b941242a1323fbe514512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-09-04",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ee12efad",
+      "title": "幽灵遇到辣妹",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/10243cb14e6f42091c00b43696ca5728512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2026-09-05",
+      "date_note": "起网络"
+    },
+    {
+      "id": "sp:6303892d",
+      "title": "宇宙奇妙生物 小铁君 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d1bc1506000a712fb6feea6cca4a219e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-09-11",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:64d308f7",
+      "title": "吹响吧上低音号 最终乐章 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1dbf327e2808ea1df6c29dcc887239e2512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-09-11",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d764a5ea",
+      "title": "名侦探光之美少女 剧场版 不可思议庭院与两人的秘密",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/52c2212493055ff5a829c8cbee5fcb2f512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-09-18",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c50f36fa",
+      "title": "我们是宇宙人",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fc14eff8216e0718f938a64c03ce1868512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-09-25",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1fd85f47",
+      "title": "靠死亡游戏混饭吃 44:CLOUDY BEACH",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/58eb6ffc0bb7804d904b73e00014321b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-08-08",
+      "date_note": "网络放送"
+    },
+    {
+      "id": "sp:3026bfab",
+      "title": "缎带英雄",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3b410a7d8b82196b3a5c31563f7e2cbb512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-08-08",
+      "date_note": "网络上映"
+    },
+    {
+      "id": "sp:eac70b0d",
+      "title": "机动警察 EZY File 2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9f6a927a3789d54052c738a736e81f59512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2026-08-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1250ccdd",
+      "title": "不知火",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/417f2de1e41b6d2ea6365b923bd53abd512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-08-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ce79bb43",
+      "title": "魔法少女小圆 剧场版 魔女之夜的回天",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1d122c40cb8ea32504600733e65ceca4512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-08-28",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3afb6573",
+      "title": "ONE PIECE HEROINES",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ea7f4b2e314351de189b5ddab2ea17db512995925.jpg",
+      "category": "sp",
+      "format": "特别篇",
+      "date": "2026-07-05",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:1fd85f47-2",
+      "title": "靠死亡游戏混饭吃 44:CLOUDY BEACH",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/58eb6ffc0bb7804d904b73e00014321b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-07-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:459759ff",
+      "title": "与你、烟花与约定",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/74fd78e64c276a09120879ed0d79f773512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-07-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1e0ee0c4",
+      "title": "吉伊卡哇 剧场版 人鱼岛的秘密",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5bc7d9d0d8483c1cdad6fe832d88a1e7512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-07-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:bb46ffe9",
+      "title": "蜡笔小新 剧场版 奇奇怪怪 我的妖怪假期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3ad53092985b0d2f85fa2812a41468f2512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-07-31",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:981ae988",
+      "title": "面包超人 剧场版 潘坦与约定的星星",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/af093a64bd256dbf6f5520a2625c8856512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-06-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:2a1415a2",
+      "title": "永远的大和号 REBEL3199 第6章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/84f7abbdc80d8b1ba908327b0f48ca29512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-06-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:57a838e6",
+      "title": "Keroro军曹 新剧场版 复活速攻 地球灭亡大危机",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3e2c7c8457d78e95ce5dcc96888e24a4512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-06-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:8dc10821",
+      "title": "魔法科高中的劣等生 剧场版 四叶继承篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/661163dce52e6d44a331d1e6fe60c9d3512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-05-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9b58a8dd",
+      "title": "Love Live! 莲之空女学院学园偶像俱乐部",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9a4a305edf19ef0cf3965c717eb929e1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-05-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:7d5c3573",
+      "title": "刀剑神域 寂静不语的//蝴蝶",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/82f94e5b2ad4f6f569a239d62374f17d512995925.jpg",
+      "category": "sp",
+      "format": "PV",
+      "date": "2026-05-09",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:99679b7a",
+      "title": "机动警察 EZY File 1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/08bf95b976a40b4f5e9f7da546cb2395512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2026-05-15",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:507ee162",
+      "title": "物怪 剧场版 第三章 蛇神",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/18ec9bb8142d5bc6d1365943a36fcb6e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-05-29",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:796c90a1",
+      "title": "名侦探柯南 M29 高速公路的堕天使",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0de4e72f29a69257421e97fd2c1353dc512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-04-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:cc388e0c",
+      "title": "少女与战车 lovelove大作战#4",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5bf135efc204b47e19bbed57bf495a5e512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2026-04-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5ea79b6f",
+      "title": "吹响吧上低音号 最终乐章 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/12142772b785122f834c6864374b2dc4512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-04-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ccfb2dfb",
+      "title": "花绿青绽放的黎明",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a4166637b2517030a498541f88b68a65512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-03-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3451d0c5",
+      "title": "少女与战车 lovelove大作战#3",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6c09965b00ebe88434f64926076c6667512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2026-03-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ff08e242",
+      "title": "倘若还有来生",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4716942f7cc8f3f16601368f0ab54c30512995925.jpg",
+      "category": "sp",
+      "format": "短篇",
+      "date": "2026-03-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e1e562e5",
+      "title": "绽放的巴黎之星",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/24e20fef1801604e8c41b005c44659af512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-03-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a90844da",
+      "title": "秘密的偶像公主 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/796cecbcbe28a8afc298ad09eb2353e1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-03-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:6c78501a",
+      "title": "暗杀教室 剧场版 大家的时间",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d980ea8448a8a889aa75c3600c387c80512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-03-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:6f86f5d1",
+      "title": "游戏王 卡图故事编年史 精灵术的操控者篇#4",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c5b98356441feb93460549d2ebdbefc0512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2026-03-20",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:43c4673a",
+      "title": "烟囱小镇的普佩尔 约定的钟楼",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/276f20cf6f511730dfae424904fecf78512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-03-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:99eee6ba",
+      "title": "偶像大师 百万现场 OVA 终有一天、站在正中央",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/222184d3a78dea8478975399670b505d512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2026-03-27",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:fa460d87",
+      "title": "异世界里得到了开挂般能力的我 现实世界中也举世无双 SP",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d4506bcfe3d681a495e8f5411e5c71f7512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2026-03-30",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:f3e86cd2",
+      "title": "决斗大师 LOST 忘却的太阳",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/adab6a920397c07830b85d125e29fbc9512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2026-02-06",
+      "date_note": "起放送"
+    },
+    {
+      "id": "sp:00fe6f43",
+      "title": "银河特急 银河地铁 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/432b9a1fd830d488ffd7846ef3f64173512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-02-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:0396fd05",
+      "title": "我心里危险的东西 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c2464322ced9f1321155fc3aa66cade8512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-02-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:0efd714a",
+      "title": "银魂 剧场版 吉原大炎上",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7f3aa0fc49d6dbc8cc0b5a38e284d919512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-02-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e68864c0",
+      "title": "新世纪福音战士 30周年纪念短篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b050e79d0b7dc38508c99e02cb541dbe512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2026-02-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:526c3bb5",
+      "title": "天穗之咲稻姬 特别篇 心轮的稻作日记 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/131af0ec952c605f52cc15030f0e4481512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2026-02-15",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:f292d75d",
+      "title": "永远的大和号 REBEL3199 第5章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5ea250e968f0160697a6da8ca8b6f8eb512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-02-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a8999fb0",
+      "title": "游戏王 卡图故事编年史 精灵术的操控者篇#3",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c5b98356441feb93460549d2ebdbefc0512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date_raw": "20262/20放送"
+    },
+    {
+      "id": "sp:ff2361f9",
+      "title": "天穗之咲稻姬 特别篇 心轮的稻作日记 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/131af0ec952c605f52cc15030f0e4481512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2026-02-22",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:65124b4a",
+      "title": "刃牙道",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c31b1b1c7f2b9da22ff15b33c0582f3e512995925.jpg",
+      "category": "sp",
+      "format": "Web",
+      "date": "2026-02-26",
+      "date_note": "网络放送"
+    },
+    {
+      "id": "sp:f32f0b4c",
+      "title": "哆啦A梦 剧场版 新·大雄的海底鬼岩城",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2bec83b26d070caed2533756430fc07b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-02-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:f8fea271",
+      "title": "关于我转生变成史莱姆这档事 剧场版 苍海之泪篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f5c8eb0d8006700ad718065d9d9bfe70512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-02-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:94233d68",
+      "title": "我怎么可能成为你的恋人 (※不是不可能) #13~17",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d6ae5d9f1fe316d65c1b4544e1ec734c512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2026-01-01",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:1c00d4fa",
+      "title": "迷宫指南",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4b03fc5ff3d112f02caf62e28e715331512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-01-01",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b402f10d",
+      "title": "杀戮轮回",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/af53f5e22a7907174e12f2a58d91d451512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-01-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:f0ece7d7",
+      "title": "超时空辉夜姬",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/170db55d1269e7fabdeb96fc86036a56512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-01-22",
+      "date_note": "网络"
+    },
+    {
+      "id": "sp:01cb1b78",
+      "title": "游戏王 卡图故事编年史 精灵术的操控者篇#2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c5b98356441feb93460549d2ebdbefc0512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2026-01-23",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:587c325b",
+      "title": "祈念守护人",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0d653f9dbf8ed66a0da661ceabaec271512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-01-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:8b423346",
+      "title": "少女与战车 lovelove大作战#2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7aaa24a7d249d7db95c30ba684e55ad5512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2026-01-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5ae8814f",
+      "title": "机动战士高达 闪光的哈萨维 喀耳刻的魔女",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6d7f8b7f583f4836824c7e9111e550e3512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2026-01-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:277a7e4e",
+      "title": "偶像星愿 First BEAT 总集篇剧场版 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c6adc210da8928ce8d9e8241730fe4c6512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-12-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9312a8fd",
+      "title": "贝里琉岛 乐园的格尔尼卡",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7da7f8a046b1aed7f186cc5ed9405be1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-12-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:314dbbb6",
+      "title": "游戏王 卡图故事编年史 精灵术的操控者篇#1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c5b98356441feb93460549d2ebdbefc0512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-12-20",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:3e409cb2",
+      "title": "不死不幸 Winter篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/afd5fd7603870e6ae480766d3c9b0b46512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2025-12-25",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:fe6252e6",
+      "title": "少女与战车 lovelove大作战#1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/52dff4c37b04ea9bc0af1c1a6f1245b2512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2025-12-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:55f05d70",
+      "title": "谁是窃书之人",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8e1693a20d9000090c9fd7b5f955e69e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-12-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c6d1fa2e",
+      "title": "辉夜大小姐想让我告白 通往大人的阶梯",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6ee27f806a28d69e179457c4a501015f512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2025-12-31",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:6fe21f68",
+      "title": "LoveLive!虹咲学园 学园偶像同好会 完结篇#2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/884baa245f9047161d0dbcd8a71635a9512995925.jpg",
+      "category": "sp",
+      "format": "先行",
+      "date": "2025-11-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:18181f4c",
+      "title": "咒术回战 剧场版 涩谷事变&死灭回游",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/44c66769359f9fe6519047a629970daa512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-11-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b923e9b6",
+      "title": "执迷男",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/54efa1445580d0918f38e4f70bb349fc512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-11-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:410b3b5c",
+      "title": "GIRLS BAND CRY 总集篇剧场版 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/37f79feeec39cb27582777d0eb0cdc42512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-11-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:94233d68-2",
+      "title": "我怎么可能成为你的恋人 (※不是不可能) #13~17",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d6ae5d9f1fe316d65c1b4544e1ec734c512995925.jpg",
+      "category": "sp",
+      "format": "先行",
+      "date": "2025-11-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5b647f0e",
+      "title": "无尽希望的斯嘉丽",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0df6e8ffe809a3f42cfed01578766f18512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-11-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:589537e4",
+      "title": "游戏王 卡图故事编年史 白之物语篇#6",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b7945a2e5038e907ea2c33360adfa85f512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-11",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:527e4ead",
+      "title": "GIRLS BAND CRY 总集篇剧场版 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/37f79feeec39cb27582777d0eb0cdc42512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-03",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:848329d7",
+      "title": "偶像星愿 First BEAT 总集篇剧场版 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c6adc210da8928ce8d9e8241730fe4c6512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-03",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:910718dc",
+      "title": "偶像活动×美妙天堂 剧场版 相遇的奇迹",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/72ed51f8d2c505c2ee8dfacad6a2be19512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:08260056",
+      "title": "黄金神威 札幌啤酒工厂篇 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6058e57889b15e2ba4c1e870ee2a49e8512995925.jpg",
+      "category": "sp",
+      "format": "先行",
+      "date": "2025-10-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:cf20a0ee",
+      "title": "凤仙花",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/41fd679b6f6e3ccb0faa245bcc0fe971512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9d0b2215",
+      "title": "永远的大和号 REBEL3199 第4章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/114fe50a797c9675fb0936c9c5ddbcbe512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1d5a09af",
+      "title": "越辙而行",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7c02b47191585a9a4a5f42647ca495ae512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2025-10-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:f6a202cf",
+      "title": "黄金神威 稻妻强盗与蝮蛇阿银",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1c19e7f70de1c9913fb49bd8a7363b6f512995925.jpg",
+      "category": "ova",
+      "format": "OAD",
+      "date": "2025-10-17",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:c4b9c3c0",
+      "title": "藤本树 短篇集17-26",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e049055e4632821a359ccb8f392994e2512995925.jpg",
+      "category": "sp",
+      "format": "先行",
+      "date": "2025-10-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c9777de3",
+      "title": "后朝的花雪",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c1d30ea3d3009cac731c46fb61ccd293512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2025-10-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:66805635",
+      "title": "佐贺传奇 梦想银河乐园",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bb37730eafa70e21d841b6f7e83545b7512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:27aa00ac",
+      "title": "黄金神威 札幌啤酒工厂篇 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6058e57889b15e2ba4c1e870ee2a49e8512995925.jpg",
+      "category": "sp",
+      "format": "先行",
+      "date": "2025-10-31",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:93c1e2fa",
+      "title": "机动战士高达 铁血的奥尔芬斯 Urdr-Hunt",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e241d76edc0647daf3d8978a2f1ad5e5512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-31",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ce2b1592",
+      "title": "角落生物 剧场版 天空王国与两个小伙伴",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fec921217485648e99487539a60719a6512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-10-31",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5535145c",
+      "title": "游戏王 卡图故事编年史 白之物语篇#5",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b7945a2e5038e907ea2c33360adfa85f512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-10",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:4260d8ac",
+      "title": "地球的拉缇尔",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/720b2c7aff34e12ee31b8569473cd27e512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2025-09-05",
+      "date_note": "起放送"
+    },
+    {
+      "id": "sp:51d72cc5",
+      "title": "夏日口袋 鸣濑白羽篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ff6fc1c2758d74c57b7f187ba5e5ab3e512995925.jpg",
+      "category": "sp",
+      "format": "先行",
+      "date": "2025-09-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e76adfa1",
+      "title": "奇巧计程车 总集篇 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4ee91052525bc9156cec5d5f021e8fe2512995925.jpg",
+      "category": "movie",
+      "format": "剧场上映",
+      "date": "2025-09-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c8c6344b",
+      "title": "你与偶像 光之美少女 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b7e9a0c35684fbe7c00bde796a568e33512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-09-12",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:56d6530d",
+      "title": "奇巧计程车 总集篇 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4ee91052525bc9156cec5d5f021e8fe2512995925.jpg",
+      "category": "movie",
+      "format": "剧场上映",
+      "date": "2025-09-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1a12bf2e",
+      "title": "百米",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/289b3f10298869aeace1f8ae0fade713512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-09-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3d106711",
+      "title": "电锯人 蕾塞篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/285f4bbc9fcef20d5fa38d232299bf9e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-09-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:88f18f7c",
+      "title": "游戏王 卡图故事编年史 白之物语篇#4",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b7945a2e5038e907ea2c33360adfa85f512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-09-19",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:06669699",
+      "title": "Future Kid Takara",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8d7634a8757f032aad78265a6dabf803512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2025-09-25",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e6b8a7f7",
+      "title": "蜡笔小新 剧场版 超华丽灼热春日部舞者",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1872abeec38237e4a05a8aac83576d30512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-08-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:932433a5",
+      "title": "ChaO",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a8e334c4e38fbb70c818b325b0f4887c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-08-15",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:bd3698f0",
+      "title": "游戏王 卡图故事编年史 白之物语篇#3",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b7945a2e5038e907ea2c33360adfa85f512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-08-19",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:3954b7bb",
+      "title": "小鲨鱼去郊游 剧场版 都会的朋友",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3c0ccaac4b2be11483c89b2c0dd337ca512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-08-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:42a73989",
+      "title": "AS ONE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c33915a2e8db5ce33fb5e986dbb27b98512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-08-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:aa02e3cf",
+      "title": "与爱丽丝梦游仙境 -Dive in Wonderland-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/43898b569103f8abe4b05c5cce0a8b9b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-08-29",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:2b20ef23",
+      "title": "鬼灭之刃 剧场版 无限城篇 #1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1fa52b55322ea903cc00502f8fe2eae8512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-07-18",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:0a086587",
+      "title": "远井同学想度过青春 笨蛋与手机与浪漫",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b01606e63651ce48ebbe53a3dab18870512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-07-18",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:44d131f1",
+      "title": "美乐蒂&库洛米",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8122009d4092e4b7b5559b3b51505632512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-07-24",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:2cd7aba1",
+      "title": "游戏王 卡图故事编年史 白之物语篇#2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b7945a2e5038e907ea2c33360adfa85f512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-07-25",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:fb00fc70",
+      "title": "银河特急 银河☆地铁",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/93ade8e944858ea5f554241d269951fc512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-07",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:51d73047",
+      "title": "神椿市建设中 魔女-Witchling-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bf68f07397bebf2cd4c42a8b1aed70ac512995925.jpg",
+      "category": "sp",
+      "format": "TV先行",
+      "date": "2025-06-13",
+      "date_note": "上映放送"
+    },
+    {
+      "id": "sp:e3cd615d",
+      "title": "偶像活动 MemorialStage 闪耀的Unitcup",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a71c1b0b48f885e6374d9d39ff55acea512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-06-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:7e37cc10",
+      "title": "鲁邦三世 钱形与两个鲁邦",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/734d224e091b554a1c6e430c45206630512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-06-20",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:e4fd5cbd",
+      "title": "游戏王 卡图故事编年史 白之物语篇#1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b7945a2e5038e907ea2c33360adfa85f512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-06-20",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:0d233e91",
+      "title": "新星GALVERSE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/06c7c84380f5001edac4dd4502ff91aa512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-06-25",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:0af10775",
+      "title": "鲁邦三世 不死身的血族",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f8715f81b3e13c2ec11bb09aceb35d58512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-06-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:97cb4160",
+      "title": "小林家的龙女仆 剧场版 容易寂寞的龙",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ca747eb1287a49366a13a610d6cd19cf512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-06-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9958123e",
+      "title": "Virgin Punk #1 Clockwork Girl",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4290b89837366ca7a454e041cfe95115512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-06-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:7a0c5b43",
+      "title": "面包超人 剧场版 恰彭的英雄",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/11f3db07ae2bcd905fafef37cb6e100d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-06-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:119f2539",
+      "title": "KING OF PRISM Your Endless Call",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0b5e7c589c928eadcd99d619a2752dce512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-06-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:959f8aac",
+      "title": "小动物饼干 THE MOVIE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/37c93c79f1a0b8ae536b532f651d67b0512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-05-01",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:0064b5bb",
+      "title": "歌之王子殿下 剧场版 TABOO NIGHT XXXX",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f45e4fa17d24069251f5efe9a6907445512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-05-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:6d23d1f5",
+      "title": "希纳噗咻 THE MOVIE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8786c197c7fbb42fce6234acd6594326512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-05-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c14a27b3",
+      "title": "游戏王 卡图故事编年史 闪刀姬篇#2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d8c6d36dfc6afeec7460aa95b3f1f5fb512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-05-23",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:c666535a",
+      "title": "怪盗女王的优雅假期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/177f0c24d5e73487732f7ad6152a22e9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-05-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a37122e6",
+      "title": "Princess Principal Crown Handler 第4章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7fb6d98ed40b24972571c8d420b1f367512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-05-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:efb0c45a",
+      "title": "咒术回战 怀玉·玉折 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e52b43f5c64901e932c85c27dae6e1b6512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-05-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:31b7d693",
+      "title": "永远的大和号 REBEL3199 第3章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/253b05092a0ebf0c0c1c7c6b527aa455512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-04-11",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:40093e36",
+      "title": "名侦探柯南 M28 独眼的残像",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/29fba5a78adb0af99af585537917dd0f512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-04-18",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:098cf136",
+      "title": "我与机器子 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b5347271b693bce494904f19b8d4e851512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-04-18",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:2ecfe2e3",
+      "title": "游戏王 卡图故事编年史 闪刀姬篇#1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d8c6d36dfc6afeec7460aa95b3f1f5fb512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2025-04-21",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:0bec8046",
+      "title": "哆啦A梦 大雄的绘世界物语",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/aae9bbe780809fba426b6f7327c53343512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-03-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3da718a4",
+      "title": "巧虎 剧场版 巧虎与勇气之歌",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1cd1f483d2838c8b04e3df9ae9cc9dd1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-03-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:70623484",
+      "title": "物怪 剧场版 第2章 火鼠",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d9bfa2790bd4770e48917cdc55128bfa512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-03-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:4cd2b61d",
+      "title": "为美好的世界献上祝福3 BONUS STAGE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e173e425468ca573ed987fc6b58b535f512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2025-03-14",
+      "date_note": "上映 发售"
+    },
+    {
+      "id": "sp:8ab736f2",
+      "title": "屁屁侦探 剧场版 星与月",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5e9c795459476459badff38c4f40d1d3512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-03-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:06f52a0e",
+      "title": "忍者蝙蝠侠对极道联盟",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bff585adf056d86d744fe21e851688d3512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-03-21",
+      "date_note": "上线"
+    },
+    {
+      "id": "sp:6c0dda7c",
+      "title": "怪兽8号 第1期总集篇 &保科的休息日",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bd150eab4020bf2ddd74b8053521582e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-03-28",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:51b2c8a5",
+      "title": "TWINS HINAHIMA",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bbe1de68ad57e5304a02b3cd7e9ead3e512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2025-03-28",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:d66f04ce",
+      "title": "前辈是伪娘 剧场版雨过天晴",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/01e9f1539104d08ca7d4db73ad5a85dd512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-02-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:fd7adde5",
+      "title": "催眠麦克风 剧场版 Division Rap Battle",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0742c8fc97e586136f5cc2698474a45e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-02-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:fcba4320",
+      "title": "ALDNOAH.ZERO (Re+) 总集篇& #24.5雨之断章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d2280a1b2f50921815ada8166a303086512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-02-28",
+      "date_note": "上映 发售"
+    },
+    {
+      "id": "sp:181e3c94",
+      "title": "亲鸾 人生的目的",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2d60648759ffe8a28c0591cf5845f07f512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-02-28",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:784e2465",
+      "title": "机动战士高达GQuuuuuuX -Beginning-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/20e6acfe20220bf59a1f970c2079b6de512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-01-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:8c9a67bc",
+      "title": "世界计划 破碎世界与 无法歌唱的未来",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fcbaae304e04e17f0264441a000f8d2b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-01-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:762888b2",
+      "title": "无限滑板 OVA EXTRA PART",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5242ccbd09417344f3a7b8e47d075bd6512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2025-01-24",
+      "date_note": "先行上映 发售"
+    },
+    {
+      "id": "sp:b61e5abe",
+      "title": "美男高校地球防卫部 剧场版 ETERNAL LOVE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2a589f1df41e9849d2dba052c3af569e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-01-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:bb3fc6dc",
+      "title": "MAKE A GIRL",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8f592e6bcfb58f9e2ecdd98339066c9c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-01-31",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:663905f6",
+      "title": "凡尔赛玫瑰 新剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/197b73d5b7c771da6f8b8f4b968dde73512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2025-01-31",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9b7ce845",
+      "title": "到了30岁还是处男似乎 会变成魔法师 新编版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/aaffd2fd2e210f1c6afe10f7b66fce51512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-12-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c2fd209f",
+      "title": "忍者乱太郎 剧场版 毒竹忍者队最强之军师",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/98ebf78ea7fb2ef806decc598078c3cf512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-12-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:4925b4a3",
+      "title": "闪电十一人 剧场版2025 传说开球+新英雄们的序章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/829cb87fd760c98d31c76c4df521eebc512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-12-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:dd253817",
+      "title": "BanG Dream! Ave Mujica #1~3先行上映",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9b09cb77d3bcc37d966e89cac5e3e6a6512995925.jpg",
+      "category": "sp",
+      "format": "剧场先行",
+      "date": "2024-12-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:47b7c557",
+      "title": "Fate/strange Fake #1 英灵事件",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/648da9d73e7727f4e7fae6d64558413a512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2024-12-31",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:ca7e5f71",
+      "title": "BanG Dream! It's MyGO!!!!! 后篇 唱我们的歌&FILM LIVE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ae61174bb6e21c733f9336334817bd78512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-11-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9d0127f2",
+      "title": "进击的巨人 The Last Attack",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1362d21c06983fc6a021fadb90343f75512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-11-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:da3c57ce",
+      "title": "风都侦探 假面骑士颅骨的肖像",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/064db184a8a11274b725994ff061e02e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-11-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:106d46ad",
+      "title": "永远的大和号 REBEL3199 第2章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a29f408e37a7887a8e85b2dbaad71781512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-11-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3c4b9f35",
+      "title": "幻日夜羽 镜中晖光 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/15b2bc5304c2a16a300d341f5cdab15f512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-11-29",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:01e07e9e",
+      "title": "我独自升级 -ReAwakening-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/66575fbd9e83844dedbe2f5598d53608512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-11-29",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:2ebfedf0",
+      "title": "触碰",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/71476a431df8af1a70012de8a6c63c24512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-10-04",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d84a3bf6",
+      "title": "鬼太郎诞生 咯咯咯之谜 (真生版)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ff96eba849a194c17fd8a1a961413acc512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-10-04",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:29865577",
+      "title": "击浪青春 (一起加油吧)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ffef6d8d00a617611ca533d25527a9b1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-10-25",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ca39e8b7",
+      "title": "LoveLive! 虹咲学园学园偶像同好会 完结篇 第1章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ec49d3299e4b3684dcf84668f647bf5a512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-09-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c432b191",
+      "title": "Wonderful光之美少女 剧场版 心跳加速的游戏世界大冒险",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1a979fc47bbd9314248424e96c956491512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-09-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e9928454",
+      "title": "OVERLORD 剧场版 圣王国篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/dbbf38346f538e750728c75b30eb56d6512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-09-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3feaaa80",
+      "title": "GIVEN 剧场版 向着大海",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2740a3cb9d5b50f905264d03b89241b9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-09-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:bd58c882",
+      "title": "五等分的新娘＊ 新婚旅行篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cf1a403bbb2e4b6036461ec1ddee56be512995925.jpg",
+      "category": "sp",
+      "format": "特别篇",
+      "date": "2024-09-20",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:b2575abc",
+      "title": "偶像大师 闪耀色彩 第2期 第3章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0e07aed0d895615f545e120a4cd5bc25512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-09-20",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:9fffc76f",
+      "title": "BanG Dream! It's MyGO!!!!! 剧场版前篇 春日暖阳迷路猫",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fdd7b8a1f5a3c8f51f0ca899c2317ca9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-09-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b6a9fbf1",
+      "title": "Code Geass 夺还的罗塞 第4幕(终)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cb663cb9cddc3542d390083fc75c20fa512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-02",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:bd99e60a",
+      "title": "我的英雄学院 剧场版 YOU'RE NEXT",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7d0002349260e0fa20f928216607ea20512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-02",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:45f2820f",
+      "title": "蜡笔小新 剧场版#31 我们的恐龙日记",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8b9386afc289f25afdf67f126889c271512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:954fdfa7",
+      "title": "孤独摇滚Re:Re: 总集篇剧场版 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d278ac8241fe6b0c6cf14ac226a56785512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:94b54514",
+      "title": "KING OF PRISM -Dramatic PRISM.1-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cc3b55e84100c2585bfccda1321489f8512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5d09a858",
+      "title": "ZEGAPAIN STA",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c1f4ff3e64f2ebd2118eed7cf03c38b6512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:8167899b",
+      "title": "刀剑乱舞 廻 - 々传 近侍物语 -",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cd81e3324c817874a9f9f156361c69e9512995925.jpg",
+      "category": "sp",
+      "format": "特别篇",
+      "date": "2024-08-23",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:f2ad9a03",
+      "title": "偶像大师 闪耀色彩 第2期 第2章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0e07aed0d895615f545e120a4cd5bc25512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-23",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:6811963a",
+      "title": "Re:从零开始的异世界生活 第3期 第1话 加长版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d8b5266e4011e2a56fee9972b8099875512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-30",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:9ea23022",
+      "title": "你的颜色",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8724230ce6aca623ee7ee60e8b92d606512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-08-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a216c847",
+      "title": "偶像大师 闪耀色彩 第2期 第1章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0e07aed0d895615f545e120a4cd5bc25512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-07-05",
+      "date_note": "先行上映"
+    },
+    {
+      "id": "sp:6419b16f",
+      "title": "Code Geass 夺还的罗塞 第3幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/166c0f834b8b5c9d2f3fd6389f820261512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-07-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:18b6939b",
+      "title": "草莓王子 剧场版 初始的故事 Strawberry School Festival!!!",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f7464680276fcc6ad1ce2847d2701488512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-07-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:264a8c2e",
+      "title": "猫妖小杏",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1f7cd5aa12ee66fb22ac8aa2663fe4c1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-07-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b27db825",
+      "title": "永远的大和号 REBEL3199 第1章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/847e029aced3e46041019546a6f4cb4d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-07-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:278c373a",
+      "title": "物怪 剧场版 唐伞",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ff939c3c7a1a55c4e1462b12c0c0ac5a512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-07-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:f81da060",
+      "title": "范马刃牙VS拳愿阿修罗",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4f529384c8825a0b86485f0e1d35fb99512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2024-06-06",
+      "date_note": "配信"
+    },
+    {
+      "id": "sp:ca203e2b",
+      "title": "孤独摇滚 Re: 总集篇剧场版 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f6177f80fa20df0ccfa9242a15f176e3512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-06-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d8528aaa",
+      "title": "Code Geass 夺还的罗塞 第2幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cb8025976e1a0dafe305bc8f3f211236512995925.jpg",
+      "category": "sp",
+      "format": "剧场上映",
+      "date": "2024-06-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:6fdac391",
+      "title": "奥特曼:崛起",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9827d34519e2280c2097dfad2a3f8d82512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-06-14",
+      "date_note": "配信"
+    },
+    {
+      "id": "sp:5e231341",
+      "title": "几分钟的欢呼",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7e5388ac00c054bae37b9467a93e542e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-06-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1d209d77",
+      "title": "月歌 剧场版 兔子王国",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e1d5e59ffbef3f3aaf6dae8152df1369512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-06-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:96352629",
+      "title": "银魂 一国倾城篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d2adef8e6ffa6422f02c1460914dded1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-06-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:083d3ef7",
+      "title": "大室家 dear friends",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/235191cd446201b10fee2d2f31296f78512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-06-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:97dc22fb",
+      "title": "面包超人 剧场版 细菌人与绘本的森林妖精",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f1d1d8ef9a040c122e37b520d597482d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-06-28",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:4c684298",
+      "title": "蓦然回首",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/681f6d9738dc5c9d1d6c26b8c22472d8512995925.jpg",
+      "category": "sp",
+      "format": "剧场上映",
+      "date": "2024-06-28",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:fb79bf9d",
+      "title": "Code Geass 夺还的罗塞 第1幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d46b3bfd16c0772ee6d608993a9b5346512995925.jpg",
+      "category": "sp",
+      "format": "剧场上映",
+      "date": "2024-05-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:2eeb6d3c",
+      "title": "四重星",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9a562fa3c24fafa27561762089c903a3512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-05-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:90501cc1",
+      "title": "赛马娘 巅峰之路 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/074e73f8a47df3a26e1b9af8ec75364d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-05-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:8c30f6ed",
+      "title": "i☆Ris the Movie -Full Energy!!-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b060c49a7233f52d90e9aa17d1ccff2b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-05-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:4b1a623d",
+      "title": "恶魔的破坏 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e01c316b6a27c4e72b53f5b4c7814ab2512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-05-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a0602587",
+      "title": "我的鬼女孩",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fd3b8a295efd3311666db209a07a4660512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-05-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ac4ba8d8",
+      "title": "赛马娘 剧场版 新时代之门",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6844d316eac8af3f353d32194c422bd3512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-05-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1a9cfb91",
+      "title": "新・不做吗",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/48e88991c28c75b51e53bbf7888e7876512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2024-04-01",
+      "date_note": "公开"
+    },
+    {
+      "id": "sp:204164db",
+      "title": "KURAYUKABA",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4bb0ce550ff0d02dcaa620ea28a42c75512995925.jpg",
+      "category": "sp",
+      "format": "剧场上映",
+      "date": "2024-04-12",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:726610a6",
+      "title": "KURAMERUKAGARI",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/268a80a698e2ad645d0232e29e3fbc30512995925.jpg",
+      "category": "sp",
+      "format": "剧场上映",
+      "date": "2024-04-12",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:dc63ab0a",
+      "title": "名侦探柯南 M27 100万美元的五棱星",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7c8a30edc6d539120eaca4fc943dbae9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-04-12",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1b0207ab",
+      "title": "蓝色监狱 剧场版 -EPIOSODE 凪-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d7a6dae55054a7213116d2b91e286493512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-04-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:59acfecc",
+      "title": "哆啦A梦 剧场版 大雄的地球交响乐",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bc3c80ee996a71f13f3feba2a9259977512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-03-01",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:538876f1",
+      "title": "派对浪客诸葛孔明 Road to Summer Sonia",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2fcb64bc7de3966aeadd867e56732b78512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-03-01",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ddac0e31",
+      "title": "巧虎 剧场版 奇迹岛的七色康乃馨",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d32f81e055c22cd074b2353c19a614e4512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-03-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:eab92912",
+      "title": "我的幸福婚姻 TV未放送",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/00b41b1225d259c7cbae72f53312a58b512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2024-03-15",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:67e804d5",
+      "title": "屁屁侦探 剧场版 再见亲爱的伙伴",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/af377fb7747f66248e1fa9d9b0fd16f5512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-03-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:f9cb5b65",
+      "title": "恶魔的破坏 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b345af3a1619e872dc88695b50e116e1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-03-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5c21ab68",
+      "title": "鬼灭之刃 羁绊的奇迹 然后前往柱训练",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/95715b99b6f31de6702d6714efbc06dc512995925.jpg",
+      "category": "ova",
+      "format": "剧场上映",
+      "date": "2024-02-02",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e1481e5d",
+      "title": "大室家 dear sisters",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3a3c74ccdd9f8c315a37fc9f9854d4be512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-02-02",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a4478f39",
+      "title": "排球少年 剧场版 垃圾场决战",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/61e1fd3cecd25999c99215807b882427512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-02-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ff1a1087",
+      "title": "名侦探柯南VS怪盗基德 TV系列总集篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f6f30a4ff9017b10b98315fe4df4372a512995925.jpg",
+      "category": "ova",
+      "format": "剧场上映",
+      "date": "2024-01-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:19f6e83a",
+      "title": "BLOODY ESCAPE 地狱的逃跑剧",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4635f23e05b612caa9432ed08a2b1a13512995925.jpg",
+      "category": "ova",
+      "format": "剧场上映",
+      "date": "2024-01-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:896b1c1b",
+      "title": "偶像大师 闪耀色彩 第3幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b1a196a58e478b5d9c411a8532b5f663512995925.jpg",
+      "category": "ova",
+      "format": "剧场先行",
+      "date": "2024-01-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:7550d24f",
+      "title": "伤物语 历吸血鬼",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bcb3f16906e908527d23c389d0add47e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-01-12",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:17fb1729",
+      "title": "机动战士高达SEED 剧场版 FREEDOM",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cff3f8f28a7b960e0824ba07e6196d20512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-01-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:16f8209f",
+      "title": "GIVEN 柊mix",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7c0074a9a54753f2914d14cc830074e0512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2024-01-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:857a6c2c",
+      "title": "MONSTERS 一百三情飞龙侍极",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ad45a39d72e05a136aa6679d8613ffa4512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2024-01",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:1d285af6",
+      "title": "青春猪头少年 不会梦到红书包女孩",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8f03d5fc254ff7870cb19b290595f117512995925.jpg",
+      "category": "ova",
+      "format": "剧场先行",
+      "date": "2023-12-01",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:4e0cf05c",
+      "title": "转生成为了只有乙女游戏破灭Flag的邪恶大小姐 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/73e020bdcc033fd932f5b1378f1fa5da512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-12-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:546a7d38",
+      "title": "窗边的小豆豆",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a33bc4096a3c3f24f62cc9dbfe856a6d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-12-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:656f69dd",
+      "title": "阁楼的拉杰",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fc6e8fbcaf8e9a312cc218ee0f4ba240512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-12-15",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:edc8bf1a",
+      "title": "百姓贵族 TV未放送",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5ab1f48eb395bd37bacaeee321704eb2512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2023-12-20",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:f05d17cd",
+      "title": "间谍过家家 剧场版 CODE: White",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3c881d5a1f0331556fa330cc9a3af19d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-12-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:4e16c895",
+      "title": "邪神与厨二病少女 世纪末篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c762fa302738ddd5f49cfdcca988dae0512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2023-12-26",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:c4ff79c6",
+      "title": "宝可梦 礼宾部",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6543d0cf67bcb3f17f6048b2938f69f7512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2023-12-28",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:6c7cef67",
+      "title": "龙与魔女#0.8",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ad758922521ef3e5b59dc96f44a927a3512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2023-12-29",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:f67ce67b",
+      "title": "电影 角落生物 拼布工厂的神秘生物",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/83861fcaccca071db6a1c31d88318a0d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-11-03",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ff27e6ae",
+      "title": "火之鸟 伊甸园之花",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e233dcd9fd0e85d90e53d6d091412b1d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-11-03",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:efd4b658",
+      "title": "进击的巨人最终季 完结篇 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a2336648436694e78b0a743d87ffc9de512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2023-11-04",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:86c0230e",
+      "title": "欢迎来到驹田蒸馏所",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/282d6d69e952ec09fde2db92a1a55569512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-11-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:0154e4ce",
+      "title": "鬼太郎诞生 咯咯咯之谜",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/419c58a1c4503cd85f9d589338eabdb4512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-11-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a7a00a3e",
+      "title": "钢管舞公主",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/74b7aa2b76f76d1d4327f86b37ec9397512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-11-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:00a33846",
+      "title": "攻壳机动队SAC_2045 最后的人类",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/45004b1b5e204ec85253c515a5b76d3c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-11-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:22743a34",
+      "title": "偶像大师 闪耀色彩 第2幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b1a196a58e478b5d9c411a8532b5f663512995925.jpg",
+      "category": "ova",
+      "format": "剧场先行",
+      "date": "2023-11-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e93624d8",
+      "title": "少女与战车 最终章#4",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cca31de20f7087448bd275ca1b9925ed512995925.jpg",
+      "category": "ova",
+      "format": "剧场先行",
+      "date": "2023-10-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a33b7e32",
+      "title": "大雪海的凯纳 星之贤者",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1e3bd1b0f0885266b34a1fe215e59599512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-10-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:6d98dbac",
+      "title": "口罩男生明明不想恋爱",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8fc9b4e090cc0e0707b3148345004c84512995925.jpg",
+      "category": "ova",
+      "format": "OAD",
+      "date": "2023-10-20",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:a63c9c3d",
+      "title": "北极百货店的接待员",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6c65aa042e5a6beef0ce36896725eb0e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-10-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:4952d41f",
+      "title": "偶像大师 灰姑娘女孩 U149 OVA",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a60a1eff372484753bfb5f5ca0f9e500512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-10-25",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:1464dc9d",
+      "title": "偶像大师 闪耀色彩 第1幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b1a196a58e478b5d9c411a8532b5f663512995925.jpg",
+      "category": "ova",
+      "format": "剧场先行",
+      "date": "2023-10-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b1d4c000",
+      "title": "数码宝贝02 THE BEGINNING",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/db817c6b6b79db1b020f2eb8e00894a5512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-10-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b9898ff1",
+      "title": "天地无用GXP 乐园始动篇#6",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6fa205633131aa4b176e878d36a4641f512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-10-27",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:26ee4ce0",
+      "title": "特别篇 五等分的新娘∽",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a8677a1d61b2249bb5485dfe23b2be4a512995925.jpg",
+      "category": "sp",
+      "format": "特别篇",
+      "date": "2023-09-02",
+      "date_end": "2023-09-09",
+      "date_note": "TV放送："
+    },
+    {
+      "id": "sp:ffad199e",
+      "title": "火影忍者 20周年纪念特别篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c64031a177606b0987c792fafb344f64512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2023-09-03",
+      "date_note": "起放送"
+    },
+    {
+      "id": "sp:4dc4379c",
+      "title": "城市猎人 剧场版 天使之泪",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/af5a5ffe132f8c7c496c588ecf7181aa512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-09-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:2e3e7dcf",
+      "title": "偶像大师 百万现场 第2幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c3fd3d58548e689ef86b235635bc2ca1512995925.jpg",
+      "category": "sp",
+      "format": "剧场先行",
+      "date": "2023-09-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:820db59d",
+      "title": "火之鸟 伊甸园之宙",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/992bfe572dec587dea88994e4003663f512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-09-13",
+      "date_note": "配信"
+    },
+    {
+      "id": "sp:326cad9c",
+      "title": "爱丽丝与特蕾斯 的梦幻工厂",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2d47a5107638835e934bc134df85789d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-09-15",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:66bc43b8",
+      "title": "光之美少女 剧场版 Allstars F",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/80aca7290017ebb276959e8fa6b4dec7512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-09-15",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:f19a4079",
+      "title": "偶像大师 百万现场 第3幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c3fd3d58548e689ef86b235635bc2ca1512995925.jpg",
+      "category": "sp",
+      "format": "剧场先行",
+      "date": "2023-09-29",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:46cc8472",
+      "title": "天地无用GXP 乐园始动篇#5",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6fa205633131aa4b176e878d36a4641f512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-09-29",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:04ab203b",
+      "title": "吹响吧上低音号 特别篇 合奏比赛篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d2fe8bd90f8d15dc36f86f71d37d6d5e512995925.jpg",
+      "category": "sp",
+      "format": "特别篇",
+      "date": "2023-08-04",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9f11634f",
+      "title": "新次元 蜡笔小新剧场版 超能力大决战 飞翔手卷寿司",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5667a83d4d76366964989ced0806fb2a512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-08-04",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c70626b8",
+      "title": "SAND LAND",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4e68c20e3b81d4f80882961912823bb9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-08-18",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1f10b33e",
+      "title": "偶像大师 百万现场 第1幕",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c3fd3d58548e689ef86b235635bc2ca1512995925.jpg",
+      "category": "sp",
+      "format": "剧场先行",
+      "date": "2023-08-18",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:fd425460",
+      "title": "天地无用GXP 乐园始动篇#4",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6fa205633131aa4b176e878d36a4641f512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-08-25",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:5388336e",
+      "title": "Fate/strange Fake -Whispers of Dawn-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5cd632e57db27d925ceb437d235bb8db512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2023-07-02",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:88e92da4",
+      "title": "生化危机 死亡岛",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/91028d04ca6c6c539cf4a5028bdcef11512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-07-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:22ecbee6",
+      "title": "你想活出怎样的人生",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ed900c626db5fd6a66937e8bdf4c2f56512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-07-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:26ee4ce0-2",
+      "title": "特别篇 五等分的新娘∽",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a8677a1d61b2249bb5485dfe23b2be4a512995925.jpg",
+      "category": "sp",
+      "format": "特别篇",
+      "date": "2023-07-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:206abfbe",
+      "title": "阿松 灵魂章鱼烧派对与传说中的住宿会",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b635ea673e7ff00fbd5dfd75ca4bf3b7512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-07-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:263d7514",
+      "title": "天地无用GXP 乐园始动篇#3",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6fa205633131aa4b176e878d36a4641f512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-07-28",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:050bf878",
+      "title": "美少女战士Cosmos 剧场版 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d5b8ed92b879c7fd9383d31b0ff35497512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-06-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:6757d446",
+      "title": "永久少年 NEXT STAGE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6d265bd360b9d86e844f67792b4443ce512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-06-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:19ce1bd4",
+      "title": "黑色四叶草 魔法帝之剑",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/06334bb3608a1b37ce97f7b9c4f5eddb512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-06-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9e6bb004",
+      "title": "Collar×Malice 剧场版 -deep cover- 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/00fc1025a43acf2c1f5847b13d86747d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-06-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:024bf55b",
+      "title": "青春猪头少年 不会梦到娇怜外出妹",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9203b619f22d79377b88894e9bd24fa1512995925.jpg",
+      "category": "ova",
+      "format": "剧场先行",
+      "date": "2023-06-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:9b578ae0",
+      "title": "LoveLive 虹咲学园 学园偶像同好会 Next Sky",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2ad4b859343984cdd8188d347f391b1a512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-06-23",
+      "date_note": "上映&发售"
+    },
+    {
+      "id": "sp:738cbb32",
+      "title": "美少女战士Cosmos 剧场版 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/dc85fc9bae97a4309c931a3c55f4cab9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-06-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1fecf7e2",
+      "title": "面包超人 剧场版 机器少女与暖洋洋礼物",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9d5307a6a9aae36b9d0e3b7683df03a2512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-06-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:95cefb46",
+      "title": "天地无用GXP 乐园始动篇#2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6fa205633131aa4b176e878d36a4641f512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-06-30",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:05c2c9f9",
+      "title": "碧蓝航线OVA Queen's Orders",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7bf75b4ce343664e55cd7c326817b4cf512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-05-10",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:6965a0d1",
+      "title": "心理测量者 剧场版 PROVIDENCE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5e6733ddab14c33b5e0b4c6a8bf655b0512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-05-12",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:01440a98",
+      "title": "YAKITORI 行星轨道敢死队",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/78e70d10bfb64d5ab7f5d392710e9a5f512995925.jpg",
+      "category": "sp",
+      "format": "WebSP",
+      "date": "2023-05-18",
+      "date_note": "网络放送"
+    },
+    {
+      "id": "sp:3d973e14",
+      "title": "永久少年 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c4eb8b7978291121493cd8c5cf66eb7b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-05-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e4718938",
+      "title": "IDOLiSH7 LIVE 4bit BEYOND THE PERiOD",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cfbee5bcb5831071593eb8380f8b46fb512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-05-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d4e76004",
+      "title": "募恋英雄 OVA Warmth of Memories",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/009415b91104045def0ec4c744851bb9512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-05-24",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:de925da1",
+      "title": "天地无用GXP 乐园始动篇#1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6fa205633131aa4b176e878d36a4641f512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-05-26",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:7a1e8abb",
+      "title": "阿姆丽塔的宴会",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/67994180e4dde2d8b4ab7cebdf685c5d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-05-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5eb67263",
+      "title": "Collar×Malice 剧场版 -deep cover- 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/00fc1025a43acf2c1f5847b13d86747d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-05-26",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3df6b4d1",
+      "title": "超级马力欧兄弟大电影",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7184eefe796c165a6f0197f9ff1f3cf5512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-04-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e5680bce",
+      "title": "Princess Principal 剧场版 第3章",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/602b4d1271075950b738ac08268a3622512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-04-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:bf377492",
+      "title": "名侦探柯南 Movie#26 黑铁的鱼影",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6e32d642de8a3a3ac3e04f2f6b95859b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-04-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:01443f84",
+      "title": "变成狗后被喜欢的人 捡走了 OVA2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2618b5cf0cbae830335d4f822339382c512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-04-26",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:245f7ab4",
+      "title": "我的青春恋爱物语 果然有问题。完OVA",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5452e82486d6fe8a6c26501d83b81b39512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-04-27",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:c97703e9",
+      "title": "进击的巨人最终季 完结篇 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/31309321bc8fc31087a5e4f45fc70bc1512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2023-03-03",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:51a88f02",
+      "title": "哆啦A梦 剧场版 大雄与天空的理想乡",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cc1f466494463cdf5a8919d21b092a4b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-03-03",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:2ca6a165",
+      "title": "SSSS.DYNAZENON 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5395f91ceff4e2697259b2c3131e3991512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-03-10",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:77ab7c90",
+      "title": "我推的孩子 加长版第1话",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/18ed1fa694d91f7ef2af6ffc99ed3616512995925.jpg",
+      "category": "ova",
+      "format": "剧场先行",
+      "date": "2023-03-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:578dc8f2",
+      "title": "阿尔戈导航AXIA",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/52e5c88f56d03712f9bba9c03e62737c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-03-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:146b00ee",
+      "title": "GRIDMAN UNIVERSE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4fe5fae19ed95d91c05c996a6d1adb51512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-03-24",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d965f401",
+      "title": "变成狗后被喜欢的人 捡走了 OVA1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ac608284420ba9211f35238edc228432512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2023-03-29",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:506c9bef",
+      "title": "落第魔女 风香与黑暗魔女",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/afcbfd81d05646c69798d66da47bec3e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-03-31",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:a13e9383",
+      "title": "鬼灭之刃 上弦集结 前往锻刀村",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1d6809f42912df98c0fa8e8bbb330cff512995925.jpg",
+      "category": "movie",
+      "format": "剧场先行",
+      "date": "2023-02-03",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b19d7fa3",
+      "title": "BLUE GIANT",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/48e37157eb8242320193804ea920f27c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-02-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:647f6f4a",
+      "title": "佐佐木与宫野 毕业篇 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/29969ba7d2a02ac423834e8d677da74e512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-02-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:df7e28cc",
+      "title": "名侦探柯南 灰原哀物语 黑铁的神秘火车",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7b103e9186c2050a9ee0890e296c7010512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2023-01-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:807a69f6",
+      "title": "妖怪手表 地缚猫VS小狛 萌给大决战喵",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0f2354d14e38cbe56b8091386155f106512995925.jpg",
+      "category": "sp",
+      "format": "SP",
+      "date": "2023-01-13",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:1170e1b0",
+      "title": "偶像活动10th Story 向未来进发的STARWAY",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d630664dd11d188aad668cb245a81f65512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-01-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e30cce7f",
+      "title": "苍穹的法芙娜 BEHIND THE LINE",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3bc0338055adc56a0eacc69f088e9051512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-01-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b0575123",
+      "title": "SSSS.GRIDMAN 总集篇剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d95adb40f48a742df1885a54bf61e51d512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-01-20",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:cf794d91",
+      "title": "金之国 水之国",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/844d5b2aa663a6b9f8d5c2f7f2dc79cd512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-01-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:39758923",
+      "title": "鲁邦三世 VS猫眼三姐妹",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2ddc12056a25bca70c1bd54c5de71031512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2023-01-27",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c930c78b",
+      "title": "灌篮高手 剧场版 The First Slam Dunk",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/34ddea65238eadaefc5f79b74cd64ea9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-12-03",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:daaf47df",
+      "title": "女校之星OAD",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6ee209e168f0cbc140f4c03d295dca6a512995925.jpg",
+      "category": "ova",
+      "format": "OAD",
+      "date": "2022-12-08",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:2d37c929",
+      "title": "怪侠佐罗利 剧场版 啦啦啦 明星诞生",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ad0b70c474da059ce630e8f3196d7b29512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-12-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:0dd3b0e9",
+      "title": "辉夜大小姐想让我告白 -初吻不会结束-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/de5abd689b4b97fc951885ab8b6665b8512995925.jpg",
+      "category": "movie",
+      "format": "剧场先行",
+      "date": "2022-12-17",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d2d5f172",
+      "title": "七大罪 怨嗟的爱丁堡 前篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/07d7178426a0d23d15f6c048c9d384da512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-12-20",
+      "date_note": "上线"
+    },
+    {
+      "id": "sp:72c77c2a",
+      "title": "镜之孤城",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e92c02bc91d15066e6468290824f64cb512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-12-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d6a80d60",
+      "title": "宝可梦 遥远青空",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ab826e4a1b7a49f923531344450ab7d6512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2022-12-23",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:c4361c55",
+      "title": "铃芽户缔",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0048fe18bf16c426a98fb63a4ab8ea9c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-11-11",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ec3dae1e",
+      "title": "关于我转生变成史莱姆这档事 红莲之绊篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/568a5a6d02949883678c2778b0010df9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-11-25",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:695fdfd4",
+      "title": "银河英雄传说 全新命题 策谋 第三章(#9~#12)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/196eafbe64b9c0799d3187bf734063b1512995925.jpg",
+      "category": "movie",
+      "format": "剧场先行",
+      "date": "2022-11-25",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:fb8036c3",
+      "title": "致我深爱的每个你",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fd5f9f59c4120beba835cefaa3bf9545512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-10-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:c7a5af46",
+      "title": "致深爱你的那个我",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/87d3407c8e098bbccc8afc1c9d86e7ae512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-10-07",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:462a3da1",
+      "title": "天使降临到我身边 剧场版 珍贵的朋友",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/27d1c7776bdc6e7f489b113f69ef4c5b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-10-14",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:8007ede3",
+      "title": "我们的黎明",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d5cad7d98b65dcdf8bdcc16d1c595759512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-10-21",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:7aee63d6",
+      "title": "刀剑神域 进击篇剧场版 黯淡黄昏的谐谑曲",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9c361432759934a6cd6b5abd7ae19b79512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-10-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:780d9999",
+      "title": "银河英雄传说 全新命题 策谋 第二章(#5~#8)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/196eafbe64b9c0799d3187bf734063b1512995925.jpg",
+      "category": "movie",
+      "format": "剧场先行",
+      "date": "2022-10-28",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3e157882",
+      "title": "乌龟的壳其实是肋骨",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5ebef1716eac45a6fb22459c2d9e8966512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-10-28",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:fe8a1080",
+      "title": "特 刀剑乱舞 花丸 第3部 华之卷",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3e75c54b64c0d5b5cefc61814b0357ff512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-09-01",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e5cb4688",
+      "title": "歌之王子殿下 剧场版 真爱ST☆RISH TOURS",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/df880e5fe5f3c8282b38b042c5b8bae9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-09-02",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:3840902f",
+      "title": "通往夏天的隧道 再见的出口",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/496381d1bbaa17c68d153b40c07c6802512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-09-09",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b602bfba",
+      "title": "魔法使的新娘 OAD 西之少年与青岚骑士 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/96fb561b8984645ae47cc320ef631b35512995925.jpg",
+      "category": "ova",
+      "format": "OAD",
+      "date": "2022-09-09",
+      "date_note": "发售"
+    },
+    {
+      "id": "sp:d480e837",
+      "title": "漂流家园",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/af52204ea14c07e4acfc3f9f3d9eb13b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-09-16",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:bd86b391",
+      "title": "光之美少女 美味派对 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/94920935262e4c590c72d6a9f6a16ff4512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-09-23",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:b9d592f9",
+      "title": "银河英雄传说 全新命题 策谋 第一章(#1~#4)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/196eafbe64b9c0799d3187bf734063b1512995925.jpg",
+      "category": "movie",
+      "format": "剧场先行",
+      "date": "2022-09-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:e312a2b7",
+      "title": "四叠半时光机布鲁斯",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8b5ac4c2f333f9b729867a213b6b7f84512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-09-30",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:abe6ce7f",
+      "title": "平凡职业造就世界最强 TV未放送 第2期#13",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a539d24b020fc0f6b6bbe84801c0cad8512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2022-08-02",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:a1264ba2",
+      "title": "高达Reconguista in G 剧场版 第5部",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8d92b37f51363bd46982f5ffd301a29c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-08-05",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ea03f9a8",
+      "title": "海贼王 剧场版#15 FILM RED",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/aa9cdc0ed4acdb51838812f535b224ee512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-08-06",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:84a787ba",
+      "title": "弦音 剧场版 起始的一箭",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7c77b0bad67977cc7a57b2a4ae4ea75a512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-08-19",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:99b6152a",
+      "title": "D4DJ Double Mix",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d6a78ad557011bc736b44f4a7e7b0632512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2022-08-19",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:5e56c2cf",
+      "title": "摇曳露营△ 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e375305aaf5d06e016039bb173779f7b512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-01",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:045f196f",
+      "title": "后空翻少年 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2a8878995fa0d9c29ef3cc5b75f3ec76512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-02",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:12207738",
+      "title": "阿松 剧场版 Hipipo族与闪耀果实",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e0680064c0f51dcf73a8b27cb8abd8e9512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:44c49040",
+      "title": "残念生物事典",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/210ba85965a862131a1de1360884aa90512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d5191f0c",
+      "title": "特 刀剑乱舞 花丸 第2部 月之卷",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6361803fcee2bba2764a72b0f2e2876c512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-08",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:ae4d395d",
+      "title": "石纪元 特别篇 龙水",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d4b651d4edf3aea15dd65be7d824b2eb512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2022-07-10",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:27d32e85",
+      "title": "偶像活动Planet 剧场版",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f9f02c662168d03e5c1bfa878394d830512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-15",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d009f40a",
+      "title": "高达Reconguista in G 剧场版 第4部",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/59b8d5bd70bfa7464e7b5e2948c039fa512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:d46ac9a8",
+      "title": "回转企鹅罐 剧场版 后篇",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/72af090e190c1e3774bcb7b978b71ef1512995925.jpg",
+      "category": "movie",
+      "format": "Movie",
+      "date": "2022-07-22",
+      "date_note": "上映"
+    },
+    {
+      "id": "sp:5369b26c",
+      "title": "BanG Dream! Morfonication #1",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2fd0a397711d65d90adf333a67e7d24c512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2022-07-28",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:8309f1b7",
+      "title": "BanG Dream! Morfonication #2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2fd0a397711d65d90adf333a67e7d24c512995925.jpg",
+      "category": "sp",
+      "format": "TVSP",
+      "date": "2022-07-29",
+      "date_note": "放送"
+    },
+    {
+      "id": "sp:b5a9a810",
+      "title": "噬血狂袭 OVA FINAL Vol.2(#3~#4)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9893052e3d8c355f369ef016e7bf7799512995925.jpg",
+      "category": "ova",
+      "format": "OVA",
+      "date": "2022-07-29",
+      "date_note": "发售"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[Unit]
+Description=yuc.wiki RSS monitor (triggers yuc-wiki-data backup workflow)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Adjust User / paths to your 24h host (Raspberry Pi, VPS, NAS, ...).
+User=yucmonitor
+WorkingDirectory=/opt/yuc-wiki-monitor
+EnvironmentFile=/etc/yuc-wiki-monitor.env
+ExecStart=/usr/bin/python3 /opt/yuc-wiki-monitor/monitor/yuc_monitor.py
+Restart=always
+RestartSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

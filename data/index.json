@@ -1,0 +1,281 @@
+{
+  "v": 4,
+  "built_at": "2026-12-21T15:45:02Z",
+  "attribution": {
+    "author": "長門有C",
+    "url": "https://yuc.wiki/",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "total": 2410,
+  "endpoints": {
+    "catalog": {
+      "path": "catalog.json",
+      "built_at": "2026-12-21T15:45:02Z",
+      "count": 2410
+    },
+    "upcoming": {
+      "path": "upcoming.json",
+      "source_url": "https://yuc.wiki/new/",
+      "updated_at": "2026-12-20T20:53:29Z",
+      "built_at": "2026-12-21T15:36:27Z",
+      "count": 118
+    },
+    "sp": {
+      "path": "sp.json",
+      "source_url": "https://yuc.wiki/sp/",
+      "updated_at": "2026-12-05T16:13:26Z",
+      "built_at": "2026-12-21T15:36:27Z",
+      "count": 367
+    },
+    "movies": {
+      "path": "movies.json",
+      "source_url": "https://yuc.wiki/movie/",
+      "updated_at": "2026-07-01T11:28:20Z",
+      "built_at": "2026-12-21T15:36:27Z",
+      "count": 76
+    },
+    "seasons": [
+      {
+        "season": "2019-10",
+        "path": "seasons/2019-10.json",
+        "source_url": "https://yuc.wiki/201910/",
+        "updated_at": "2019-10-07",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 52
+      },
+      {
+        "season": "2020-01",
+        "path": "seasons/2020-01.json",
+        "source_url": "https://yuc.wiki/202001/",
+        "updated_at": "2020-01-07",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 51
+      },
+      {
+        "season": "2020-04",
+        "path": "seasons/2020-04.json",
+        "source_url": "https://yuc.wiki/202004/",
+        "updated_at": "2020-04-10",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 51
+      },
+      {
+        "season": "2020-07",
+        "path": "seasons/2020-07.json",
+        "source_url": "https://yuc.wiki/202007/",
+        "updated_at": "2020-06-27",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 22
+      },
+      {
+        "season": "2020-10",
+        "path": "seasons/2020-10.json",
+        "source_url": "https://yuc.wiki/202010/",
+        "updated_at": "2020-10-07",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 45
+      },
+      {
+        "season": "2021-01",
+        "path": "seasons/2021-01.json",
+        "source_url": "https://yuc.wiki/202101/",
+        "updated_at": "2020-12-29",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 55
+      },
+      {
+        "season": "2021-04",
+        "path": "seasons/2021-04.json",
+        "source_url": "https://yuc.wiki/202104/",
+        "updated_at": "2021-04-03",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 64
+      },
+      {
+        "season": "2021-07",
+        "path": "seasons/2021-07.json",
+        "source_url": "https://yuc.wiki/202107/",
+        "updated_at": "2021-08-08",
+        "built_at": "2026-12-21T15:45:02Z",
+        "count": 40
+      },
+      {
+        "season": "2021-10",
+        "path": "seasons/2021-10.json",
+        "source_url": "https://yuc.wiki/202110/",
+        "updated_at": "2021-10-01",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 53
+      },
+      {
+        "season": "2022-01",
+        "path": "seasons/2022-01.json",
+        "source_url": "https://yuc.wiki/202201/",
+        "updated_at": "2022-01-21",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 45
+      },
+      {
+        "season": "2022-04",
+        "path": "seasons/2022-04.json",
+        "source_url": "https://yuc.wiki/202204/",
+        "updated_at": "2022-06-30",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 57
+      },
+      {
+        "season": "2022-07",
+        "path": "seasons/2022-07.json",
+        "source_url": "https://yuc.wiki/202207/",
+        "updated_at": "2022-06-30T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 50
+      },
+      {
+        "season": "2022-10",
+        "path": "seasons/2022-10.json",
+        "source_url": "https://yuc.wiki/202210/",
+        "updated_at": "2022-09-30T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 60
+      },
+      {
+        "season": "2023-01",
+        "path": "seasons/2023-01.json",
+        "source_url": "https://yuc.wiki/202301/",
+        "updated_at": "2022-12-31T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 62
+      },
+      {
+        "season": "2023-04",
+        "path": "seasons/2023-04.json",
+        "source_url": "https://yuc.wiki/202304/",
+        "updated_at": "2023-01-31T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 55
+      },
+      {
+        "season": "2023-07",
+        "path": "seasons/2023-07.json",
+        "source_url": "https://yuc.wiki/202307/",
+        "updated_at": "2023-04-30T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 57
+      },
+      {
+        "season": "2023-10",
+        "path": "seasons/2023-10.json",
+        "source_url": "https://yuc.wiki/202310/",
+        "updated_at": "2023-08-31T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 78
+      },
+      {
+        "season": "2024-01",
+        "path": "seasons/2024-01.json",
+        "source_url": "https://yuc.wiki/202401/",
+        "updated_at": "2023-10-31T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 65
+      },
+      {
+        "season": "2024-04",
+        "path": "seasons/2024-04.json",
+        "source_url": "https://yuc.wiki/202404/",
+        "updated_at": "2024-02-29T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 67
+      },
+      {
+        "season": "2024-07",
+        "path": "seasons/2024-07.json",
+        "source_url": "https://yuc.wiki/202407/",
+        "updated_at": "2024-05-31T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 65
+      },
+      {
+        "season": "2024-10",
+        "path": "seasons/2024-10.json",
+        "source_url": "https://yuc.wiki/202410/",
+        "updated_at": "2024-08-31T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 76
+      },
+      {
+        "season": "2025-01",
+        "path": "seasons/2025-01.json",
+        "source_url": "https://yuc.wiki/202501/",
+        "updated_at": "2024-11-30T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 66
+      },
+      {
+        "season": "2025-04",
+        "path": "seasons/2025-04.json",
+        "source_url": "https://yuc.wiki/202504/",
+        "updated_at": "2025-02-28T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 71
+      },
+      {
+        "season": "2025-07",
+        "path": "seasons/2025-07.json",
+        "source_url": "https://yuc.wiki/202507/",
+        "updated_at": "2025-05-31T16:00:00Z",
+        "built_at": "2026-12-21T15:45:02Z",
+        "count": 76
+      },
+      {
+        "season": "2025-10",
+        "path": "seasons/2025-10.json",
+        "source_url": "https://yuc.wiki/202510/",
+        "updated_at": "2025-08-31T16:00:00Z",
+        "built_at": "2026-12-21T15:45:02Z",
+        "count": 68
+      },
+      {
+        "season": "2026-01",
+        "path": "seasons/2026-01.json",
+        "source_url": "https://yuc.wiki/202601/",
+        "updated_at": "2025-11-30T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 79
+      },
+      {
+        "season": "2026-04",
+        "path": "seasons/2026-04.json",
+        "source_url": "https://yuc.wiki/202604/",
+        "updated_at": "2026-02-28T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 78
+      },
+      {
+        "season": "2026-07",
+        "path": "seasons/2026-07.json",
+        "source_url": "https://yuc.wiki/202607/",
+        "updated_at": "2026-05-31T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 87
+      },
+      {
+        "season": "2026-10",
+        "path": "seasons/2026-10.json",
+        "source_url": "https://yuc.wiki/202610/",
+        "updated_at": "2026-08-31T16:00:00Z",
+        "built_at": "2026-12-21T15:45:02Z",
+        "count": 80
+      },
+      {
+        "season": "2027-01",
+        "path": "seasons/2027-01.json",
+        "source_url": "https://yuc.wiki/202701/",
+        "updated_at": "2026-11-30T16:00:00Z",
+        "built_at": "2026-12-21T15:36:27Z",
+        "count": 74
+      }
+    ]
+  }
+}

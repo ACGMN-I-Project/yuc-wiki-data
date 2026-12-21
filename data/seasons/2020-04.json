@@ -1,0 +1,2339 @@
+{
+  "v": 4,
+  "type": "season",
+  "season": "2020-04",
+  "source_url": "https://yuc.wiki/202004/",
+  "updated_at": "2020-04-10",
+  "built_at": "2026-12-21T15:36:27Z",
+  "count": 51,
+  "items": [
+    {
+      "id": "2020-04:71f29428",
+      "title": "天晴烂漫",
+      "title_jp": "天晴爛漫！",
+      "cover": "https://i0.hdslb.com/bfs/album/850a7bc6bfd47e92871948f246e7b3e2f615dcac.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/10周五深夜"
+      },
+      "staff": {
+        "原作": "APPERRACING",
+        "企画": "菊池刚/工藤大丈",
+        "导演编剧": "桥本昌和",
+        "人设原案": "AHNDONGSHIK",
+        "动画人设": "大东百合惠",
+        "机械设计": "竹内志保",
+        "美术导演": "杉浦美穗",
+        "音乐": "Evan Call",
+        "动画制作": "P.A.WORKS"
+      },
+      "cast": [
+        "空乃天晴: 花江夏树",
+        "一色小雨: 山下诚一郎",
+        "霍托托: 悠木碧",
+        "金霞莲: 雨宫天",
+        "艾尔里昂: 齐藤壮马",
+        "索菲亚: 折笠富美子",
+        "迪兰奥丁: 樱井孝宏",
+        "ＴＪ: 杉田智和",
+        "瑟斯: 兴津和幸"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://appareranman.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1ZE411c7yD",
+          "label": "PV1~3"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "acfun",
+          "url": "https://www.acfun.cn/bangumi/aa6001744",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:449dbe90",
+      "title": "BNA",
+      "title_jp": "BNA ビー・エヌ・エー",
+      "cover": "https://i0.hdslb.com/bfs/album/264e22b9c164201051a2343135d4e9d6365b6141.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/8周三深夜",
+        "note": "3/21先行1~6话"
+      },
+      "staff": {
+        "导演": "吉成曜",
+        "编剧": "中岛一基",
+        "概念设计": "Genice Chan",
+        "动画人设": "芳垣祐介",
+        "总作监": "竹田直树",
+        "音乐": "mabanua",
+        "动画制作": "TRIGGER"
+      },
+      "cast": [
+        "影森满: 诸星堇",
+        "大神士郎: 细谷佳正",
+        "日渡荠: 长绳麻理亚",
+        "阿兰: 石川界人",
+        "罗洁: 高岛雅罗",
+        "玛利伊丹: 村濑迪与",
+        "石崎浩一: 乃村健次",
+        "立木勇次: 中博史",
+        "杰姆: 家中宏"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://bna-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av84565357",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av97334066",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228266/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:8dfcabe0",
+      "title": "LISTENERS",
+      "title_jp": "リスナーズ",
+      "cover": "https://i0.hdslb.com/bfs/album/df4e36954cc45e532930312e54ced195326c9407.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/3周五深夜"
+      },
+      "staff": {
+        "原作": "1st PLACE/Slowcurve Story Riders",
+        "原案": "JIN/佐藤大/桥本太知",
+        "导演": "安藤裕章",
+        "编剧": "佐藤大",
+        "音乐": "L!th!um",
+        "人设原案": "pomodorosa",
+        "动画人设": "镰田晋平",
+        "动画制作": "MAPPA"
+      },
+      "cast": [
+        "艾克沃: 村濑步",
+        "缪: 高桥李依",
+        "尼尔: 钉宫理惠",
+        "萝兹: 花泽香菜",
+        "殿下: 诹访部顺一",
+        "里切: 上村佑翔",
+        "绯特: 八代拓",
+        "贾妮丝: 上田丽奈",
+        "罗伯特: 银河万丈"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://listeners.rocks/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av92985135"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228265/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:657c7856",
+      "title": "Argonavis from BanG Dream",
+      "title_jp": "アルゴナビス from BanG Dream!",
+      "cover": "https://i0.hdslb.com/bfs/album/2fff6c24bb86eb4f6d8f94dbb86ee92048620100.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/10周五深夜"
+      },
+      "staff": {
+        "原作": "BUSHIROAD",
+        "导演": "锦织博",
+        "编剧": "毛利亘宏",
+        "故事原案": "中村航",
+        "人设原案": "三好辉",
+        "动画制作": "SANZIGEN"
+      },
+      "cast": [
+        "七星莲: 伊藤昌弘",
+        "五棱结人: 日向大辅",
+        "的场航海: 前田诚二",
+        "桔梗凛生: 森岛秀太",
+        "白石万浬: 桥本祥平",
+        "旭那由多: 小笠原仁",
+        "里冢贤汰: 桥本真一",
+        "美园礼音: 真野拓实",
+        "曙凉: 秋谷启斗"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://anime.argo-bdp.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av74615084"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228420/"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:8b3a7cd6",
+      "title": "数码宝贝大冒险：",
+      "title_jp": "デジモンアドベンチャー：",
+      "cover": "https://i0.hdslb.com/bfs/album/6702e968a82b5927860c5ac70abd61c8b424e847.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/5周日早间"
+      },
+      "staff": {
+        "导演": "三冢雅人",
+        "编剧": "富冈淳广",
+        "动画人设": "中鹤胜祥",
+        "总作监": "浅沼昭弘",
+        "美术导演": "木下了香",
+        "美术设定": "天田俊贵",
+        "动画制作": "东映动画"
+      },
+      "cast": [
+        "八神太一: 三瓶由布子",
+        "石田大和: 浪川大辅",
+        "武之内空: 白石凉子",
+        "泉光子郎: 小林由美子",
+        "太刀川美美: 高野麻里佳",
+        "城户丈: 草尾毅",
+        "高石武: 潘惠美",
+        "八神光: 和多田美咲",
+        "亚古兽: 坂本千夏"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.toei-anim.co.jp/tv/digimon/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av96929135",
+          "label": "PV1~3"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223047214.html",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:7d045fb3",
+      "title": "魔神英雄传 七魂龙神丸",
+      "title_jp": "魔神英雄伝ワタル 七魂の龍神丸",
+      "cover": "https://i0.hdslb.com/bfs/album/e463f7bd24d0019da464ccf61e72b49ed4caebc6.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/10网络放送",
+        "note": "(4月放送前半) (9月放送后半)"
+      },
+      "staff": {
+        "导演": "神志那弘志",
+        "动画人设": "牧内桃子",
+        "机体设计": "Astrays",
+        "美术导演": "池田繁美 丸山由纪子",
+        "动画制作": "SUNRISE"
+      },
+      "cast": [
+        "战部渡: 田中真弓",
+        "虎王: 伊仓一惠",
+        "忍部火美子: 林原惠美",
+        "剑部武一郎: 西村知道",
+        "龙神丸: 玄田哲章"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://tamashii.jp/special/wataru/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av73726510"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "tencent",
+          "url": "https://v.qq.com/channel/cartoon/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:378cc73d",
+      "title": "高达创形者再起 第2期",
+      "title_jp": "ガンダムビルドダイバーズRe:RISE 2nd Season",
+      "cover": "https://i0.hdslb.com/bfs/album/d4f4c54cbe05fed0fd3f4f22ae8cda5f1914b13a.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/9周四晚间 网络放送"
+      },
+      "staff": {
+        "导演": "绵田慎也",
+        "编剧": "武藤康之",
+        "人设原案": "原和弘",
+        "动画人设": "户井田珠里",
+        "动作导演": "大张正己",
+        "机体作画": "久寿米木信弥 宇田早辉子",
+        "音乐": "木村秀彬",
+        "动画制作": "SUNRISE BEYOND"
+      },
+      "cast": [
+        "悠人: 小林千晃",
+        "风见: 水中雅章",
+        "芽依: 渕上舞",
+        "帕维兹: 南真由",
+        "佛莱迪: 加隈亚衣",
+        "伊娃: 水濑祈",
+        "向居: 若山诗音"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://gundam-bd.net/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av90581176"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228448/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:d088b9a6",
+      "title": "喷嚏大魔王2020",
+      "title_jp": "ハクション大魔王2020",
+      "cover": "https://i0.hdslb.com/bfs/album/e0831aca8302162868392f35bf2c688b4b39da7f.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/11周六下午"
+      },
+      "staff": {
+        "原作": "龙之子工作室",
+        "导演": "浊川敦",
+        "编剧": "金杉弘子",
+        "音乐": "岛崎贵光 佐佐木裕 清水哲平",
+        "人设原案": "吉田铃香",
+        "动画人设": "武本心 野口征恒",
+        "动画制作": "龙之子工作室 日本Animation"
+      },
+      "cast": [
+        "喷嚏大魔王: 山寺宏一",
+        "小哈欠: 诸星堇",
+        "小噗哒: 山下大辉",
+        "小甘: 岛袋美由利"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.ytv.co.jp/hakushon2020/"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:78dfc6e6",
+      "title": "胖腹动物的生活",
+      "title_jp": "ぽっこりーず",
+      "cover": "https://i0.hdslb.com/bfs/album/295aa53a3c16df3c7abf6a7884521e54eaf22af6.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "(泡面番)"
+      },
+      "staff": {
+        "动画制作": "胜哄Studio"
+      },
+      "cast": [
+        "发彦: 森川智之",
+        "哈姆: 叶山翔太",
+        "熊猫: 降幡爱",
+        "茶壶: 松本梨香",
+        "袋鼠: 岩崎谅太",
+        "小白: 小原莉子",
+        "小臭: 逢来凛"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://poccolies.com/"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:5baf5ffa",
+      "title": "座敷童子榻榻米酱",
+      "title_jp": "ざしきわらしのタタミちゃん",
+      "cover": "https://i0.hdslb.com/bfs/album/843fcf0eeaad82dfa14a9ab66d2b9f202f8eb57f.jpg",
+      "origin": "original",
+      "air": {
+        "raw": "4/10周五晚间 (泡面番)"
+      },
+      "staff": {
+        "导演": "押切莲介",
+        "编剧": "押切莲介",
+        "人设原案": "押切莲介",
+        "动画人设": "山下敏成",
+        "音乐": "小岛英也",
+        "动画制作": "ZERO-G"
+      },
+      "cast": [
+        "榻榻米: 井泽诗织",
+        "房东: 新井里美",
+        "逗笑坊主: 杉田智和",
+        "幽灵: 佐藤惠",
+        "腹鼓丸: 上田耀司",
+        "稻野川: BB五郎",
+        "绿犬: 藤原启治",
+        "阿菊: 香坂沙希",
+        "雪女: 佐佐木诗帆"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://tatamichan.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av93422382"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "acfun",
+          "url": "https://www.acfun.cn/bangumi/aa6001748",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:4d05df97",
+      "title": "游戏王SEVENS",
+      "title_jp": "遊☆戯☆王SEVENS",
+      "cover": "https://i0.hdslb.com/bfs/album/603fc57ba57908a6fd5a6b36b4f8bb2e4ef84d47.jpg",
+      "origin": "manga",
+      "origin_note": "漫画衍生",
+      "air": {
+        "raw": "4/4周六早间"
+      },
+      "staff": {
+        "原作": "《游戏王》(集英社)",
+        "导演": "近藤信宏",
+        "编剧": "竹内利光",
+        "决斗设计": "彦久保雅博",
+        "动画人设": "只野和子 松下浩美",
+        "动画制作": "Bridge"
+      },
+      "cast": [
+        "王道游我: 石桥阳彩",
+        "上城龙久: 八代拓",
+        "苍月学人: 花江夏树",
+        "雾岛罗敏: 楠木灯"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/yugioh-sevens/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av80064008"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:e87b7d24",
+      "title": "王者天下 第3期",
+      "title_jp": "キングダム 第3シリーズ",
+      "cover": "https://i0.hdslb.com/bfs/album/04bd6e1879433cb47a8dd207212ad01db6056a78.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/5周日深夜"
+      },
+      "staff": {
+        "原作": "原泰久 (周刊YoungJump/集英社)",
+        "导演": "今泉贤一",
+        "编剧": "高木登",
+        "音乐": "泽野弘之 KOHTA YAMAMOTO",
+        "动画人设": "阿部恒",
+        "动画制作": "Studio Signpost"
+      },
+      "cast": [
+        "信: 森田成一",
+        "嬴政: 福山润",
+        "河了貂: 钉宫理惠",
+        "吕不韦: 玄田哲章",
+        "昌平君: 诹访部顺一",
+        "昌文君: 仲野裕",
+        "桓骑: 伊藤健太郎",
+        "蒙武: 楠大典",
+        "张唐: 浦山迅"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://kingdom-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av97231599"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "acfun",
+          "url": "https://www.acfun.cn/bangumi/aa6001869",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:a1d8acc8",
+      "title": "食戟之灵 第5期 豪之皿",
+      "title_jp": "食戟のソーマ 豪ノ皿",
+      "cover": "https://i0.hdslb.com/bfs/album/9e290e585ceee8e794b760fa959c7221624a9d79.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/10周五深夜"
+      },
+      "staff": {
+        "原作": "附田祐斗·佐伯俊",
+        "协力": "森崎友纪 (Jump Comics/集英社)",
+        "导演": "米谷良知",
+        "副导演": "铃木洋平",
+        "编剧": "安川正吾",
+        "动画人设": "下谷智之·小森笃",
+        "音乐": "加藤达也",
+        "动画制作": "J.C.STAFF"
+      },
+      "cast": [
+        "幸平创真: 松冈祯丞",
+        "薙切绘里那: 金元寿子",
+        "田所惠: 高桥未奈美",
+        "塔克米: 花江夏树",
+        "叶山亮: 诹访部顺一",
+        "薙切爱丽丝: 赤崎千夏",
+        "黑木场凉: 冈本信彦",
+        "新户绯沙子: 大西沙织",
+        "一色慧: 樱井孝宏"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://shokugekinosoma.com/5thplate/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223035014.html",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:ea1570ef",
+      "title": "辉夜大小姐想让我告白 第2期",
+      "title_jp": "かぐや様は告らせたい？～天才たちの恋愛頭脳戦～",
+      "cover": "https://i0.hdslb.com/bfs/album/8e5a19b6504121e434b2a2aaba9eeba8f286b0ac.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/11周六深夜"
+      },
+      "staff": {
+        "原作": "赤坂明 (周刊YoungJump/集英社)",
+        "导演": "畠山守",
+        "编剧": "中西泰博",
+        "动画人设": "八寻裕子",
+        "总作监": "矢向宏志 针场裕子 田中纪衣",
+        "音乐": "羽冈佳",
+        "动画制作": "A-1 Pictures"
+      },
+      "cast": [
+        "四宫辉夜: 古贺葵",
+        "白银御行: 古川慎",
+        "藤原千花: 小原好美",
+        "石上优: 铃木崚汰",
+        "伊井野弥子: 富田美优",
+        "早坂爱: 花守由美里",
+        "柏木渚: 麻仓桃",
+        "大佛小钵: 日高里菜",
+        "旁白: 青山穣"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://kaguya.love/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1cE411N7Rw"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228367/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:448c5770",
+      "title": "昨日之歌/昨日恋曲",
+      "title_jp": "イエスタデイをうたって",
+      "cover": "https://i0.hdslb.com/bfs/album/93209874871495d17773b16ff83744663b0a6022.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/4周六深夜"
+      },
+      "staff": {
+        "原作": "冬目景 (Grand Jump/集英社)",
+        "导演编剧": "藤原佳幸",
+        "副导演": "伊藤良太",
+        "脚本": "田中仁",
+        "动画人设": "谷口淳一郎",
+        "总作监": "谷口淳一郎 吉川真帆",
+        "动画制作": "动画工房"
+      },
+      "cast": [
+        "魚住陆生: 小林亲弘",
+        "野中晴: 宫本侑芽",
+        "森之目榀子: 花泽香菜",
+        "早川浪: 花江夏树",
+        "木之下: 铃木达央",
+        "狭山杏子: 坂本真绫",
+        "福田方则: 寺岛拓笃",
+        "福田梢: 洲崎绫",
+        "杜田: 名冢佳织"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://singyesterday.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av84421859",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av89147069",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228394/"
+        },
+        {
+          "platform": "tencent",
+          "url": "https://v.qq.com/channel/cartoon/"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223043814.html"
+        },
+        {
+          "platform": "migu",
+          "url": "https://www.miguvideo.com/mgs/website/prd/detail.html?cid=673400735"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:3b11676d",
+      "title": "霸旋陀螺 爆刃对决 第5期",
+      "title_jp": "ベイブレードバースト スパーキング",
+      "cover": "https://i0.hdslb.com/bfs/album/cdabc47559f957b5e34b4512519035c1a0cc9826.jpg",
+      "origin": "manga",
+      "origin_note": "漫画衍生",
+      "air": {
+        "raw": "4/3周五下午"
+      },
+      "staff": {
+        "原作": "森多HIRO (月刊CoroCoroComic/小学馆)",
+        "总导演": "秋山胜仁",
+        "导演": "O JINGU",
+        "编剧": "园田英树",
+        "动画人设": "大桥俊明",
+        "动画制作": "OLM"
+      },
+      "cast": [
+        "朝日日向: 藤原夏海",
+        "朝日光: 户松遥",
+        "苍井跃: 井上麻里奈",
+        "赤刃艾加: 池田朋子",
+        "虹龙鼓: 潘惠美",
+        "红修: 榎木淳弥",
+        "黄山乱太郎: 冈林史泰",
+        "白鹭城瑠衣: 朴璐美",
+        "希斯科: 寺岛拓笃"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.beyblade.jp/campaign/5th/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1n7411f7VJ"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:443d5123",
+      "title": "棒球大联盟2nd 第2期",
+      "title_jp": "メジャーセカンド 第2シリーズ/MAJOR 2nd Season2",
+      "cover": "https://i0.hdslb.com/bfs/album/3ccbd6ea509383f8958ecf634cfc3386988c0fd4.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/4周六下午"
+      },
+      "staff": {
+        "原作": "满田拓也 (周刊少年Sunday/小学馆)",
+        "导演": "渡边步",
+        "编剧": "土屋理敬",
+        "音乐": "中川幸太郎",
+        "动画人设": "松元美季",
+        "动画制作": "OLM"
+      },
+      "cast": [
+        "茂野大吾: 藤原夏海",
+        "佐仓睦子: 花泽香菜",
+        "仁科明: 山下大辉",
+        "相乐太凤: 佐仓绫音",
+        "泽弥生: 河濑茉希",
+        "椛岛阿妮塔: 村川梨衣",
+        "藤井千里: 上坂堇"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.shopro.co.jp/tv/major2nd/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av91806157",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av92040469",
+          "label": "PV2"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:eb295ec1",
+      "title": "秘园情人/幻海奇情 第2期",
+      "title_jp": "7SEEDS パート2",
+      "cover": "https://i0.hdslb.com/bfs/album/101491efc21dafc8a2f7e414c0eea10293ef4867.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "3/26网络放送"
+      },
+      "staff": {
+        "原作": "田村由美 (月刊flowers/小学馆)",
+        "导演": "高桥幸雄",
+        "副导演": "相浦和也",
+        "编剧": "待田堂子",
+        "音乐": "未知瑠",
+        "动画人设": "佐藤阳子",
+        "动画制作": "GONZO Studio KAI"
+      },
+      "cast": [
+        "岩清水夏: 东山奈央",
+        "青田岚: 福山润",
+        "麻井蝉丸: 小西克幸",
+        "早乙女牡丹: 泽海阳子",
+        "天道祭: 阿澄佳奈",
+        "守宫粽: 石田彰",
+        "草刈萤: 悠木碧",
+        "百舌: 井上和彦",
+        "末黑野花: 日笠阳子"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://7seeds.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av71975461"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:ab23ca4a",
+      "title": "新水果篮子 第2期",
+      "title_jp": "フルーツバスケット 2nd season",
+      "cover": "https://i0.hdslb.com/bfs/album/455b84c78a636705cb43f5e263860fddf3a40d50.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/6周一深夜"
+      },
+      "staff": {
+        "原作": "高屋奈月 (花与梦Comics/白泉社)",
+        "导演": "井端义秀",
+        "编剧": "岸本卓",
+        "音乐": "横山克",
+        "动画人设": "进藤优",
+        "动画制作": "TMS Entertainment"
+      },
+      "cast": [
+        "本田透: 石见舞菜香",
+        "草摩由希: 岛崎信长",
+        "草摩夹: 内田雄马",
+        "草摩紫吴: 中村悠一",
+        "草摩乐罗: 钉宫理惠",
+        "草摩红叶: 潘惠美",
+        "草摩羽鸟: 兴津和幸",
+        "草摩泼春: 古川慎",
+        "草摩绫女: 樱井孝宏"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://fruba.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av97335330"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228434/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_fafe56cd23b04fcda3e8.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223042414.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:bd8ab885",
+      "title": "攻壳机动队SAC_2045",
+      "title_jp": "攻殻機動隊SAC_2045",
+      "cover": "https://i0.hdslb.com/bfs/album/0d0102c20e934ece1c8eb6adcbaffab1a3a4e72a.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/23网络放送",
+        "note": "3DCG动画"
+      },
+      "staff": {
+        "原作": "士郎政宗 (KC DELUXE/讲谈社)",
+        "导演": "神山健治 荒牧伸志",
+        "音乐": "户田信子 阵内一真",
+        "动画人设": "Ilya Kuvshinov",
+        "动画制作": "Production I.G SOLA Digital Arts"
+      },
+      "cast": [
+        "草薙素子: 田中敦子",
+        "荒卷大辅: 阪脩",
+        "巴特: 大冢明夫",
+        "德古沙: 山寺宏一",
+        "石川: 仲野裕",
+        "齐藤: 大川透",
+        "帕兹: 小野冢贵志",
+        "波玛: 山口太郎",
+        "塔奇克马: 玉川砂记子"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.ghostintheshell-sac2045.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av85259817"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228268/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:4fb3f9a4",
+      "title": "隐瞒之事",
+      "title_jp": "かくしごと",
+      "cover": "https://i0.hdslb.com/bfs/album/c07587a65ec06590222a0c045fc71d75a2a86f0a.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/2周四深夜"
+      },
+      "staff": {
+        "原作": "久米田康治 (月刊少年Magazine/讲谈社)",
+        "导演": "村野佑太",
+        "编剧": "青岛崇",
+        "音乐": "桥本由香利",
+        "动画人设": "山本周平",
+        "总作监": "西冈夕树 山本周平 远藤江美子",
+        "动画制作": "亚细亚堂"
+      },
+      "cast": [
+        "后藤可久士: 神谷浩史",
+        "后藤姬: 高桥李依",
+        "十丸院五月: 花江夏树",
+        "志治仰: 八代拓",
+        "墨田罗砂: 安野希世乃",
+        "笕亚美: 佐仓绫音",
+        "芥子驱: 村濑步",
+        "大河力郎: 小山力也",
+        "内木理佐: 沼仓爱美"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://kakushigoto-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1rE411W7w4"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "acfun",
+          "url": "https://www.acfun.cn/bangumi/aa6001745",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:0f159914",
+      "title": "格莱普尼尔/被束缚的芬尼尔",
+      "title_jp": "グレイプニル",
+      "cover": "https://i0.hdslb.com/bfs/album/de6904a2349d625ef0bce0e1a181bdfb9809df2b.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/5周日深夜"
+      },
+      "staff": {
+        "原作": "武田寸 (Young Magazine 3rd/讲谈社)",
+        "导演": "米田和弘",
+        "编剧": "猪爪慎一",
+        "音乐": "佐高陵平",
+        "动画人设": "岸田隆宏",
+        "总作监": "今冈律之 牧孝雄",
+        "动画制作": "PINE JAM"
+      },
+      "cast": [
+        "加贺谷修一: 花江夏树",
+        "青木红爱: 东山奈央",
+        "青木江丽奈: 花泽香菜",
+        "外星人: 樱井孝宏",
+        "三船奈奈: 伊藤美来",
+        "虻川: 长谷川芳明",
+        "冰川: 石上静香",
+        "吉冈千寻: 市之濑加那",
+        "三部忠则: 安元洋贵"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://gleipnir-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av97054148",
+          "label": "PV1~2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228332/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:0c04c55d",
+      "title": "听着这电波",
+      "title_jp": "波よ聞いてくれ",
+      "cover": "https://i0.hdslb.com/bfs/album/c8151bb3fa3bdad13c85476a7f7f7fb07f65962f.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/3周五深夜"
+      },
+      "staff": {
+        "原作": "沙村广明 (Afternoon/讲谈社)",
+        "导演": "南川达马",
+        "编剧": "米村正二",
+        "音乐": "岩崎元是",
+        "动画人设": "横田拓己",
+        "美术导演": "坂上裕文",
+        "动画制作": "SUNRISE"
+      },
+      "cast": [
+        "鼓田美奈玲: 杉山里穗",
+        "麻藤兼嗣: 藤真秀",
+        "南波瑞穗: 石见舞菜香",
+        "久连木克三: 山路和弘",
+        "茅代圆: 大原沙耶香",
+        "甲本龙丞: 石川界人",
+        "中原忠也: 矢野正明",
+        "城华莳绘: 能登麻美子",
+        "宝田嘉树: 岛田敏"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://namiyo-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av70540861",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av88836930",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228368/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:77af7edb",
+      "title": "辣妹与恐龙",
+      "title_jp": "ギャルと恐竜",
+      "cover": "https://i0.hdslb.com/bfs/album/0c76f171cb1795e5f90a3771722940f356b6ae92.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/4周六深夜"
+      },
+      "staff": {
+        "原作": "森mori子 TomimuraKota (YoungMagazine/讲谈社)",
+        "导演": "青木纯",
+        "编剧": "青木纯",
+        "音乐": "吟(Busted Rose)",
+        "动画制作": "SpaceNekoCompany 神风动画"
+      },
+      "cast": [
+        "枫: 岛袋美由利",
+        "山田: 夏吉优子",
+        "前辈: 工藤夕希",
+        "翔太: 山下诚一郎"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://galkyo.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av93671926"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:942f1d3a",
+      "title": "球咏",
+      "title_jp": "球詠",
+      "cover": "https://i0.hdslb.com/bfs/album/32b99e47b366992b49deff2c97189ae6ca8b92a4.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/1周三晚间"
+      },
+      "staff": {
+        "原作": "MountainPukuichi (漫画时光Kirara Forward/芳文社)",
+        "导演": "福岛利规",
+        "编剧": "待田堂子",
+        "美术导演": "岩濑荣治",
+        "美术设计": "大平司",
+        "动画人设": "菊田幸一",
+        "动画制作": "studio A-CAT"
+      },
+      "cast": [
+        "武田咏深: 前田佳织里",
+        "山崎珠姬: 天野聪美",
+        "中村希: 野口瑠璃子",
+        "藤田菫: 桥本鞠衣",
+        "藤原理沙: 永野爱理",
+        "川崎稜: 北川里奈",
+        "川口息吹: 富田美忧",
+        "冈田怜: 宫本侑芽",
+        "大村白菊: 本泉莉奈"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://tamayomi.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1Ma4y1t7vu"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "acfun",
+          "url": "https://www.acfun.cn/bangumi/aa6001746",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:b12a6475",
+      "title": "放学后海堤日记",
+      "title_jp": "放課後ていぼう日誌",
+      "cover": "https://i0.hdslb.com/bfs/album/2cdda83e24de22d6f0156cf462816edc0fb9a0f0.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/7周二晚间"
+      },
+      "staff": {
+        "原作": "小坂泰之 (YoungChampion烈/秋田书店)",
+        "导演": "大隈孝晴",
+        "编剧": "志茂文彦",
+        "音乐": "樱井美希",
+        "动画人设": "熊谷胜弘",
+        "动画制作": "动画工房"
+      },
+      "cast": [
+        "鹤木阳渚: 高尾奏音",
+        "帆高夏海: 川井田夏海",
+        "黑岩悠希: 篠原侑",
+        "大野真: 明坂聪美"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://teibotv.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av80937999",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av94169836",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228414/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:2e4a9b19",
+      "title": "阿尔蒂 ARTE",
+      "title_jp": "アルテ",
+      "cover": "https://i0.hdslb.com/bfs/album/2edcaceb0132966ac57db7c4248ee1be99311f3f.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/4周六深夜"
+      },
+      "staff": {
+        "原作": "大久保圭 (月刊ComicZenon/NSP)",
+        "导演": "浜名孝行",
+        "编剧": "吉田玲子",
+        "设定考证": "铃木贵昭",
+        "动画人设": "宫川智惠子",
+        "副人设": "宫地聪子",
+        "音乐": "伊藤尚规",
+        "动画制作": "Seven Arcs"
+      },
+      "cast": [
+        "阿尔蒂: 小松未可子",
+        "雷欧: 小西克幸",
+        "安杰洛: 榎木淳弥",
+        "维罗妮卡: 大原沙耶香",
+        "达琪娅: 安野希世乃",
+        "乌贝提诺: 秋元羊介",
+        "尤利: 鸟海浩辅",
+        "卡特琳娜: Ｍ·Ａ·Ｏ",
+        "索菲娅: 田中理惠"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://arte-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av76598479",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av87334867",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228440/"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:e6900366",
+      "title": "怪怪守护神 第2期",
+      "title_jp": "継つぐもも",
+      "cover": "https://i0.hdslb.com/bfs/album/293f5e91777b5716102ec4daaadc4bebcaae0007.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/5周日深夜"
+      },
+      "staff": {
+        "原作": "浜田义一 (月刊Action/双叶社)",
+        "导演编剧": "仓谷凉一",
+        "动画人设": "中原清隆",
+        "总作监": "中原清隆 樱井正明",
+        "色气作画": "安田好孝",
+        "音乐": "高梨康治",
+        "动画制作": "ZERO-G"
+      },
+      "cast": [
+        "加贺见一也: 三瓶由布子",
+        "桐叶: 大空直美",
+        "菊理: 久保由利香",
+        "黑耀: 松井惠理子",
+        "近石千里: 芝崎典子",
+        "皇素直: 大地叶",
+        "虎铁: 大久保瑠美",
+        "加贺见霞: 竹达彩奈",
+        "加贺见奏歌: 三石琴乃"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://tsugumomo.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av78278218",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av91624584",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "tencent",
+          "url": "https://v.qq.com/detail/s/sdp0010051o1hpz.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:9b00e213",
+      "title": "邪神与厨二病少女 第2期",
+      "title_jp": "邪神ちゃんドロップキック 2期",
+      "cover": "https://i0.hdslb.com/bfs/album/0e889f0087f6692caf401834403336e1153fa44e.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/6一举放送"
+      },
+      "staff": {
+        "原作": "Yukiwo (ComicMeteor/FlexComix)",
+        "总导演": "佐藤光",
+        "导演": "矢野孝典",
+        "编剧脚本": "笔安一幸",
+        "脚本": "村上桃子",
+        "动画人设": "古贺诚",
+        "音乐": "栗原悠希 神马让",
+        "动画制作": "NOMAD"
+      },
+      "cast": [
+        "邪神酱: 铃木爱奈",
+        "花园百合铃: 大森日雅",
+        "美杜莎: 久保田未梦",
+        "佩柯拉: 小坂井祐莉绘",
+        "米诺斯: 小见川千明",
+        "佩佩罗: 佐佐木李子",
+        "珀耳塞福涅: 饭田里穗",
+        "橘芽依: 原奈津子",
+        "游佐: 荒浪和沙"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://jashinchan.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av86133592"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228304/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:4efd686b",
+      "title": "神之塔 -Tower of God-",
+      "title_jp": "タワー・オブ・ゴッド",
+      "cover": "https://i0.hdslb.com/bfs/album/75c2e38e2b63d3a44c6d302f343b86d53a068af7.jpg",
+      "origin": "manga",
+      "origin_note": "韩漫改编",
+      "air": {
+        "raw": "4/1周三放送"
+      },
+      "staff": {
+        "原作": "SIU (LINE manga)",
+        "导演": "佐野隆史",
+        "副导演": "花井宏和",
+        "编剧": "吉田惠里香",
+        "音乐": "Kevin Penkin",
+        "动画人设": "工藤昌史 谷野美穗",
+        "动画制作": "Telecom Animation Film"
+      },
+      "cast": [
+        "夜: 市川太一",
+        "蕾哈尔: 早见沙织",
+        "昆: 冈本信彦",
+        "莱克: 三宅健太",
+        "宥莉: 本多真梨子",
+        "伊文: 兴津和幸",
+        "阿娜克: 关根明良",
+        "什伊树: 江口拓也",
+        "哈驰: 深町寿成"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://tog-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av91775823",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av91802147",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228355/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:9d48d697",
+      "title": "困扰的爷爷",
+      "title_jp": "困ったじいさん",
+      "cover": "https://i0.hdslb.com/bfs/album/05202fa16bdb9d218b3bc152121aea08f9faf2cd.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/8周三深夜 (泡面番)"
+      },
+      "staff": {
+        "原作": "大江伸一郎 (LINE manga)",
+        "导演": "NamikiHiroshi",
+        "音乐": "佐佐木宏人",
+        "音响导演": "SaitouYuu",
+        "动画制作": "胜哄Studio"
+      },
+      "cast": [
+        "爷爷: 日野聪",
+        "奶奶: 水濑祈",
+        "旁白: 森川智之"
+      ]
+    },
+    {
+      "id": "2020-04:a8d7b534",
+      "title": "那个世界属于妖怪组",
+      "title_jp": "あの世のすべては、おばけぐみっ！",
+      "cover": "https://i0.hdslb.com/bfs/album/76a538819e7f46823de8c50f2d869e9018286f18.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "(泡面番)"
+      },
+      "staff": {
+        "原作": "天川亚美瑠",
+        "人设": "天川亚美瑠",
+        "制作": "Stealla Promotion"
+      },
+      "cast": [
+        "拉库尔: 坂下由真",
+        "乃乃: 一护大福",
+        "灵子: 小濑香里",
+        "音音: 天野一花",
+        "老师: 汤浅里美",
+        "猫又娘: 高田翔樱莉",
+        "唐伞: 柴田美穗",
+        "胧车: 七崎真奈美"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.stellapro.co.jp/waresyo3.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:44abc69b",
+      "title": "奥林匹克之环",
+      "title_jp": "オリンピア・キュクロス",
+      "cover": "https://i0.hdslb.com/bfs/album/fb7334a6c099e7921042712ae7e650ac0855fbe1.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "4/20周一晚间 (泡面番)"
+      },
+      "staff": {
+        "原作": "山崎麻里 (Grand JUMP/集英社)",
+        "导演": "藤井亮",
+        "脚本": "坪井笃志 藤井亮",
+        "编集": "nobishiro lab",
+        "CG制作": "nobishiro lab"
+      },
+      "cast": [
+        "德米特里: 小野大辅",
+        "村长: 片桐仁",
+        "岩谷教授: 佐藤贵史"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://bessatsu-olympia-kyklos.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av97439602"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:f29c7c1d",
+      "title": "偶像大师灰姑娘女孩小剧场 Extra Stage",
+      "title_jp": "アイドルマスター シンデレラガールズ劇場 Extra Stage",
+      "cover": "https://i0.hdslb.com/bfs/album/b489fb11070f14b39f952d6811cebcfdac96a16e.jpg",
+      "origin": "manga",
+      "air": {
+        "raw": "游戏内配信 (泡面番)"
+      }
+    },
+    {
+      "id": "2020-04:49fb2287",
+      "title": "八男？别闹了",
+      "title_jp": "八男って、それはないでしょう！",
+      "cover": "https://i0.hdslb.com/bfs/album/075a478ddaaf27d464afe6e1f5671402bf52d5ae.jpg",
+      "origin": "novel",
+      "air": {
+        "raw": "4/2周四深夜"
+      },
+      "staff": {
+        "原作": "Y.A / 插画：藤choco (MF Books/角川)",
+        "导演": "三浦辰夫",
+        "编剧": "宫本武史",
+        "动画人设": "田辺谦司",
+        "音乐": "卡特琳娜古乐合奏团 关美奈子",
+        "动画制作": "SHIN-EI動画 SynergySP"
+      },
+      "cast": [
+        "威德林: 榎木淳弥",
+        "艾莉丝: 西明日香",
+        "露易丝: 三村有己",
+        "伊娜: 小松未可子",
+        "维尔玛: M·A·O",
+        "艾文: 下野紘",
+        "罗德里希: 高冢智人",
+        "幼年威德林: 石上静香",
+        "库尔特: 杉田智和"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://hachinan-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av83966753",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av92386873",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228168/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:51aca416",
+      "title": "小书痴的下克上 第2期 本好きの下剋上 司書になるためには手段を選んでられません 2期",
+      "title_jp": "本好きの下剋上 司書になるためには手段を選んでられません 2期",
+      "cover": "https://i0.hdslb.com/bfs/album/d054d8d4d593feb8b7c5c81d2b86d9bd478dd917.jpg",
+      "origin": "novel",
+      "air": {
+        "raw": "4/4周六深夜"
+      },
+      "staff": {
+        "原作": "香月美夜／插画：椎名优 (TO BOOKS)",
+        "导演": "本乡满",
+        "副导演": "川崎芳树",
+        "编剧": "国泽真理子",
+        "动画人设": "柳田义明 海谷敏久",
+        "音乐": "未知瑠",
+        "动画制作": "亚细亚堂"
+      },
+      "cast": [
+        "梅茵: 井口裕香",
+        "斐迪南: 速水奖",
+        "多莉: 中岛爱",
+        "伊娃: 折笠富美子",
+        "昆特: 小山刚志",
+        "路兹: 田村睦心",
+        "班诺: 子安武人",
+        "欧托: 日野聪",
+        "马克: 前野智昭"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://booklove-anime.jp/"
+        },
+        {
+          "kind": "cm",
+          "url": "https://www.bilibili.com/av87046408"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av94262819"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228438/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_edbd72060dcd4988a3a2.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223042014.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:409fb5f0",
+      "title": "转生恶役只好拔除破灭旗标",
+      "title_jp": "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…",
+      "cover": "https://i0.hdslb.com/bfs/album/52889699b3e0c8afd06c5c4b1e8bb1b319acd1f5.jpg",
+      "origin": "novel",
+      "air": {
+        "raw": "4/4周六深夜"
+      },
+      "staff": {
+        "原作": "山口悟",
+        "插画": "HidakaNami (Iris文库/一迅社)",
+        "导演": "井上圭介",
+        "编剧": "清水惠",
+        "动画人设": "大岛美和",
+        "动画制作": "SILVER LINK."
+      },
+      "cast": [
+        "卡塔莉娜: 内田真礼",
+        "吉奥尔多: 苍井翔太",
+        "吉斯: 柿原彻也",
+        "亚兰: 铃木达央",
+        "尼克尔: 松冈祯丞",
+        "梅莉: 冈咲美保",
+        "索菲亚: 水濑祈",
+        "玛利亚: 早见沙织",
+        "西里斯: 增田俊树"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://hamehura-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1GE411L7qt",
+          "label": "PV1~4"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228443/"
+        },
+        {
+          "platform": "tencent",
+          "url": "https://v.qq.com/channel/cartoon/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_acaf72ebe1f149758e9a.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223043414.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:80ee113c",
+      "title": "富豪刑事Balance:UNLIMITED",
+      "title_jp": "富豪刑事 Balance:UNLIMITED",
+      "cover": "https://i0.hdslb.com/bfs/album/8d54cbd12193b4bd41f1e808eab00ca8b9548201.jpg",
+      "origin": "novel",
+      "air": {
+        "raw": "4/9周四深夜"
+      },
+      "staff": {
+        "原作": "筒井康隆(新潮文库)",
+        "导演": "伊藤智彦",
+        "编剧": "岸本卓",
+        "音乐": "菅野佑悟",
+        "动画人设": "佐佐木启悟",
+        "动画制作": "CloverWorks"
+      },
+      "cast": [
+        "神户大助: 大贯勇辅",
+        "加藤春: 宫野真守",
+        "清水幸宏: 盐屋浩三",
+        "仲本长介: 神谷明",
+        "龟井新之助: 熊谷健太郎",
+        "佐伯麻幌: 上田丽奈",
+        "汤本铁平: 高桥伸也",
+        "武井克弘: 小山力也",
+        "星野凉: 夏木淳弥"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://fugoukeiji-bul.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av97735577"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "acfun",
+          "url": "https://www.acfun.cn/bangumi/aa6001747",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:e5857e3a",
+      "title": "啄木鸟侦探处",
+      "title_jp": "啄木鳥探偵處",
+      "cover": "https://i0.hdslb.com/bfs/album/f17bbd20a55a7282cb79120ec38e85d3de952dc0.jpg",
+      "origin": "novel",
+      "air": {
+        "raw": "4/13周一深夜"
+      },
+      "staff": {
+        "原作": "伊井圭 (创元推理文库/东京创元社)",
+        "总导演": "江崎慎平",
+        "导演": "牧野友映",
+        "编剧": "岸本卓",
+        "音乐": "MONACA",
+        "人设原案": "佐木郁",
+        "动画人设": "原修一",
+        "动画制作": "LIDENFILMS"
+      },
+      "cast": [
+        "石川啄木: 浅沼晋太郎",
+        "金田一京助: 樱井孝宏",
+        "野村胡堂: 津田健次郎",
+        "平井太郎: 小野贤章",
+        "吉井勇: 齐藤壮马",
+        "萩原朔太郎: 梅原裕一郎",
+        "若山牧水: 古川慎",
+        "芥川龙之介: 林幸矢"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://kimikoe.com/kitsutsuki/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av75043039"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228406/"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:ca5c575b",
+      "title": "新樱花大战",
+      "title_jp": "新サクラ大戦 the Animation",
+      "cover": "https://i0.hdslb.com/bfs/album/1a8712c3411ffc111c92c6110761fe96ee9d6fa3.jpg",
+      "origin": "game",
+      "air": {
+        "raw": "4/3周五深夜"
+      },
+      "staff": {
+        "原作": "广井王子 SEGA Games",
+        "导演": "小野学",
+        "副导演": "今义和",
+        "编剧": "小野学/浦畑达彦",
+        "音乐": "田中公平",
+        "动画人设": "工藤昌史/福岛达也 茶之原拓也",
+        "动画制作": "SANZIGEN"
+      },
+      "cast": [
+        "天宫樱: 佐仓绫音",
+        "东云初穗: 内田真礼",
+        "望月蓟: 山村响",
+        "帕尔玛: 福原绫香",
+        "克拉莉斯: 早见沙织",
+        "神山诚十郎: 阿座上洋平",
+        "神崎菫: 富泽美智惠",
+        "库拉拉: 和多田美咲",
+        "蕾拉: 白石晴香"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://sakura-taisen-theanimation.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av85620201"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228269/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:d49747fc",
+      "title": "公主连接Re:Dive",
+      "title_jp": "プリンセスコネクト！Re:Dive",
+      "cover": "https://i0.hdslb.com/bfs/album/3040b729b3e8b01a2fb00b175009acd175190cb8.jpg",
+      "origin": "game",
+      "air": {
+        "raw": "4/6周一深夜"
+      },
+      "staff": {
+        "原作": "Cygames",
+        "导演": "金崎贵臣",
+        "编剧": "金崎贵臣",
+        "副导演": "春藤佳奈",
+        "动画人设": "栗田聪美 杨烈骏 野田康行",
+        "音乐": "IMAGINE",
+        "动画制作": "CygamesPictures"
+      },
+      "cast": [
+        "佩可莉露: M·A·O",
+        "可可萝: 伊藤美来",
+        "凯露: 立花理香",
+        "佑树: 阿部敦",
+        "爱梅斯: 高桥李依",
+        "拉比莉斯塔: 泽城美雪",
+        "花凛: 洲崎绫",
+        "美美: 日高里菜",
+        "禊: 诸星堇"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://anime.priconne-redive.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1TE411c7qg",
+          "label": "PV1~2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228339/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:e50591c5",
+      "title": "社长 战斗时间到",
+      "title_jp": "社長、バトルの時間です！",
+      "cover": "https://i0.hdslb.com/bfs/album/9853a671eb053fc8eb9548e06fab37e88e7c869e.jpg",
+      "origin": "game",
+      "air": {
+        "raw": "4/5周日深夜"
+      },
+      "staff": {
+        "原作": "KADOKAWA Deluxe Games Preapp Partners",
+        "导演": "池下博纪",
+        "编剧": "猪原健太",
+        "音乐": "桥本由香利",
+        "动画人设": "渡边敬介",
+        "动画制作": "C2C"
+      },
+      "cast": [
+        "湊: 堀江瞬",
+        "优托莉亚: 市之濑加那",
+        "阿卡莉: 和气杏未",
+        "真琴: 青山吉能",
+        "向导小姐: 堀江由衣",
+        "莱巴: 八代拓",
+        "芭露美: 上坂堇",
+        "昴: 茜屋日海夏"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://shachibato-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av84826279",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av93667804",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228413/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:ffcdda31",
+      "title": "影之诗",
+      "title_jp": "シャドウバース/Shadowverse",
+      "cover": "https://i0.hdslb.com/bfs/album/e0ec94516b1cdd108bc30a9e34099d6d87e30112.jpg",
+      "origin": "game",
+      "air": {
+        "raw": "4/7周二下午"
+      },
+      "staff": {
+        "原作": "Cygames",
+        "导演": "川口敬一郎",
+        "编剧": "矶崎轮太郎 赤尾DEKO",
+        "人设原案": "PONZU/久方综司",
+        "动画人设": "原田大基",
+        "副人设": "新田靖成",
+        "音乐": "池濑广",
+        "动画制作": "ZEXCS"
+      },
+      "cast": [
+        "竜之崎绯色: 梶原岳人",
+        "夜那月瑠士亚: 榎木淳弥",
+        "天宫未森: 本渡枫",
+        "进藤一树: 田谷隼",
+        "伊集院海: 种崎敦美",
+        "黑羽有栖: 小仓唯",
+        "亚贝拉德: 井口祐一"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://anime.shadowverse.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av96517544",
+          "label": "PV1~2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228277/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_ccddef6e11df4aa09e25.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223042614.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:301e8e1f",
+      "title": "白猫计划 Zero Chronicle",
+      "title_jp": "白猫プロジェクト ZERO CHRONICLE",
+      "cover": "https://i0.hdslb.com/bfs/album/9e95ee99ded5d511d3dfeb94d41f0193a432427e.jpg",
+      "origin": "game",
+      "air": {
+        "raw": "4/6周一晚间"
+      },
+      "staff": {
+        "原作": "Colopl",
+        "导演": "神保昌登",
+        "脚本": "神保昌登",
+        "音乐": "岩崎琢",
+        "动画人设": "奥田阳介",
+        "动画制作": "project No.9"
+      },
+      "cast": [
+        "暗王子: 梶裕贵",
+        "光之王: 堀江由衣",
+        "法伊欧斯: 马鸟胜悟",
+        "西玛: 中村知世",
+        "提欧: 岩端卓也",
+        "埃雷萨尔: 松井谦典",
+        "巴洛亚斯: 三浦胜之",
+        "格罗扎: 渚兔奈",
+        "史基亚斯: 宫崎敦吉"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://colopl.co.jp/shironekoproject/animation/zero_chronicle/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av59071395"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228410/"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:7ac4c068",
+      "title": "文豪与炼金术 审判的齿轮",
+      "title_jp": "文豪とアルケミスト 審判ノ歯車",
+      "cover": "https://i0.hdslb.com/bfs/album/d13743c3df47c67dbf3febf995033cbcfae6b3c1.jpg",
+      "origin": "game",
+      "air": {
+        "raw": "4/3周五深夜"
+      },
+      "staff": {
+        "原作": "DMM Games",
+        "监修": "石井次郎",
+        "导演": "渡部稳宽",
+        "编剧": "熊谷纯",
+        "音乐": "坂本英城",
+        "动画人设": "中岛敦子",
+        "动画制作": "OLM"
+      },
+      "cast": [
+        "芥川龙之介: 诹访部顺一",
+        "太宰治: 中村悠一",
+        "中原中也: 柿原彻也",
+        "岛崎藤村: 立花慎之介",
+        "织田作之助: 小野坂昌也",
+        "德田秋声: 渡边拓海",
+        "坂口安吾: 杉田智和",
+        "萩原朔太郎: 野岛健儿",
+        "猫: 大河元气"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://anime-bungo-alchemist.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av97058047"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228439/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_bebfc3293bfd4c44a3fe.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223042814.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:24e375cb",
+      "title": "IDOLiSH7-偶像星愿- 第2期",
+      "title_jp": "アイドリッシュセブン 2期/IDOLiSH7 Second BEAT!",
+      "cover": "https://i0.hdslb.com/bfs/album/cc46425bb4b3e712757eff6e4de6aa54751a440a.jpg",
+      "origin": "game",
+      "air": {
+        "raw": "4/5周日晚间"
+      },
+      "staff": {
+        "原作": "万代南梦宫 都志见文太",
+        "导演": "别所诚人",
+        "编剧": "关根步美",
+        "监制": "青木英",
+        "人设原案": "种村有菜",
+        "动画人设": "深川可純",
+        "总作监": "猪股雅美",
+        "动画制作": "TROYCA"
+      },
+      "cast": [
+        "和泉一织: 増田俊树",
+        "二阶堂大和: 白井悠介",
+        "和泉三月: 代永翼",
+        "四叶环: KENN",
+        "逢坂壮五: 阿部敦",
+        "六弥凪: 江口拓也",
+        "七濑陆: 小野贤章",
+        "八乙女乐: 羽多野涉",
+        "九条天: 齐藤壮马"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://idolish7.com/aninana/"
+        },
+        {
+          "kind": "cm",
+          "url": "https://www.bilibili.com/av94340481"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av96962122",
+          "label": "PV1~2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228276/",
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2020-04:4f361ee4",
+      "title": "甜梦猫 / Mewkle Dreamy",
+      "title_jp": "ミュークルドリーミー",
+      "cover": "https://i0.hdslb.com/bfs/album/0d731de64617f98b18e54b2f96a6917d570ddbb3.jpg",
+      "origin": "other",
+      "origin_note": "商品形象衍生",
+      "air": {
+        "raw": "4/5周日上午"
+      },
+      "staff": {
+        "原作": "三丽鸥",
+        "导演": "樱井弘明",
+        "编剧": "金杉弘子",
+        "音乐": "川田瑠夏",
+        "动画人设": "古木舞",
+        "企划协力": "今千秋",
+        "动画制作": "J.C.STAFF"
+      },
+      "cast": [
+        "日向梦: 村上奈津实",
+        "小缪: 丰崎爱生",
+        "佩可: 久保由利香",
+        "小苏: 金元寿子",
+        "月岛舞罗: 伊藤彩沙",
+        "今井琴子: 幸村惠理",
+        "南川朝阳: 小林裕介",
+        "尤尼: 钉宫理惠",
+        "兹吉: 久野美咲"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://mewkledreamy.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av67257234",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av85928331",
+          "label": "PV2"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228433/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_dabf72f2928e4d0993c0.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223042214.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:f8193429",
+      "title": "Tomica友情合体EarthGranner",
+      "title_jp": "トミカ絆合体 アースグランナー",
+      "cover": "https://i0.hdslb.com/bfs/album/24787c99305af1d2d25d1e598a809b41bfba0707.jpg",
+      "origin": "other",
+      "origin_note": "玩具企划衍生",
+      "staff": {
+        "原作": "TAKARA TOMY",
+        "导演": "后信治",
+        "编剧": "山田由香",
+        "音乐": "朝仓纪行",
+        "动画人设": "井上优子",
+        "动画制作": "OLM"
+      },
+      "cast": [
+        "驱动雷牙: 石上静香",
+        "驱动空牙: 樱井春名",
+        "雷欧: 桧山修之",
+        "伊戈尔: 日野聪",
+        "马赫: 福山润"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.takaratomy.co.jp/products/tomica/earthgranner/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av83489441",
+          "label": "PV1"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/BV1QE411s7MA",
+          "label": "PV2"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:d0fb3d20",
+      "title": "怪杰佐罗力 更加正经的不正经",
+      "title_jp": "もっと！まじめにふまじめ かいけつゾロリ",
+      "cover": "https://i0.hdslb.com/bfs/album/13ff048190da525eaa8a801df476450682d20689.jpg",
+      "origin": "other",
+      "origin_note": "绘本改编",
+      "air": {
+        "raw": "4/5周日晚间"
+      },
+      "staff": {
+        "原作": "原裕 (POPLAR出版社)",
+        "导演": "绪方隆秀",
+        "编剧": "富冈淳广",
+        "音乐": "田中公平",
+        "动画人设": "船越英之",
+        "动画制作": "BN Pictures 亚细亚堂"
+      },
+      "cast": [
+        "佐罗力: 山寺宏一",
+        "伊猪猪: 爱河里花子",
+        "鲁猪猪: 熊井统子",
+        "比特: 梶裕贵"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.zorori.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:543a3106",
+      "title": "女学 圣女斯克威尔学院",
+      "title_jp": "ガル学。～聖ガールズスクエア学院～",
+      "cover": "https://i0.hdslb.com/bfs/album/08f0ca2d4f36b383fbfd2faf92a149f87d65fe2f.jpg",
+      "origin": "other",
+      "origin_note": "女团形象衍生",
+      "air": {
+        "raw": "4/6起早间 (泡面番)"
+      },
+      "staff": {
+        "监修": "京极尚彦",
+        "总导演": "赤城博昭",
+        "导演": "高桥谦仁",
+        "编剧": "藤咲淳一",
+        "动画人设": "广冈敏人",
+        "动画制作": "OLM×WIT STUDIO"
+      },
+      "cast": [
+        "柚叶: 小田柚叶",
+        "百花: 隅谷百花",
+        "美咲: 鹤屋美咲",
+        "樱花: 小川樱花",
+        "来亚: 增田来亚",
+        "未渚美: 菱田未渚美",
+        "绮罗: 山口绮罗",
+        "都爱: 原田都爱",
+        "兰: 石井兰"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://garugaku.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/av93655965"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228462/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_fdcc550f295043f18d8c.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223044014.html"
+        }
+      ]
+    },
+    {
+      "id": "2020-04:5f5afae2",
+      "title": "四月一日三姐妹 第2期",
+      "title_jp": "四月一日さん家と 第2期",
+      "cover": "https://i0.hdslb.com/bfs/album/3e20b88e623e6fc3bc9c4d48432528f620fe6499.jpg",
+      "origin": "other",
+      "origin_note": "虚拟主播情景喜剧",
+      "air": {
+        "raw": "4/5周日深夜"
+      },
+      "staff": {
+        "企划": "酒井健作",
+        "编剧": "酒井健作",
+        "脚本": "岩崎宇大 熊本浩武 竹村武司 土屋亮一 鸟山吹 堀雅人 森田哲矢",
+        "设计调整": "伊贺大介",
+        "制作协力": "Reinbach",
+        "动画制作": "东京电视台Hello"
+      },
+      "cast": [
+        "一花: 时乃空",
+        "二叶: 猿乐町双叶",
+        "三树: 响木青",
+        "白鸟生子: 物述有栖",
+        "嘉宾角色: 天神子兔音",
+        "夏色祭",
+        "大空昴",
+        "朝之瑠璃"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://watanukisantino.com/"
+        },
+        {
+          "kind": "other",
+          "url": "https://www.bilibili.com/BV1u7411m7EZ",
+          "label": "先行介绍"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28228500/"
+        },
+        {
+          "platform": "youku",
+          "url": "https://list.youku.com/show/id_aeee2b10d63448628dbb.html"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/lib/m_223043214.html"
+        }
+      ]
+    }
+  ]
+}

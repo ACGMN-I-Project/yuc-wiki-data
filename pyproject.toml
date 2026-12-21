@@ -1,0 +1,11 @@
+[project]
+name = "yuc-wiki-data"
+version = "0.1.0"
+description = "Fetch, normalize and archive anime / anime-movie data from yuc.wiki (長門番堂) into JSON."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+]

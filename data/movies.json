@@ -1,0 +1,883 @@
+{
+  "v": 4,
+  "type": "movies",
+  "source_url": "https://yuc.wiki/movie/",
+  "updated_at": "2026-07-01T11:28:20Z",
+  "built_at": "2026-12-21T15:36:27Z",
+  "count": 76,
+  "items": [
+    {
+      "id": "movies:bb3091cb",
+      "title": "蜡笔小新 灼热的春日部舞者们",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/eed77536107da7c8be8da6a419cf2dbd512995925.jpg",
+      "stage": "delayed",
+      "date": "2025-12-06",
+      "date_note": "原定 上映"
+    },
+    {
+      "id": "movies:d1ab8846",
+      "title": "鬼灭之刃 无限城篇 第一章 猗窝座再袭",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/41f6d7c94b9c0c4bdfed23537ffca063512995925.jpg",
+      "stage": "ended",
+      "date": "2025-11-14",
+      "date_note": "开始上映",
+      "box_office": {
+        "cny_wan": 67800
+      }
+    },
+    {
+      "id": "movies:4268181e",
+      "title": "小林家的龙女仆 怕寂寞的龙",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6e12d26e7fb067d330fcb46efbc3b508512995925.jpg",
+      "stage": "ended",
+      "date": "2025-11-07",
+      "date_note": "开始上映",
+      "box_office": {
+        "cny_wan": 1347.4
+      }
+    },
+    {
+      "id": "movies:e85f86b7",
+      "title": "天鹰战士：最后的冲击 (新EVA剧场版：终)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a9bda9f606aba8224b5ff0e16266f3f7512995925.jpg",
+      "stage": "ended",
+      "date": "2025-10-31",
+      "date_note": "开始上映",
+      "box_office": {
+        "cny_wan": 4429
+      }
+    },
+    {
+      "id": "movies:f3ad1f98",
+      "title": "世界计划 无法歌唱的初音未来",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ae3e35e9f57a1ed904c57cf5c18e4ba4512995925.jpg",
+      "stage": "ended",
+      "date": "2025-10-25",
+      "date_note": "开始上映",
+      "box_office": {
+        "cny_wan": 2539.2
+      }
+    },
+    {
+      "id": "movies:9200eab5",
+      "title": "当哒当 邪视",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/663367f2f58a444914a37d7999c002d9512995925.jpg",
+      "stage": "ended",
+      "date": "2025-06-29",
+      "date_end": "2025-07-15",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 247.2
+      }
+    },
+    {
+      "id": "movies:a4af08dc",
+      "title": "蜡笔小新 大人王国的反击",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bcf161580523e188823926e15c101fc2512995925.jpg",
+      "stage": "ended",
+      "date": "2025-06-28",
+      "date_end": "2025-08-27",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 6827.8
+      }
+    },
+    {
+      "id": "movies:a0ace112",
+      "title": "名侦探柯南 独眼的残像",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3f7e751a3f824de040a844329c9bb508512995925.jpg",
+      "stage": "ended",
+      "date": "2025-06-27",
+      "date_end": "2025-08-31",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 39800
+      }
+    },
+    {
+      "id": "movies:e8125761",
+      "title": "哆啦A梦 大雄的绘画奇遇记",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8c79162e3c678fa76860c58d3ee5ac6f512995925.jpg",
+      "stage": "ended",
+      "date": "2025-05-31",
+      "date_end": "2025-07-30",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 11200
+      }
+    },
+    {
+      "id": "movies:8d6eea79",
+      "title": "孤独摇滚 总集篇剧场版 (下)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7e818d930d455a0159548bb895f8aa89512995925.jpg",
+      "stage": "ended",
+      "date": "2025-05-10",
+      "date_end": "2025-08-09",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 770.9
+      }
+    },
+    {
+      "id": "movies:0b72e341",
+      "title": "幽灵公主",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6b929f2c983564caefc42c8d4bbca544512995925.jpg",
+      "stage": "ended",
+      "date": "2025-05-01",
+      "date_end": "2025-07-30",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 11100
+      }
+    },
+    {
+      "id": "movies:0151f37c",
+      "title": "孤独摇滚 总集篇剧场版 (上)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b84ef4e736ef4d639103743ff6d0f06a512995925.jpg",
+      "stage": "ended",
+      "date": "2025-04-25",
+      "date_end": "2025-08-24",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 1981.8
+      }
+    },
+    {
+      "id": "movies:734d4c74",
+      "title": "攻壳机动队",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0430658ea89cc3cd53abb95e8395eb58512995925.jpg",
+      "stage": "ended",
+      "date": "2025-05-10",
+      "date_end": "2025-07-09",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 1542.8
+      }
+    },
+    {
+      "id": "movies:abd9c040",
+      "title": "触碰你",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/119ac3f1b700c8577f928ae041bce818512995925.jpg",
+      "stage": "ended",
+      "date": "2025-04-19",
+      "date_end": "2025-06-18",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 460.6
+      }
+    },
+    {
+      "id": "movies:da20a9e8",
+      "title": "火之鸟 伊甸之花",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/76de0406781c6fa01a55ecd643199f70512995925.jpg",
+      "stage": "ended",
+      "date": "2025-04-18",
+      "date_end": "2025-06-17",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 86.7
+      }
+    },
+    {
+      "id": "movies:e1d84592",
+      "title": "机动战士高达 跨时之战",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f258715eb673b5f31e19fe7bec1968da512995925.jpg",
+      "stage": "ended",
+      "date": "2025-04-04",
+      "date_end": "2025-06-03",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 2229.5
+      }
+    },
+    {
+      "id": "movies:447871b6",
+      "title": "你的颜色",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/673aa8233af49d2fb74f52003a932549512995925.jpg",
+      "stage": "ended",
+      "date": "2025-02-21",
+      "date_end": "2025-04-20",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 1733.4
+      }
+    },
+    {
+      "id": "movies:1c04e087",
+      "title": "穿越时空的少女",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d901364fbf41f9b1e369c8805fc12bb1512995925.jpg",
+      "stage": "ended",
+      "date": "2025-01-11",
+      "date_end": "2025-03-10",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 823
+      }
+    },
+    {
+      "id": "movies:0f8b87cb",
+      "title": "名侦探柯南 迷宫的十字路口",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1bb4de1ff0baf48ee0b2af736faf04a0512995925.jpg",
+      "stage": "ended",
+      "date": "2024-12-27",
+      "date_end": "2025-02-16",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 14800
+      }
+    },
+    {
+      "id": "movies:aa06c403",
+      "title": "蜡笔小新 我们的恐龙日记",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2c5d4c6bd827e1545edbd4fb32551b86512995925.jpg",
+      "stage": "ended",
+      "date": "2024-11-23",
+      "date_end": "2025-01-22",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 12700
+      }
+    },
+    {
+      "id": "movies:8566c307",
+      "title": "火影忍者：忍者之路",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b0ac416098471a7e1ff31d829a55d390512995925.jpg",
+      "stage": "ended",
+      "date": "2024-11-09",
+      "date_end": "2025-01-08",
+      "box_office": {
+        "cny_wan": 3089
+      }
+    },
+    {
+      "id": "movies:de5ed0b7",
+      "title": "蓦然回首",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/52f0efeb34209b01bd4112ff8018454a512995925.jpg",
+      "stage": "ended",
+      "date": "2024-10-26",
+      "date_end": "2025-01-25",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 5389
+      }
+    },
+    {
+      "id": "movies:ea5d4982",
+      "title": "通往夏天的隧道 再见的出口",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f3e43ee503ac96f7cfd5ca450ae1f4ae512995925.jpg",
+      "stage": "ended",
+      "date": "2024-08-30",
+      "date_end": "2024-10-29",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 1685
+      }
+    },
+    {
+      "id": "movies:8cb982e4",
+      "title": "转生大作战",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/219edcf5606e0bbb36674a0a3185bf55512995925.jpg",
+      "stage": "ended",
+      "date": "2024-08-30",
+      "date_end": "2024-09-29",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 315.6
+      }
+    },
+    {
+      "id": "movies:64193589",
+      "title": "航海王 强者天下",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/626406f1f66a8ba03bf516078aef3992512995925.jpg",
+      "stage": "ended",
+      "date": "2024-08-23",
+      "date_end": "2024-10-22",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 1246
+      }
+    },
+    {
+      "id": "movies:a03b45ed",
+      "title": "名侦探柯南 百万美元的五棱星",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b234e9d0ad3d288387e90cceacbdb0d0512995925.jpg",
+      "stage": "ended",
+      "date": "2024-08-16",
+      "date_end": "2024-11-15",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 28600
+      }
+    },
+    {
+      "id": "movies:02bd5bae",
+      "title": "电影灌篮高手 (重映)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/90ae71ed97e77d6f67e119914d3daed3512995925.jpg",
+      "stage": "ended",
+      "date": "2024-08-03",
+      "date_end": "2024-09-02",
+      "date_note": "重映",
+      "box_office": {
+        "cny_wan": 348.5,
+        "kind": "重映总票房"
+      }
+    },
+    {
+      "id": "movies:cb2ea098",
+      "title": "蓝色禁区 凪",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/60b288fd221369b391f6d4e957242c4d512995925.jpg",
+      "stage": "ended",
+      "date": "2024-07-26",
+      "date_end": "2024-09-25",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 3344
+      }
+    },
+    {
+      "id": "movies:d57126c2",
+      "title": "你的名字 (重映)",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6b2e13f0a502778ed2e44e2b4985549a512995925.jpg",
+      "stage": "ended",
+      "date": "2024-07-19",
+      "date_end": "2024-09-16",
+      "date_note": "重映",
+      "box_office": {
+        "cny_wan": 13700,
+        "kind": "重映总票房"
+      }
+    },
+    {
+      "id": "movies:6f88aa0c",
+      "title": "排球少年！！ 垃圾场决战",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/cfa7deade3b1be871d0d0736b7c56b8d512995925.jpg",
+      "stage": "ended",
+      "date": "2024-06-15",
+      "date_end": "2024-09-14",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 12900
+      }
+    },
+    {
+      "id": "movies:893292c6",
+      "title": "哆啦A梦 大雄的地球交响乐",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2dce4fb773169ce40891329800477700512995925.jpg",
+      "stage": "ended",
+      "date": "2024-05-31",
+      "date_end": "2024-07-30",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 13000
+      }
+    },
+    {
+      "id": "movies:691efb29",
+      "title": "哈尔的移动城堡",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f59895a7227fcac184803c56893d2f55512995925.jpg",
+      "stage": "ended",
+      "date": "2024-04-30",
+      "date_end": "2024-07-29",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 16700
+      }
+    },
+    {
+      "id": "movies:db8b2e76",
+      "title": "间谍过家家 代号：白",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2dff23a317251a588f4c4fbddbab3f9f512995925.jpg",
+      "stage": "ended",
+      "date": "2024-04-30",
+      "date_end": "2024-07-29",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 29200
+      }
+    },
+    {
+      "id": "movies:9848c7d3",
+      "title": "数码宝贝02 最初的召唤",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bac8f04aa4228f2f75a5ac860e68a09e512995925.jpg",
+      "stage": "ended",
+      "date": "2024-04-20",
+      "date_end": "2024-05-19",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 1326
+      }
+    },
+    {
+      "id": "movies:ae82a933",
+      "title": "你想活出怎样的人生",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b76bda9972022d1f1909d2affa357045512995925.jpg",
+      "stage": "ended",
+      "date": "2024-04-03",
+      "date_end": "2024-07-02",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 79000
+      }
+    },
+    {
+      "id": "movies:c10b14cf",
+      "title": "名侦探柯南 M26 黑铁的鱼影",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2b0d1054548b6de6ea3c132b554dc6dd512995925.jpg",
+      "stage": "ended",
+      "date": "2023-12-16",
+      "date_end": "2024-02-15",
+      "box_office": {
+        "cny_wan": 16200
+      }
+    },
+    {
+      "id": "movies:f0ed2766",
+      "title": "蜡笔小新 新次元 超能力大决战",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/775e609b3293914441b307304ae2ef1a512995925.jpg",
+      "stage": "ended",
+      "date": "2023-11-25",
+      "date_end": "2024-02-24",
+      "box_office": {
+        "cny_wan": 11900
+      }
+    },
+    {
+      "id": "movies:e445fbfb",
+      "title": "红猪",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1e7083e0f19dd956ba2133f91ce5eea5512995925.jpg",
+      "stage": "ended",
+      "date": "2023-11-17",
+      "date_end": "2024-01-16",
+      "box_office": {
+        "cny_wan": 2316
+      }
+    },
+    {
+      "id": "movies:cc0f783f",
+      "title": "天空之城",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/72f861df536abac6ece625f8c4562b86512995925.jpg",
+      "stage": "ended",
+      "date": "2023-06-01",
+      "date_end": "2023-08-31",
+      "box_office": {
+        "cny_wan": 13500
+      }
+    },
+    {
+      "id": "movies:bead0eff",
+      "title": "哆啦A梦 大雄与天空的理想乡",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6c6962973e5b3632ea0f9ab83953ebbe512995925.jpg",
+      "stage": "ended",
+      "date": "2023-06-01",
+      "date_end": "2023-07-30",
+      "box_office": {
+        "cny_wan": 10100
+      }
+    },
+    {
+      "id": "movies:5d15aa52",
+      "title": "刀剑神域 进击篇 暮色黄昏",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5f13f0eb518fe5e774aa8dc8c715fef9512995925.jpg",
+      "stage": "ended",
+      "date": "2023-05-26",
+      "date_end": "2023-06-25",
+      "box_office": {
+        "cny_wan": 3293
+      }
+    },
+    {
+      "id": "movies:a0f5ba6b",
+      "title": "电影灌篮高手",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/90ae71ed97e77d6f67e119914d3daed3512995925.jpg",
+      "stage": "ended",
+      "date": "2023-04-20",
+      "date_end": "2023-08-19",
+      "box_office": {
+        "cny_wan": 66000
+      }
+    },
+    {
+      "id": "movies:6982a097",
+      "title": "超级马力欧兄弟大电影",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8e9b5757ad1346af6065a53e9fe4ecde512995925.jpg",
+      "stage": "ended",
+      "date": "2023-04-05",
+      "date_end": "2023-07-04",
+      "box_office": {
+        "cny_wan": 17100
+      }
+    },
+    {
+      "id": "movies:586701f7",
+      "title": "平家物语 犬王",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2ae33e6fd52754b822e579f8da398675512995925.jpg",
+      "stage": "ended",
+      "date": "2023-04-07",
+      "date_end": "2023-05-06",
+      "box_office": {
+        "cny_wan": 442
+      }
+    },
+    {
+      "id": "movies:260063cc",
+      "title": "名侦探柯南 贝克街的亡灵",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6451e3b37dbcb47725fd3daeb6541825512995925.jpg",
+      "stage": "ended",
+      "date": "2023-04-04",
+      "date_end": "2023-06-03",
+      "box_office": {
+        "cny_wan": 5655
+      }
+    },
+    {
+      "id": "movies:7521a84c",
+      "title": "铃芽之旅",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1661251b54c1f1f135b55735ea4016f6512995925.jpg",
+      "stage": "ended",
+      "date": "2023-03-24",
+      "date_end": "2023-07-23",
+      "box_office": {
+        "cny_wan": 80700
+      }
+    },
+    {
+      "id": "movies:2c6250be",
+      "title": "龙马 新生网球王子",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d9ac4eea25e221b8956209f7187c850b512995925.jpg",
+      "stage": "ended",
+      "date": "2022-12-23",
+      "date_end": "2023-01-21",
+      "box_office": {
+        "cny_wan": 17.2
+      }
+    },
+    {
+      "id": "movies:1f740436",
+      "title": "航海王 红发歌姬",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7127be0c203df32b4e51b3df9ca9d01a512995925.jpg",
+      "stage": "ended",
+      "date": "2022-12-01",
+      "date_end": "2023-01-21",
+      "box_office": {
+        "cny_wan": 18500
+      }
+    },
+    {
+      "id": "movies:3d802bc9",
+      "title": "名侦探柯南 万圣节的新娘",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4acd989c91b62e60bee799761b9f4975512995925.jpg",
+      "stage": "ended",
+      "date": "2022-11-18",
+      "date_end": "2023-01-21",
+      "box_office": {
+        "cny_wan": 20100
+      }
+    },
+    {
+      "id": "movies:48af07de",
+      "title": "雀斑公主",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/8c7c732980bf6f6db6de8bfb0be25d47512995925.jpg",
+      "stage": "ended",
+      "date": "2022-08-26",
+      "date_end": "2022-09-25",
+      "box_office": {
+        "cny_wan": 1429.1
+      }
+    },
+    {
+      "id": "movies:099a65fc",
+      "title": "哆啦A梦 大雄的宇宙小战争2021",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c7ce75c35ad6f13a62d8bce6f0ab50de512995925.jpg",
+      "stage": "ended",
+      "date": "2022-05-28",
+      "date_end": "2022-07-28",
+      "box_office": {
+        "cny_wan": 9917.2
+      }
+    },
+    {
+      "id": "movies:0ed849b2",
+      "title": "妖怪手表 永远的朋友",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/83f483d693ca65142f14d058d01f01c7512995925.jpg",
+      "stage": "ended",
+      "date": "2022-03-12",
+      "date_end": "2022-05-31",
+      "box_office": {
+        "cny_wan": 82.7
+      }
+    },
+    {
+      "id": "movies:e67cc33e",
+      "title": "宝可梦 皮卡丘和可可的冒险",
+      "cover": "https://i0.hdslb.com/bfs/album/cbe9e232145c0674d85f51091e655113b4aaae65.jpg",
+      "stage": "ended",
+      "date": "2021-09-10",
+      "date_end": "2021-12-12",
+      "box_office": {
+        "cny_wan": 5146.4
+      }
+    },
+    {
+      "id": "movies:b842b2ae",
+      "title": "乔西与虎与鱼",
+      "cover": "https://i0.hdslb.com/bfs/album/318c1a95f84f906d2825113d0d7dd3a93e15a430.jpg",
+      "stage": "ended",
+      "date": "2021-08-20",
+      "date_end": "2021-11-19",
+      "box_office": {
+        "cny_wan": 684.5
+      }
+    },
+    {
+      "id": "movies:0b50556d",
+      "title": "你好世界",
+      "cover": "https://i0.hdslb.com/bfs/album/98305122f8be99288adeec91631c9519eb55353b.jpg",
+      "stage": "ended",
+      "date": "2021-06-11",
+      "date_end": "2021-09-10",
+      "box_office": {
+        "cny_wan": 13600
+      }
+    },
+    {
+      "id": "movies:738f83f8",
+      "title": "普罗米亚",
+      "cover": "https://i0.hdslb.com/bfs/album/f53e2c70ee23504eadc3931b5021a174a7bf0afe.jpg",
+      "stage": "ended",
+      "date": "2021-06-05",
+      "date_end": "2021-09-04",
+      "box_office": {
+        "cny_wan": 2014
+      }
+    },
+    {
+      "id": "movies:d45d33aa",
+      "title": "哆啦A梦 伴我同行2",
+      "cover": "https://i0.hdslb.com/bfs/album/d11c4e84414f595fa9bb64130e4550da6aa55181.jpg",
+      "stage": "ended",
+      "date": "2021-05-28",
+      "date_end": "2021-08-27",
+      "box_office": {
+        "cny_wan": 27700
+      }
+    },
+    {
+      "id": "movies:18587fd3",
+      "title": "名侦探柯南 绯色的子弹",
+      "cover": "https://i0.hdslb.com/bfs/album/d489c1281a39917ebe45b35d9a208b4a9dc0bf44.jpg",
+      "stage": "ended",
+      "date": "2021-04-17",
+      "date_end": "2021-07-16",
+      "box_office": {
+        "cny_wan": 21600
+      }
+    },
+    {
+      "id": "movies:cd84dc86",
+      "title": "工作细胞 细胞大作战",
+      "cover": "https://i0.hdslb.com/bfs/album/70e440589bff4bfb4e16f608d51bb0a62798300c.jpg",
+      "stage": "ended",
+      "date": "2021-04-09",
+      "date_end": "2021-07-08",
+      "box_office": {
+        "cny_wan": 760
+      }
+    },
+    {
+      "id": "movies:aee6a7bd",
+      "title": "温泉屋的小老板娘",
+      "cover": "https://i0.hdslb.com/bfs/album/367e7197abceb7c011dc261bd8dfc5d1492bbffc.jpg",
+      "stage": "ended",
+      "date": "2021-01-29",
+      "date_end": "2021-04-28",
+      "box_office": {
+        "cny_wan": 893
+      }
+    },
+    {
+      "id": "movies:a63d5dbc",
+      "title": "崖上的波妞",
+      "cover": "https://i0.hdslb.com/bfs/album/e2bc60d3ec37ef79cc8d7640647407aeeb93bd44.jpg",
+      "stage": "ended",
+      "date": "2020-12-31",
+      "date_end": "2021-03-30",
+      "box_office": {
+        "cny_wan": 2841
+      }
+    },
+    {
+      "id": "movies:0aa2cc81",
+      "title": "哆啦A梦 大雄的新恐龙",
+      "cover": "https://i0.hdslb.com/bfs/album/ef02f75132c2c0246c445b36e403448b1d6760fd.jpg",
+      "stage": "ended",
+      "date": "2020-12-11",
+      "date_end": "2021-03-10",
+      "box_office": {
+        "cny_wan": 6474
+      }
+    },
+    {
+      "id": "movies:818952dd",
+      "title": "宝可梦 超梦的逆袭 进化",
+      "cover": "https://i0.hdslb.com/bfs/album/e4aa9be3e67d895cdef7d79d0e99f3a4abd05f53.jpg",
+      "stage": "ended",
+      "date": "2020-12-04",
+      "date_end": "2021-03-03",
+      "box_office": {
+        "cny_wan": 1614
+      }
+    },
+    {
+      "id": "movies:ca47ae82",
+      "title": "海兽之子",
+      "cover": "https://i0.hdslb.com/bfs/album/8b39dadc0f33cd8550dad18578f667cd3927d000.jpg",
+      "stage": "ended",
+      "date": "2020-11-20",
+      "date_end": "2020-12-20",
+      "box_office": {
+        "cny_wan": 1635.3
+      }
+    },
+    {
+      "id": "movies:b718222c",
+      "title": "未来的未来",
+      "cover": "https://i0.hdslb.com/bfs/album/2184c0ea48290d424a11e2bb9d0ee144512c0521.jpg",
+      "stage": "ended",
+      "date": "2020-11-06",
+      "date_end": "2020-12-06",
+      "box_office": {
+        "cny_wan": 998
+      }
+    },
+    {
+      "id": "movies:3d1f649a",
+      "title": "数码宝贝 最后的进化",
+      "cover": "https://i0.hdslb.com/bfs/album/8826baa53ab6ec522ec13da7b926e59a03a84e01.jpg",
+      "stage": "ended",
+      "date": "2020-10-30",
+      "date_end": "2020-11-30",
+      "box_office": {
+        "cny_wan": 12500
+      }
+    },
+    {
+      "id": "movies:8519bf0b",
+      "title": "紫罗兰永恒花园 外传 永远与自动手记人偶",
+      "cover": "https://i0.hdslb.com/bfs/album/b5dbbb16b15d4a9e7df6fc52af7da397c07a8b2b.jpg",
+      "stage": "ended",
+      "date": "2020-01-10",
+      "date_end": "2020-02-09",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 4848.8
+      }
+    },
+    {
+      "id": "movies:9d11cc77",
+      "title": "若能与你共乘海浪之上",
+      "cover": "https://i0.hdslb.com/bfs/album/675ff61f595da50c34888405356ceb05a122085e.jpg",
+      "stage": "ended",
+      "date": "2019-12-07",
+      "date_end": "2020-01-06",
+      "box_office": {
+        "cny_wan": 1396
+      }
+    },
+    {
+      "id": "movies:dd1997cb",
+      "title": "天气之子",
+      "cover": "https://i0.hdslb.com/bfs/album/6fe97eadaec93bb11d5a9d770336db11952aa0c8.jpg",
+      "stage": "ended",
+      "date": "2019-11-01",
+      "date_end": "2019-11-30",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 28800
+      }
+    },
+    {
+      "id": "movies:66a5d714",
+      "title": "航海王 狂热行动",
+      "cover": "https://i0.hdslb.com/bfs/album/dd36ca0c66e06012e820fb8f539823f09cdd2183.jpg",
+      "stage": "ended",
+      "date": "2019-10-18",
+      "date_end": "2019-11-17",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 20400
+      }
+    },
+    {
+      "id": "movies:7089bd2e",
+      "title": "名侦探柯南 绀青之拳",
+      "cover": "https://i0.hdslb.com/bfs/album/8b761904c47d00f1d37a9df3da4081914a24d013.jpg",
+      "stage": "ended",
+      "date": "2019-09-13",
+      "date_end": "2019-10-12",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 23100
+      }
+    },
+    {
+      "id": "movies:ce4f9f9f",
+      "title": "游戏人生 零",
+      "cover": "https://i0.hdslb.com/bfs/album/df30e79b2e2e50aaadced7122dcaca9162b96a6f.jpg",
+      "stage": "ended",
+      "date": "2019-07-19",
+      "date_end": "2019-08-18",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 1395
+      }
+    },
+    {
+      "id": "movies:5840c390",
+      "title": "命运之夜 天之杯II 迷失之蝶",
+      "cover": "https://i0.hdslb.com/bfs/album/74130e7805f4264691d952374ff8e74d95b97393.jpg",
+      "stage": "ended",
+      "date": "2019-07-12",
+      "date_end": "2019-08-11",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 2969.6
+      }
+    },
+    {
+      "id": "movies:0a94790f",
+      "title": "机动战士高达NT",
+      "cover": "https://i0.hdslb.com/bfs/album/29b08db9265c89d50834067c46f0c71e07cb4ef0.jpg",
+      "stage": "ended",
+      "date": "2019-07-12",
+      "date_end": "2019-08-11",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 870.8
+      }
+    },
+    {
+      "id": "movies:243ea40b",
+      "title": "千与千寻",
+      "cover": "https://i0.hdslb.com/bfs/album/b123b2debe5a09ce87001e971f0226146cf08de3.jpg",
+      "stage": "ended",
+      "date": "2019-06-21",
+      "date_end": "2019-08-20",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 48600
+      }
+    },
+    {
+      "id": "movies:a1a962ca",
+      "title": "哆啦A梦 大雄的月球探险记",
+      "cover": "https://i0.hdslb.com/bfs/album/8484caf979c8e46ee4108f6efda656fc0a61d1d0.jpg",
+      "stage": "ended",
+      "date": "2019-06-01",
+      "date_end": "2019-06-30",
+      "date_note": "上映",
+      "box_office": {
+        "cny_wan": 13100
+      }
+    }
+  ]
+}

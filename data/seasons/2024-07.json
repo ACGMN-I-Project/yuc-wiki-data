@@ -1,0 +1,3384 @@
+{
+  "v": 4,
+  "type": "season",
+  "season": "2024-07",
+  "source_url": "https://yuc.wiki/202407/",
+  "updated_at": "2024-05-31T16:00:00Z",
+  "built_at": "2026-12-21T15:36:27Z",
+  "count": 65,
+  "items": [
+    {
+      "id": "2024-07:eaa26997",
+      "title": "菜一般 花一般",
+      "title_jp": "菜なれ花なれ",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/23e74263b01ca49ecd8f1fd22233a519512995925.jpg",
+      "origin": "original",
+      "tags": [
+        "啦啦队",
+        "竞技",
+        "贴贴"
+      ],
+      "air": {
+        "raw": "7/7周日深夜",
+        "weekday": 7
+      },
+      "staff": {
+        "导演": "柿本广大",
+        "编剧": "柿本广大",
+        "脚本": "后藤绿&绫奈由仁子",
+        "人设原案": "高田友美",
+        "动画人设": "关口可奈味&三浦菜奈",
+        "总作监": "关口可奈味&三浦菜奈",
+        "音乐": "谷直树",
+        "动画制作": "P.A.WORKS"
+      },
+      "cast": [
+        "中川梨花",
+        "中岛由贵",
+        "武田罗梨沙多胡",
+        "石见舞菜香",
+        "佳原萌枝",
+        "伊藤美来",
+        "田所梓",
+        "北原侑奈",
+        "逢田梨香子",
+        "芹泽优"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://narenare-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1y7421R7YA/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md21854346",
+          "area": "大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:440a1c01",
+      "title": "深夜冲击",
+      "title_jp": "真夜中ぱんチ",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1be063f6f525a47e01a10c6aac55ec6b512995925.jpg",
+      "origin": "original",
+      "tags": [
+        "视频创作",
+        "贴贴"
+      ],
+      "air": {
+        "raw": "7/8周一晚间",
+        "weekday": 1
+      },
+      "staff": {
+        "导演": "本间修",
+        "编剧": "白坂英晃",
+        "人设原案": "寿司",
+        "动画人设": "有间凉太",
+        "音乐": "tepe&乐",
+        "动画制作": "P.A.WORKS"
+      },
+      "cast": [
+        "长谷川育美",
+        "菲鲁兹·蓝",
+        "伊藤结衣奈",
+        "羊宫妃那",
+        "上田瞳",
+        "茅野爱衣",
+        "安济知佳",
+        "近藤玲奈"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://mayopan.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1fu4m1K7rr/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137597",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:f84458b8",
+      "title": "异世界自杀小队",
+      "title_jp": "異世界スーサイド・スクワッド",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b799922c8cb9110d588408a21ada2543512995925.jpg",
+      "origin": "original",
+      "tags": [
+        "穿越",
+        "奇幻",
+        "暴力"
+      ],
+      "air": {
+        "weekday": 4
+      },
+      "staff": {
+        "导演": "长田绘里",
+        "编剧": "长月达平 梅原英司",
+        "人设原案": "天野明",
+        "动画人设": "细田直人",
+        "音乐": "末广健一郎",
+        "动画制作": "WIT Studio"
+      },
+      "cast": [
+        "永濑安娜",
+        "梅原裕一郎",
+        "山口令悟",
+        "子安武人",
+        "福山润",
+        "木村昴",
+        "八代拓",
+        "安济知佳",
+        "鲸",
+        "上田丽奈",
+        "福岛润",
+        "能登麻美子"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://wwws.warnerbros.co.jp/suicidesquad-isekai/ja/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1dr421F7qy/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22097224",
+          "area": "大陆"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/17anfy9hpax",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=133834",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全10话"
+    },
+    {
+      "id": "2024-07:e0d9de8a",
+      "title": "卡片战斗先导者 DivineZ 第2期",
+      "title_jp": "カードファイト!! ヴァンガード Divinez Season2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ed4e7eeb938ab8a5e92c415b0bbc66da512995925.jpg",
+      "origin": "original",
+      "tags": [
+        "TCG",
+        "对战",
+        "竞技"
+      ],
+      "air": {
+        "raw": "7/6周六早间",
+        "weekday": 6
+      },
+      "staff": {
+        "导演": "山田卓",
+        "编剧": "校条春 大西雄仁",
+        "人设": "永作友克 齐田博之",
+        "音乐": "桑野圣",
+        "制作": "Kinemacitrus Gift Animation Studio JEMI"
+      },
+      "cast": [
+        "宫田俊哉",
+        "福山润",
+        "幸村惠理",
+        "西尾夕香",
+        "川岛零士",
+        "岩田阳葵",
+        "真野拓实",
+        "森岛秀太",
+        "钉宫理惠",
+        "岛崎信长",
+        "橘田泉",
+        "渡濑结月",
+        "水中雅章",
+        "山下大辉"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://anime.cf-vanguard.com/vgd/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV11f421B7S6/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=138936",
+          "area": "台湾"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:8714ea1a",
+      "title": "战国妖狐 Part.2 千魔混沌篇",
+      "title_jp": "戦国妖狐 千魔混沌編",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d832737accc00adda871e1620abef30e512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "妖魔",
+        "冒险",
+        "战斗"
+      ],
+      "air": {
+        "raw": "7/17周三深夜",
+        "weekday": 3
+      },
+      "staff": {
+        "原作": "水上悟志 (MagGarden)",
+        "导演": "相泽伽月",
+        "编剧": "花田十辉",
+        "动画人设": "奥田阳介",
+        "副人设": "小林真平",
+        "音乐": "EVAN CALL",
+        "动画制作": "WHITE FOX"
+      },
+      "cast": [
+        "七海弘希",
+        "内田真礼",
+        "丰崎爱生",
+        "木村良平",
+        "齐藤壮马",
+        "高田忧希",
+        "黑泽朋世",
+        "松冈祯丞",
+        "羽多野涉",
+        "伊藤静",
+        "乃村健次",
+        "稻田彻",
+        "高垣彩阳",
+        "铃木爱奈",
+        "由加奈",
+        "津田健次郎",
+        "东地宏树"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://sengoku-youko.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1bD421M7Ha/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://space.bilibili.com/688219229/channel/collectiondetail?sid=2115695",
+          "area": "大陆"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=134758",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全22话"
+    },
+    {
+      "id": "2024-07:2ce05b1c",
+      "title": "好想告诉你 第3期",
+      "title_jp": "君に届け 3RD SEASON",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/ed18399778511377b8e086f925d7612d512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "校园",
+        "恋爱",
+        "急"
+      ],
+      "air": {
+        "raw": "8/1网络配信",
+        "web": true
+      },
+      "staff": {
+        "原作": "椎名轻穗 (MargaretComics/集英社)",
+        "导演": "松泽建一",
+        "编剧": "金春智子",
+        "动画人设": "太田惠子 柴田由香",
+        "音乐": "S.E.N.S. Project",
+        "动画制作": "Production I.G"
+      },
+      "cast": [
+        "能登麻美子",
+        "浪川大辅",
+        "泽城美雪",
+        "三瓶由布子",
+        "中村悠一",
+        "宫野真守",
+        "小野友树",
+        "平野绫"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://kimitodo.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Ft421n7L8/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/title/80236253",
+          "area": "环大陆"
+        },
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/title/80236253"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:24aa3b8b",
+      "title": "我推的孩子 第2期",
+      "title_jp": "【推しの子】 第2期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7f409d9103ae57f6795c49105c541e6b512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "演艺界",
+        "扭曲",
+        "兄妹"
+      ],
+      "air": {
+        "raw": "7/3周三深夜",
+        "weekday": 3
+      },
+      "staff": {
+        "原作": "赤坂明&横枪萌果 (YoungJump/集英社)",
+        "导演": "平牧大辅",
+        "副导演": "猫富Chao 仁科邦康",
+        "编剧": "田中仁",
+        "音乐": "伊贺拓郎",
+        "动画人设": "平山宽菜",
+        "动画制作": "动画工房"
+      },
+      "cast": [
+        "大冢刚央",
+        "伊驹百合绘",
+        "潘惠美",
+        "石见舞菜香",
+        "内山昂辉",
+        "大久保瑠美",
+        "前田诚二",
+        "小林裕介",
+        "佐仓绫音",
+        "伊藤静",
+        "铃村健一",
+        "小野大辅",
+        "志村知幸",
+        "高桥李依"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://ichigoproduction.com/Season2/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Vi421S7ce/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "viu",
+          "url": "https://www.viu.com/ott/hk/zh/vod/2381421",
+          "area": "香港"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=128085",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全13话"
+    },
+    {
+      "id": "2024-07:36dc1df9",
+      "title": "女神的露天咖啡厅 第2期",
+      "title_jp": "女神のカフェテラス 第2期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6b439e3a2d4deba5de49d3bf1b6b4e7d512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "恋爱",
+        "喜剧",
+        "后宫"
+      ],
+      "air": {
+        "raw": "7/4周四深夜",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "濑尾公治 (少年Magazine/讲谈社)",
+        "导演": "桑原智",
+        "编剧": "大知庆一郎",
+        "人设": "野口征恒",
+        "音乐": "兼松众&樱井美希 佐久间奏&田中津久美 泽田佳步&土田美咲",
+        "制作": "手冢Production"
+      },
+      "cast": [
+        "水中雅章",
+        "和气杏未",
+        "山根绮",
+        "铃代纱弓",
+        "伊仓一惠",
+        "濑户麻沙美",
+        "高桥李依",
+        "青木瑠璃子",
+        "竹达彩奈",
+        "上田丽奈",
+        "花泽香菜",
+        "芹泽优"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://goddess-cafe.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1mb421B7Gi/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GQWH0MPQ7",
+          "area": "环大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:8e8ced92",
+      "title": "SHY 腼腆英雄 第2期",
+      "title_jp": "シャイ 第2期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5a153848cafcf8de81a8610b6b634011512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "超级英雄",
+        "战斗"
+      ],
+      "air": {
+        "raw": "7/1周一深夜",
+        "weekday": 1
+      },
+      "staff": {
+        "原作": "实树不气味 (少年Champion秋田书店)",
+        "导演": "安藤正臣",
+        "助理导演": "谷口工作",
+        "编剧": "中西泰博",
+        "动画人设": "田中雄一 高井里沙 末田晃大",
+        "动作导演": "诸贯哲朗",
+        "音乐": "椿山日南子",
+        "动画制作": "8bit"
+      },
+      "cast": [
+        "下地紫野",
+        "东山奈央",
+        "小岩井小鸟",
+        "杉田智和",
+        "能登麻美子",
+        "三木真一郎",
+        "铃代纱弓",
+        "村濑步",
+        "井上喜久子",
+        "羽多野涉",
+        "下野纮",
+        "上田瞳",
+        "田村睦心",
+        "日高里菜",
+        "土岐隼一",
+        "早见沙织",
+        "橘田泉"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://shy-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1QM4m1U7Px/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "viu",
+          "url": "https://www.viu.com/ott/hk/zh/vod/2382939",
+          "area": "香港"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137004",
+          "area": "台湾"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:896c1cde",
+      "title": "筋肉人 完美超人始祖篇",
+      "title_jp": "キン肉マン（完璧超人始祖編）",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/bf026efb24b9d09c277b7b29851ec766512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "超级英雄",
+        "战斗"
+      ],
+      "air": {
+        "raw": "7/7周日深夜",
+        "note": "4季度",
+        "weekday": 7
+      },
+      "staff": {
+        "原作": "水煮蛋 (周刊Playboy/集英社)",
+        "导演": "佐藤阳",
+        "副导演": "曾我准",
+        "编剧": "深见真",
+        "动画人设": "丸藤广贵",
+        "动画监制": "横田守",
+        "动作监制": "大张正己",
+        "音乐": "高梨康治",
+        "动画制作": "Production I.G"
+      },
+      "cast": [
+        "宫野真守",
+        "上坂堇",
+        "小野大辅",
+        "小西克幸",
+        "梶裕贵",
+        "关智一",
+        "笠间淳",
+        "小野贤章",
+        "安元洋贵",
+        "宫田俊哉",
+        "柿原彻也",
+        "吉野裕行",
+        "谷山纪章",
+        "间宫康弘",
+        "鹿糠光明",
+        "大冢明夫",
+        "小林亲弘",
+        "野岛健儿",
+        "桧山修之",
+        "富冈佑介",
+        "尾高庆安",
+        "石毛翔弥",
+        "神谷浩史",
+        "古川登志夫",
+        "杉田智和",
+        "太田真一郎",
+        "神谷明"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://kin29man-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1rt421g7go/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=130982",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:d5d33a6f",
+      "title": "妖精的尾巴 百年任务",
+      "title_jp": "FAIRY TAIL 100 YEARS QUEST",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/9c83739fc7efe9073f84835b293bf1a7512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "冒险",
+        "战斗",
+        "热血"
+      ],
+      "air": {
+        "raw": "7/7周日下午",
+        "weekday": 7
+      },
+      "staff": {
+        "原作": "真岛浩·上田敦夫 (MagazinePocket/讲谈社)",
+        "总导演": "石平信司",
+        "导演": "渡部稳宽",
+        "编剧": "富冈淳广",
+        "动画人设": "迫由里香",
+        "音乐": "高梨康治",
+        "动画制作": "J.C.STAFF"
+      },
+      "cast": [
+        "柿原彻也",
+        "平野绫",
+        "钉宫理惠",
+        "中村悠一",
+        "佐藤聪美",
+        "大原沙耶香",
+        "堀江由衣",
+        "铃代纱弓",
+        "麦人",
+        "梅原裕一郎",
+        "日笠阳子",
+        "内山夕实",
+        "山本格",
+        "浜田贤二"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.fairytail100yq.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Sn4y197q7/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iqiyi.com/a_n20ihgyik9.html",
+          "area": "大陆"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/20qa68wokup",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=119681",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全25话"
+    },
+    {
+      "id": "2024-07:f5b5b71f",
+      "title": "古连泰沙U",
+      "title_jp": "グレンダイザーU",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/3604f9ea73e8b323fea23442c4465f48512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "科幻",
+        "机战",
+        "超级系"
+      ],
+      "air": {
+        "raw": "7/5周五深夜",
+        "weekday": 5
+      },
+      "staff": {
+        "原作": "永井豪",
+        "总导演": "福田己津央",
+        "导演": "久藤瞬",
+        "编剧": "大河内一楼",
+        "脚本": "樋口达人",
+        "动画人设": "贞本义行",
+        "副人设": "Araki Mari",
+        "机体设计": "稻田航 AF_KURO 阿久津润一",
+        "音乐": "田中公平",
+        "动画制作": "GAINA"
+      },
+      "cast": [
+        "入野自由",
+        "下野纮",
+        "上坂堇",
+        "东山奈央",
+        "田中美海",
+        "户松遥",
+        "佐仓绫音",
+        "内田雄马",
+        "速水奖",
+        "桐本拓哉",
+        "子安武人",
+        "渡边明乃",
+        "高木涉",
+        "关智一"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://grendizer-official.net/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV18b421v7fS/"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全13话"
+    },
+    {
+      "id": "2024-07:e9fbbba6",
+      "title": "神之塔 第2期",
+      "title_jp": "神之塔 2nd SEASON",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/07f50a1a98bd51d3b4c0f76beef77e38512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "冒险",
+        "爬塔",
+        "战斗"
+      ],
+      "air": {
+        "raw": "7/7周日深夜",
+        "weekday": 7
+      },
+      "staff": {
+        "原作": "SIU (LINE Manga)",
+        "总导演": "竹内一义",
+        "导演": "铃木慧",
+        "编剧": "吉田惠里香",
+        "动画人设": "谷野美穗 北泽精吾 鹿岛巧光",
+        "音乐": "Kevin Penkin",
+        "动画制作": "Answer Studio"
+      },
+      "cast": [
+        "市川太一",
+        "内田雄马",
+        "渡部纱弓",
+        "岛村侑",
+        "宫下早纪",
+        "松田健一郎",
+        "白石兼斗",
+        "河西健吾",
+        "入江直树",
+        "阿部菜摘子",
+        "冈本信彦",
+        "早见沙织"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://tog-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV12J4m1u7dE/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22806007",
+          "area": "大陆"
+        },
+        {
+          "platform": "crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G6J0G49DR",
+          "area": "环大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全24话"
+    },
+    {
+      "id": "2024-07:7183386e",
+      "title": "贴纸小狗 第2期",
+      "title_jp": "りまわれ！こいぬ 第2期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/32cb10bbb057cac6bbef6af18d8699f9512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "汪星人",
+        "职场",
+        "日常"
+      ],
+      "air": {
+        "raw": "7/6周六早间",
+        "note": "泡面番"
+      },
+      "staff": {
+        "原作": "ukauka (Souffle/秋田书店)",
+        "导演": "池之谷爱",
+        "编剧": "池之谷爱",
+        "角色设计": "池之谷爱",
+        "音乐": "videobrother",
+        "制作": "PIERROT",
+        "动画制作": "Opera House"
+      },
+      "cast": [
+        "长绳麻理亚",
+        "樱井孝宏",
+        "潘惠美",
+        "金田朋子",
+        "山本和臣",
+        "福山润",
+        "小野大辅",
+        "竹内顺子",
+        "野中蓝",
+        "杉田智和",
+        "古川登志夫"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://harimaware-koinu-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV16S421d7Tj/"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:61df55f9",
+      "title": "甜甜私房猫 第5期",
+      "title_jp": "こねこのチー ポンポンらー夏休み",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/81dd7cdbb766bd22e31f160ef94cac80512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "喵星人",
+        "日常",
+        "治愈"
+      ],
+      "air": {
+        "raw": "7/19网络放送",
+        "web": true
+      },
+      "staff": {
+        "原作": "湖南彼方 (Morning/讲谈社)",
+        "导演": "草野公纪",
+        "编剧": "千叶美铃",
+        "副导演": "沓名健一",
+        "CG监制": "岩井敬祐 大谷僚冶 松田拓郎",
+        "音乐": "近藤研二 河野圭",
+        "动画制作": "MARZA动画星球"
+      },
+      "cast": [
+        "兴梠里美",
+        "白石凉子",
+        "坂本真绫",
+        "保村真",
+        "熊井统子",
+        "小山力也",
+        "芹泽优",
+        "田中爱美",
+        "国仲奏绘",
+        "爱河里花子",
+        "长泽美树",
+        "比嘉良介"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://koneko-chi.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1S1421C7LE/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "netflix",
+          "url": "https://www2.stage.netflix.com/title/81712502",
+          "area": "环大陆"
+        },
+        {
+          "platform": "netflix",
+          "url": "https://www2.stage.netflix.com/title/81712502"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:4e546e44",
+      "title": "拉面赤猫",
+      "title_jp": "ラーメン赤猫",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/471cbbb22c4101dbf58ce11a11e2f281512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "喵星人",
+        "美食",
+        "日常"
+      ],
+      "air": {
+        "raw": "7/4周四深夜",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "ANGYAMAN (少年Jump+/集英社)",
+        "导演": "清水久敏",
+        "副导演": "青岛昂希",
+        "编剧": "久保亨",
+        "动画人设": "千叶道德",
+        "总作监": "千叶道德",
+        "3D导演": "菅友彦",
+        "音乐": "松冈弘隆",
+        "动画制作": "E&H production"
+      },
+      "cast": [
+        "津田健次郎",
+        "杉山纪彰",
+        "村濑迪与",
+        "钉宫理惠",
+        "早见沙织",
+        "折原久留美"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://ramenakaneko.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1bD42177Vv/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=136647",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:c2e0a3c5",
+      "title": "擅长逃跑的殿下",
+      "title_jp": "逃げ上手の若君",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5efe046c9af6662fda816f036e901d49512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "历史",
+        "逃亡",
+        "复仇"
+      ],
+      "air": {
+        "raw": "7/6周六深夜",
+        "note": "2季度/分割",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "松井优征 (周刊少年Jump/集英社)",
+        "导演": "山崎雄太",
+        "编剧": "富田赖子",
+        "动画人设": "西谷泰史",
+        "总作监": "西谷泰史",
+        "副导演": "川上雄介",
+        "音乐": "GEMBI&立山秋航",
+        "动画制作": "CloverWorks"
+      },
+      "cast": [
+        "结川麻希",
+        "矢野妃菜喜",
+        "日野麻里",
+        "铃代纱弓",
+        "悠木碧",
+        "户谷菊之介",
+        "中村悠一",
+        "小西克幸"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://nigewaka.run/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1xi421e7Hb/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md21854215",
+          "area": "大陆"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/w0skb3wzb1",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=130958",
+          "area": "港台"
+        }
+      ],
+      "status": "hiatus",
+      "episodes": "P1=12话"
+    },
+    {
+      "id": "2024-07:40585c7e",
+      "title": "地下城里的人们",
+      "title_jp": "ダンジョンの中のひと",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e001abf87ed0ab489b3f82ceb206fa90512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "职场",
+        "奇妙日常"
+      ],
+      "air": {
+        "raw": "7/5周五深夜",
+        "weekday": 5
+      },
+      "staff": {
+        "原作": "双见醉 (webAction/双叶社)",
+        "导演": "山井纱也香",
+        "编剧": "竹内利光",
+        "动画人设": "中山裕美",
+        "音乐": "Pieru LASTorder",
+        "动画制作": "OLM"
+      },
+      "cast": [
+        "千本木彩花",
+        "铃代纱弓",
+        "楠见尚己",
+        "飞田展男",
+        "大冢芳忠",
+        "M·A·O",
+        "加藤涉",
+        "榊原优希",
+        "大冢明夫"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://dungeon-people.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1mr421c7QB/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22097384",
+          "area": "大陆"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=134927",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:e8f63f41",
+      "title": "杖与剑的魔剑谭",
+      "title_jp": "杖と剣のウィストリア",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/6d247ca84b532411885a07924d09c47e512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "魔法学园",
+        "战斗"
+      ],
+      "air": {
+        "raw": "7/7周日下午",
+        "weekday": 7
+      },
+      "staff": {
+        "原作": "大森藤之×青井圣 (別册少年Magazine/讲谈社)",
+        "导演": "吉原达矢",
+        "编剧": "吉原达矢",
+        "动画人设": "小野早香",
+        "总作监": "小野早香",
+        "音乐": "林友树",
+        "动画制作": "Actas BN Pictures"
+      },
+      "cast": [
+        "天崎滉平",
+        "关根明良",
+        "天野聪美",
+        "水中雅章",
+        "柿原彻也",
+        "Lynn",
+        "河西健吾",
+        "大久保瑠美",
+        "稻濑葵",
+        "浦和希",
+        "大野智敬",
+        "高桥伸也",
+        "田丸笃志",
+        "关智一",
+        "游佐浩二",
+        "铃木黎子",
+        "福山润",
+        "古川慎",
+        "雨宫天",
+        "大冢芳忠",
+        "大冢明夫"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://wistoria-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1wn4y1R7uL/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md23287785",
+          "area": "大陆"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/lyyvlqthw5",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137785",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:d722ee75",
+      "title": "这个世界漏洞百出",
+      "title_jp": "この世界は不完全すぎる",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4b4052c5e314ea19b3b08a107ce09e6a512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "游戏世界",
+        "debug"
+      ],
+      "air": {
+        "raw": "7/5周五深夜",
+        "weekday": 5
+      },
+      "staff": {
+        "原作": "左藤真通 (ComicDAYS/讲谈社)",
+        "导演": "马引圭",
+        "编剧": "安川正吾",
+        "动画人设": "赤堀重雄",
+        "音乐": "岩桥星实",
+        "动画制作": "100studio Studio Pallet"
+      },
+      "cast": [
+        "石川界人",
+        "矢野妃菜喜",
+        "川岛零士",
+        "高桥李依",
+        "小野大辅",
+        "冈本信彦",
+        "村上奈津实",
+        "熊谷健太郎",
+        "伊藤健太郎",
+        "谷山纪章",
+        "松田健一郎",
+        "田中千惠美"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://konofuka.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV19m42157EM/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=131185",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全13话"
+    },
+    {
+      "id": "2024-07:841e4e62",
+      "title": "异世界失格",
+      "title_jp": "異世界失格",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/4a2f3290a0660635a4a48e8a8d05d14c512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "穿越",
+        "奇妙冒险"
+      ],
+      "air": {
+        "raw": "7/9周二深夜",
+        "weekday": 2
+      },
+      "staff": {
+        "原作": "野田宏×若松卓宏 (Yawaraka Spirits/小学馆)",
+        "导演": "河合滋树",
+        "编剧": "中西泰博",
+        "动画人设": "稻吉智重 稻吉朝子",
+        "音乐": "末广健一郎",
+        "动画制作": "Atelier Pontdarc"
+      },
+      "cast": [
+        "神谷浩史",
+        "大久保瑠美",
+        "铃代纱弓",
+        "小市真琴",
+        "木野日菜",
+        "悠木碧",
+        "中原麻衣",
+        "岛崎信长",
+        "冈本信彦",
+        "小野大辅",
+        "小原好美",
+        "杉田智和",
+        "上田丽奈"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://isekaishikkaku.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Br421F7uG/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GXJHM3G7X",
+          "area": "环大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:7b1bf125",
+      "title": "精灵小姐瘦不了",
+      "title_jp": "エルフさんは痩せられない。",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e1650111602cb1df65f07a557c48027c512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "逆穿越",
+        "减肥",
+        "涩涩"
+      ],
+      "air": {
+        "raw": "7/6周六深夜",
+        "note": "全14话",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "Synecdoche (YoungChampion/秋田书店)",
+        "导演": "所俊克",
+        "动画人设": "佐藤胜行",
+        "编剧": "高林YU-KI",
+        "音乐": "渡部Cher",
+        "动画制作": "Elias"
+      },
+      "cast": [
+        "伊藤彩沙",
+        "石井孝英",
+        "长谷川玲奈",
+        "福原绫香",
+        "久保田未梦",
+        "德井青空",
+        "朝日奈丸佳",
+        "内田彩",
+        "小岩井小鸟",
+        "井口裕香",
+        "前田佳织里",
+        "岛田爱野",
+        "佐佐木未来"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://elyase-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1aH4y1N7D5/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137352",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:380bf12f",
+      "title": "鹿乃子乃子虎视眈眈",
+      "title_jp": "しかのこのこのここしたんたん",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/593b9ea8f2ca69d238b2cfb5c65f4cdb512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "校园",
+        "抽象",
+        "无厘头"
+      ],
+      "air": {
+        "raw": "7/7周日深夜",
+        "weekday": 7
+      },
+      "staff": {
+        "原作": "oshioshio (MagazinePocket/讲谈社)",
+        "导演": "太田雅彦",
+        "编剧": "青岛崇",
+        "动画人设": "辻村步",
+        "音乐": "三泽康广",
+        "动画制作": "WIT Studio"
+      },
+      "cast": [
+        "潘惠美",
+        "藤田咲",
+        "田边留依",
+        "和泉风花",
+        "久保由利香",
+        "土屋李央",
+        "赤崎千夏",
+        "鸟海浩辅"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.anime-shikanoko.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1T142127fv/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md23187923",
+          "area": "大陆"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/au4lp54q5c",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=138313",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:c666b614",
+      "title": "魔法少女与恶曾是敌人",
+      "title_jp": "かつて魔法少女と悪は敵対していた。",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/79738d896af060ea4b0f40a9ad67b3db512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "敌对恋",
+        "狗粮",
+        "宠溺"
+      ],
+      "air": {
+        "raw": "7/9周二晚间",
+        "note": "(全12话)[每话12min±]",
+        "weekday": 2
+      },
+      "staff": {
+        "原作": "藤原可可亚 (GanGanJOKER/SquareEnix)",
+        "导演": "大桥明代",
+        "编剧": "绫奈由仁子",
+        "动画人设": "饭冢晴子",
+        "音乐": "MAYUKO",
+        "动画制作": "BONES"
+      },
+      "cast": [
+        "小野友树",
+        "中原麻衣",
+        "三木真一郎",
+        "伊濑茉莉也",
+        "绿川光",
+        "铃村健一",
+        "川澄绫子",
+        "下野纮",
+        "东山奈央",
+        "山崎巧",
+        "土师孝也"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://mahoaku-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV14S421d7KZ/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md21827779",
+          "area": "大陆"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=136527",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:84ba3c8d",
+      "title": "2.5次元的诱惑",
+      "title_jp": "2.5次元の誘惑",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/703439d8e1748399ed734b0cf3e6bd7c512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "Cos",
+        "热血",
+        "涩涩"
+      ],
+      "air": {
+        "raw": "7/5周五晚间",
+        "note": "2季度/连续",
+        "weekday": 5
+      },
+      "staff": {
+        "原作": "桥本悠 (少年Jump+/集英社)",
+        "导演": "冈本英树",
+        "编剧": "吉冈孝夫",
+        "动画人设": "下谷智之",
+        "音乐": "堤博明",
+        "动画制作": "J.C.STAFF"
+      },
+      "cast": [
+        "榎木淳弥",
+        "前田佳织里",
+        "鬼头明里",
+        "铃代纱弓",
+        "渡部纱弓",
+        "山根绮",
+        "贯井柚佳",
+        "M·A·O",
+        "杉田智和"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://ririsa-official.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1tf421D7VP/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=134781",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全24话"
+    },
+    {
+      "id": "2024-07:ef23afc2",
+      "title": "百变的七仓同学 / 疑似后宫",
+      "title_jp": "疑似ハーレム",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2a9c8c2c224d4e4535b8001336fb4fcd512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "校园",
+        "恋爱喜剧"
+      ],
+      "air": {
+        "raw": "7/4周四深夜",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "齐藤祐 (少年Sunday/小学馆)",
+        "导演": "菊池聪延",
+        "编剧": "柿原优子",
+        "动画人设": "佐藤义久",
+        "音乐": "渡边刚",
+        "动画制作": "NOMAD"
+      },
+      "cast": [
+        "冈本信彦",
+        "早见沙织",
+        "鸣海舞",
+        "诹访部顺一",
+        "游佐浩二",
+        "阿保玛利亚",
+        "佐藤未奈子"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://gijiharem.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/bangumi/play/ep826378"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md21208526",
+          "area": "大陆"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22198701",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=136266",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:90b701e1",
+      "title": "我的妻子没有感情",
+      "title_jp": "僕の妻は感情がない",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7b13997e0079c3c6b7e9b147e31d426a512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "人机恋",
+        "日常",
+        "温馨"
+      ],
+      "air": {
+        "raw": "6/29周六深夜",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "杉浦次郎 (MF Comics/角川)",
+        "导演": "吉村文宏",
+        "编剧": "广田光毅",
+        "动画人设": "尤克里里善似郎",
+        "音乐": "佐久间奏&中村巴奈重 田渕夏海&樱井美希",
+        "动画制作": "手冢Production"
+      },
+      "cast": [
+        "丰永利行",
+        "稻垣好",
+        "青山吉能",
+        "芹泽优",
+        "松田利冴",
+        "若井友希"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://bokutsuma-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1wD421u7YQ/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=138127",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:5bc87b41",
+      "title": "前辈是伪娘",
+      "title_jp": "先輩はおとこのこ",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f31d160bfd3aaa23d3098f51fa877a52512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "女装",
+        "恋爱",
+        "友情"
+      ],
+      "air": {
+        "raw": "7/4周四深夜",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "pomu (LINE Manga)",
+        "导演": "柳伸亮",
+        "编剧": "富田赖子",
+        "动画人设": "新海翔斗",
+        "音乐": "桥本由香利",
+        "动画制作": "project No.9"
+      },
+      "cast": [
+        "梅田修一朗",
+        "关根明良",
+        "内田雄马",
+        "中原麻衣",
+        "前田佳织里"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://senpaiha-otokonoko.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1oy411B79A/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=131285",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:2c470913",
+      "title": "黄昏失焦",
+      "title_jp": "黄昏アウトフォーカス",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1f18da6ddaa02716594bdeb381fe2689512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "社团",
+        "摄影",
+        "BL"
+      ],
+      "air": {
+        "raw": "7/4周四深夜",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "jyanome (HoneyMilk/讲谈社)",
+        "导演": "渡部稳宽",
+        "编剧": "成田良美",
+        "动画人设": "菊地洋子",
+        "音乐": "宝野聪史 中野香梨",
+        "动画制作": "Studio DEEN"
+      },
+      "cast": [
+        "松冈祯丞",
+        "内田雄马",
+        "古川慎",
+        "中泽匡智",
+        "江口拓也",
+        "齐藤壮马",
+        "市川苍",
+        "柳晃平",
+        "大冢刚央",
+        "佐藤元",
+        "田所阳向",
+        "内匠靖明",
+        "伊东健人"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://tasogare-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV127421Z7vx/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=133842",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:d7e50f4b",
+      "title": "多数欠",
+      "title_jp": "多数欠",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/45770f4b566b7dbf596aedb2d7252865512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "死亡游戏",
+        "智斗"
+      ],
+      "air": {
+        "raw": "7/2周二深夜",
+        "note": "2季度/连续",
+        "weekday": 2
+      },
+      "staff": {
+        "原作": "宫川大河 (GANMA/ComicSmart)",
+        "导演": "佐藤龙雄",
+        "编剧": "佐藤龙雄",
+        "动画人设": "林奈美",
+        "副导演": "滨崎彻",
+        "音乐": "R·O·N",
+        "动画制作": "Satelight"
+      },
+      "cast": [
+        "上村祐翔",
+        "永濑安娜",
+        "浦和希",
+        "大铃功起",
+        "三上枝织",
+        "中岛由贵",
+        "小野大辅",
+        "笠间淳",
+        "森岛秀太",
+        "蓝原琴美",
+        "青木志贵",
+        "熊谷健太郎",
+        "KENN",
+        "津田健次郎",
+        "寺崎裕香",
+        "熊谷俊辉",
+        "丹羽哲士",
+        "铃代纱弓",
+        "石川界人",
+        "川岛如惠留",
+        "白井悠介",
+        "日笠阳子"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.vap.co.jp/tasuketsu_anime/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1wJ4m1A7mw/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/hk/title/81787948",
+          "area": "环大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全24话"
+    },
+    {
+      "id": "2024-07:efc918dc",
+      "title": "一击冲天 / 高尔夫物语",
+      "title_jp": "ライジングインパクト",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/449e7fc379e92e044cb26d36b3dc2f4c512995925.jpg",
+      "origin": "manga",
+      "tags": [
+        "高尔夫",
+        "校园",
+        "成长"
+      ],
+      "air": {
+        "raw": "S1=6/22网飞 S2=8/6网飞",
+        "web": true
+      },
+      "staff": {
+        "原作": "铃木央 (JumpComics/集英社)",
+        "导演": "难波日登志",
+        "脚本": "土屋理敬",
+        "动画人设": "押山清高",
+        "音乐": "横山克",
+        "动画制作": "Lay-duce"
+      },
+      "cast": [
+        "久野美咲",
+        "花守由美里",
+        "大地叶",
+        "种崎敦美",
+        "本渡枫",
+        "上村祐翔",
+        "内山夕实",
+        "竹本英史",
+        "武內骏辅",
+        "小西克幸"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.netflix.com/title/81563026"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1yi421U7eD/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/title/81563026",
+          "area": "环大陆"
+        },
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/title/81563026"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:d781d5dd",
+      "title": "愚物语&抚物语 (物语系列 OFF & MONSTER SEASON)",
+      "title_jp": "〈物語〉シリーズ オフ＆モンスターシーズン 愚物語＆撫物語",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/dc47a52c4a038d3b388f26821c7802a4512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "怪异",
+        "群像",
+        "外传"
+      ],
+      "air": {
+        "raw": "7/6周六晚间",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "西尾维新 (讲谈社BOX)",
+        "总导演": "新房昭之",
+        "导演": "吉泽翠",
+        "编剧": "东富耶子 新房昭之",
+        "动画人设": "渡边明夫",
+        "总作监": "渡边明夫 杉山延宽 宫井加奈",
+        "音乐": "神前晓",
+        "动画制作": "SHAFT"
+      },
+      "cast": [
+        "花泽香菜",
+        "井口裕香",
+        "早见沙织",
+        "水桥香织",
+        "井上麻里奈",
+        "加藤英美里",
+        "斋藤千和",
+        "泽城美雪",
+        "坂本真绫"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.monogatari-series.com/oms/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1tT42197sP/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137444",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全14话"
+    },
+    {
+      "id": "2024-07:1e5ba135",
+      "title": "你与我最后的战场 亦或是世界起始的圣战 第2期",
+      "title_jp": "キミと僕の最後の戦場、あるいは世界が始まる聖戦 Season II",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/87ebe26bcc19f4221efe82089d273807512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "魔法科技",
+        "敌对恋"
+      ],
+      "air": {
+        "raw": "7/10周三深夜",
+        "weekday": 3
+      },
+      "staff": {
+        "原作": "细音启 (Fantasia文库/角川)",
+        "导演": "稻叶友纪",
+        "编剧": "Studio Pallet",
+        "动画人设": "吉川佳织",
+        "总作监": "吉川佳织",
+        "音乐": "Elements Garden",
+        "动画制作": "Studio Pallet SILVER LINK."
+      },
+      "cast": [
+        "小林裕介",
+        "雨宫天",
+        "白城奈央",
+        "石原夏织",
+        "土岐隼一",
+        "花守由美里",
+        "和气杏未",
+        "泽城美雪",
+        "久川绫",
+        "榎木淳弥",
+        "富田美忧",
+        "竹达彩奈",
+        "笠间淳",
+        "绿川光",
+        "小原好美",
+        "关俊彦"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://kimisentv.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1a84y127uH/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22099673",
+          "area": "大陆"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22210378",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=126265",
+          "area": "港台"
+        }
+      ],
+      "status": "delayed",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:334a2089",
+      "title": "为何无人记得我的世界？",
+      "title_jp": "なぜ僕の世界を誰も覚えていないのか？",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/77f3001ea901e18638b2053601404a90512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "奇幻",
+        "战斗",
+        "恋爱"
+      ],
+      "air": {
+        "raw": "7/13周六晚间",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "细音启 (MF文库J/角川)",
+        "导演": "南川达马",
+        "编剧": "杉泽悟",
+        "动画人设": "加藤裕美",
+        "音乐": "Akiyoshi Yasuda",
+        "动画制作": "project No.9"
+      },
+      "cast": [
+        "千叶翔也",
+        "市之濑加那",
+        "白石晴香",
+        "Lynn",
+        "菱川花菜",
+        "山下诚一郎",
+        "铃代纱弓"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.nazeboku.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Nz421z7pU/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=134322",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:d7cf0e8c",
+      "title": "再见 地球",
+      "title_jp": "ばいばい、アース",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7385cd819b99d7bcc5c14c7106fc6e13512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "奇幻",
+        "冒险",
+        "战斗"
+      ],
+      "air": {
+        "raw": "7/12周五深夜",
+        "note": "全20话/分割",
+        "weekday": 5
+      },
+      "staff": {
+        "原作": "冲方丁 (角川文库/角川)",
+        "导演": "西片康人",
+        "副导演": "横手飒太",
+        "编剧": "吉野弘幸",
+        "动画人设": "日野优希",
+        "音乐": "Kevin Penkin",
+        "动画制作": "LIDENFILMS"
+      },
+      "cast": [
+        "菲鲁兹·蓝",
+        "内山昂辉",
+        "诹访部顺一",
+        "花江夏树",
+        "日野聪",
+        "早见沙织",
+        "榎木淳弥",
+        "小清水亚美",
+        "泽城美雪",
+        "津田健次郎",
+        "佐藤节二"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://bye2earth.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1XT421a78H/"
+        }
+      ],
+      "status": "hiatus",
+      "episodes": "P1=10话"
+    },
+    {
+      "id": "2024-07:597f4d94",
+      "title": "小市民系列",
+      "title_jp": "小市民シリーズ",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/c30f0ee3993d7e1cf307c0e4f26f411f512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "推理",
+        "日常",
+        "甜点"
+      ],
+      "air": {
+        "raw": "7/6周六深夜",
+        "note": "2季/分割",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "米泽穗信 (创元推理文库/东京创元社)",
+        "导演": "神户守",
+        "编剧": "大野敏哉",
+        "动画人设": "斋藤敦史",
+        "副人设": "具志坚真由",
+        "总作监": "具志坚真由",
+        "音乐": "小畑贵裕",
+        "动画制作": "Lapin Track"
+      },
+      "cast": [
+        "梅田修一朗",
+        "羊宫妃那",
+        "古川慎"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://shoshimin-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1sx4y1J7rD/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22097697",
+          "area": "大陆"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/iwklcb5vhl",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137326",
+          "area": "港台"
+        }
+      ],
+      "status": "hiatus",
+      "episodes": "P1=10话"
+    },
+    {
+      "id": "2024-07:44747541",
+      "title": "败犬女主太多啦",
+      "title_jp": "負けヒロインが多すぎる！",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/35d96aa29e8e06e0f7b9579ded48c59d512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "另类恋爱喜剧"
+      ],
+      "air": {
+        "raw": "7/13周六深夜",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "雨森焚火",
+        "插画": "伊右群 (GAGAGA文库/小学馆)",
+        "导演": "北村翔太郎",
+        "编剧": "横谷昌宏",
+        "动画人设": "川上哲也",
+        "副人设": "斋藤悠",
+        "音乐": "歌种歌菜",
+        "动画制作": "A-1 Pictures"
+      },
+      "cast": [
+        "梅田修一朗",
+        "远野光",
+        "若山诗音",
+        "寺泽百花",
+        "田中美海",
+        "种崎敦美",
+        "小林裕介"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://makeine-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1g442197jM/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=136968",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:4df11813",
+      "title": "不时轻声地以俄语遮羞的 邻座艾莉同学",
+      "title_jp": "時々ボソッとロシア語でデレる隣のアーリャさん",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/34194e6d865596880da37c74e4c71824512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "校园",
+        "恋爱喜剧"
+      ],
+      "air": {
+        "raw": "7/3周三深夜",
+        "weekday": 3
+      },
+      "staff": {
+        "原作": "灿灿SUN",
+        "插画": "momoco (Sneaker文库/角川)",
+        "导演": "伊藤良太",
+        "编剧": "伊藤良太",
+        "动画人设": "室田雄平",
+        "总作监": "室田雄平",
+        "音乐": "堤博明",
+        "动画制作": "动画工房"
+      },
+      "cast": [
+        "天崎滉平",
+        "上坂堇",
+        "丸冈和佳奈",
+        "藤井雪代",
+        "会泽纱弥",
+        "河濑茉希",
+        "长谷川育美",
+        "石川界人",
+        "青山吉能",
+        "酒井广大",
+        "市川太一"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://roshidere.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1wz42127fd/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22053031",
+          "area": "大陆"
+        },
+        {
+          "platform": "viu",
+          "url": "https://www.viu.com/ott/hk/zh/vod/2381340",
+          "area": "香港"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=135735",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:ae5a7864",
+      "title": "义妹生活",
+      "title_jp": "義妹生活",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7e2747037fc9168bcbb7254f44b8c905512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "兄妹",
+        "家庭",
+        "恋爱"
+      ],
+      "air": {
+        "raw": "7/4周四晚间",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "三河Ghost",
+        "插画": "Hiten (MF文库J/角川)",
+        "导演": "上野壮大",
+        "编剧": "广田光毅",
+        "动画人设": "仁井学",
+        "音乐": "CITOCA",
+        "动画制作": "Studio DEEN"
+      },
+      "cast": [
+        "天崎滉平",
+        "中岛由贵",
+        "铃木实里",
+        "铃木爱唯",
+        "滨野大辉",
+        "小林亲弘",
+        "上田丽奈"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://gimaiseikatsu-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1f4421X7T1/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G0XHWM190",
+          "area": "环大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:c302dae8",
+      "title": "无法割舍恋情的双胞胎",
+      "title_jp": "恋は双子で割り切れない",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/28bef099734f9380b102677c8df22e00512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "双子三角恋",
+        "胃疼"
+      ],
+      "air": {
+        "raw": "7/10周三深夜",
+        "weekday": 3
+      },
+      "staff": {
+        "原作": "高村资本",
+        "插画": "ALMIC (电击文库/角川)",
+        "导演": "中西基树",
+        "编剧": "横手美智子",
+        "动画人设": "渡边舞",
+        "音乐": "歌种歌菜",
+        "动画制作": "ROLL2"
+      },
+      "cast": [
+        "坂田将吾",
+        "后本萌叶",
+        "内田真礼",
+        "池田海咲",
+        "福原克己",
+        "大野柚布子",
+        "石原夏织"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://futakire.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1A4421D7nY/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G5PHNM9EJ",
+          "area": "环大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:0581b1e0",
+      "title": "身为VTuber的我 因为忘记关台而成了传说",
+      "title_jp": "VTuberなんだが配信切り忘れたら伝説になってた",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/93d75b759b88c3fcaff4a09537850515512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "VTB",
+        "反差",
+        "贴贴"
+      ],
+      "air": {
+        "raw": "7/7周日深夜",
+        "weekday": 7
+      },
+      "staff": {
+        "原作": "七斗七",
+        "插画": "盐kazunoko (Fantasia文库/角川)",
+        "导演": "朝冈卓矢",
+        "编剧": "赤尾凸",
+        "动画人设": "岩崎令奈",
+        "总作监": "岩崎令奈",
+        "音乐": "铃木真人 半田翼",
+        "动画制作": "TNK"
+      },
+      "cast": [
+        "佐仓绫音",
+        "水野朔",
+        "Machico",
+        "菊池纱矢香",
+        "小林优",
+        "诸星堇",
+        "大桥彩香",
+        "日笠阳子",
+        "田所梓",
+        "M·A·O",
+        "茅野爱衣"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://vden.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Fy411z7S3/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=129725",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:7efcc221",
+      "title": "魔导具师妲莉亚不向人低头",
+      "title_jp": "魔導具師ダリヤはうつむかない",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/f21c1418535161ea6b996d14a451d4f6512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "转生",
+        "大女主",
+        "奋斗"
+      ],
+      "air": {
+        "raw": "7/6周六晚间",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "甘岸久弥 / 插画：景 (MF Books/角川)",
+        "导演": "久保洋祐",
+        "编剧": "东出祐一郎",
+        "动画人设": "栗田聪美",
+        "音乐": "大谷幸",
+        "动画制作": "台风Graphics Imagica Infos"
+      },
+      "cast": [
+        "大西沙织",
+        "田丸笃志",
+        "饭田里穗",
+        "松田健一郎",
+        "和泉风花",
+        "高桥广树",
+        "山口由里子",
+        "大野智敬",
+        "成田剑"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://dahliya-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1vy411q7qm/"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:d592c426",
+      "title": "异世界悠闲纪行 边养娃边当冒险者",
+      "title_jp": "異世界ゆるり紀行 ～子育てしながら冒険者します",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a31b59090838e81303b6fc069d5d16b5512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "转生",
+        "冒险",
+        "带娃"
+      ],
+      "air": {
+        "raw": "7/7周日深夜",
+        "weekday": 7
+      },
+      "staff": {
+        "原作": "水无月静琉 (AlphaPolis)",
+        "导演": "浊川敦",
+        "编剧": "前川淳",
+        "动画人设": "中野裕纪",
+        "音乐": "铃木晓也",
+        "动画制作": "EMT Squared"
+      },
+      "cast": [
+        "白井悠介",
+        "铃木爱奈",
+        "花井美春",
+        "户松遥"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://isekai-yururi-anime.jp/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1aE421j7Yu/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=136694",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:12e2f6a5",
+      "title": "魔王军最强的魔术师是人类",
+      "title_jp": "魔王軍最強の魔術師は人間だった",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/02538e1608a10eb2354c5d02a90f1531512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "转生",
+        "魔法",
+        "战争"
+      ],
+      "air": {
+        "raw": "6/26周三晚间",
+        "weekday": 3
+      },
+      "staff": {
+        "原作": "羽田辽亮 (双叶社)",
+        "导演": "长滨亘彦",
+        "编剧": "待田堂子",
+        "动画人设": "末冈正美",
+        "音乐": "山本康太",
+        "动画制作": "studio A-CAT"
+      },
+      "cast": [
+        "福山润",
+        "立花日菜",
+        "伊藤静",
+        "石见舞菜香",
+        "和气杏未",
+        "利根健太朗",
+        "村上真夏",
+        "内山夕实",
+        "Choo"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://maougun-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Ab421p7VC/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137484",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:4dcbe607",
+      "title": "靠废柴技能状态异常 成为最强的我将蹂躏一切",
+      "title_jp": "ハズレ枠の【状態異常スキル】で 最強になった俺がすべてを蹂躙するまで",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/baf7d62a2c6b783c4e318d09a83cbce9512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "穿越",
+        "冒险",
+        "复仇"
+      ],
+      "air": {
+        "raw": "7/4周四深夜",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "篠崎芳/插画：KWKM (Overlap文库/Overlap)",
+        "导演": "福田道生",
+        "编剧": "中西泰博",
+        "动画人设": "桥立佳奈",
+        "总作监": "桥立佳奈",
+        "音乐": "斋木达彦",
+        "制作协力": "SynergySP",
+        "动画制作": "Seven Arcs"
+      },
+      "cast": [
+        "铃木崚汰",
+        "宫下早纪",
+        "津久井彩文",
+        "上田瞳",
+        "和多田美咲",
+        "小清水亚美",
+        "汐入明日香",
+        "奈波果林",
+        "水中雅章",
+        "KENN",
+        "长绳麻理亚",
+        "平山笑美",
+        "山下大辉",
+        "早见沙织",
+        "前田佳织里",
+        "诹访部顺一"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://hazurewaku-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1S1421C7FZ/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "viu",
+          "url": "https://www.viu.com/ott/hk/zh/vod/2381953",
+          "area": "香港"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137492",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:7eea585b",
+      "title": "我要招架一切 反误解的世界最强想成为冒险者",
+      "title_jp": "俺は全てを【パリイ】する 〜逆勘違いの世界最強は冒険者になりたい〜",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5183c0ceec3d96decce8fab6be2065d6512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "冒险",
+        "战斗",
+        "喜剧"
+      ],
+      "air": {
+        "raw": "7/4周四深夜",
+        "weekday": 4
+      },
+      "staff": {
+        "原作": "锅敷 (Earth Star Novel)",
+        "导演": "福山大",
+        "编剧": "村越繁",
+        "动画人设": "野间千贺子",
+        "副人设": "大桥俊明",
+        "音乐": "斋木达彦 Beau Damian",
+        "动画制作": "OLM"
+      },
+      "cast": [
+        "滨野大辉",
+        "前川凉子",
+        "森奈奈子",
+        "村濑步",
+        "武内骏辅",
+        "山野井仁",
+        "寺岛惇太",
+        "三木真一郎",
+        "三宅健太",
+        "丰口惠美",
+        "关俊彦",
+        "宇垣秀成",
+        "羽多野涉"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://parry-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1z7421R72y/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=136326",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:34a2490a",
+      "title": "大叔新人冒险者 被最强小队拼死锻炼后无敌",
+      "title_jp": "新米オッサン冒険者、 最強パーティに死ぬほど鍛えられて無敵になる。",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/49cc108876b7c4058ab3d0d0cff4bf3c512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "冒险",
+        "战斗",
+        "喜剧"
+      ],
+      "air": {
+        "raw": "7/1周一深夜",
+        "weekday": 1
+      },
+      "staff": {
+        "原作": "岸马kiraku (HobbyJapan)",
+        "导演": "片贝慎",
+        "编剧": "土田霞",
+        "动画人设": "江口麻里",
+        "音乐": "大隅知宇",
+        "动画制作": "梦太Company"
+      },
+      "cast": [
+        "佐藤拓也",
+        "大西沙织",
+        "三宅健太",
+        "丰永利行",
+        "久野美咲",
+        "下地紫野",
+        "木村良平",
+        "德留慎乃佑",
+        "长冈龙步",
+        "小西克幸",
+        "住永侑太",
+        "一条和矢"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://shinmaiossan-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Pz421a77K/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=131479",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:7a693bc2",
+      "title": "从路人角色开始的探索英雄谭",
+      "title_jp": "モブから始まる探索英雄譚",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/95fe2ccf519d11e5fba2a7e208808789512995925.jpg",
+      "origin": "novel",
+      "tags": [
+        "现代奇幻",
+        "战斗"
+      ],
+      "air": {
+        "raw": "7/6周六晚间",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "海翔 / 插画：ALMIC (HJ文库/HobbyJapan)",
+        "导演": "小林智树",
+        "编剧": "笔安一幸",
+        "动画人设": "安田祥子",
+        "音乐": "井内启二",
+        "动画制作": "月虹"
+      },
+      "cast": [
+        "保住有哉",
+        "和气杏未",
+        "花泽香菜",
+        "相良茉优",
+        "青山吉能",
+        "北守彩香",
+        "辻森梓咲"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://mobkara.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Qf421f7Eh/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=137102",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:68ef1aae",
+      "title": "尼尔 自动人形 Ver1.1a 第2期",
+      "title_jp": "NieR:Automata Ver1.1a 2nd Season",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/45063daa1c8c2ac19f632da3bbb42136512995925.jpg",
+      "origin": "game",
+      "tags": [
+        "科幻",
+        "末世",
+        "战争"
+      ],
+      "air": {
+        "raw": "7/5周五深夜",
+        "weekday": 5
+      },
+      "staff": {
+        "原作": "Square Enix",
+        "导演": "益山亮司",
+        "编剧": "横山太郎 益山亮司",
+        "动画人设": "中井准",
+        "总作监": "中井准",
+        "动作指导": "稻田正辉",
+        "音乐": "MONACA",
+        "动画制作": "A-1 Pictures"
+      },
+      "cast": [
+        "石川由依",
+        "花江夏树",
+        "诹访彩花",
+        "安元洋贵",
+        "秋山馨",
+        "悠木碧",
+        "加纳千秋",
+        "矶部惠子",
+        "初美玛丽",
+        "种崎敦美",
+        "白石凉子"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://nierautomata-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1W142117Gn/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28435377",
+          "area": "大陆"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28480934",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=123022",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全12话"
+    },
+    {
+      "id": "2024-07:c2e922c6",
+      "title": "亚托莉 -我挚爱的时光-",
+      "title_jp": "ATRI -My Dear Moments-",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/85f7b88bd339d5382277ca1781b89155512995925.jpg",
+      "origin": "game",
+      "tags": [
+        "仿生机器人",
+        "恋爱"
+      ],
+      "air": {
+        "raw": "7/13周六深夜",
+        "weekday": 6
+      },
+      "staff": {
+        "企划": "ANIPLEX.EXE",
+        "原作": "FrontWing&枕",
+        "导演": "加藤诚",
+        "编剧": "花田十辉",
+        "剧情原案": "绀野Asta",
+        "人设原案": "Yusano&基4",
+        "动画人设": "佐藤道雄",
+        "总作监": "佐藤道雄",
+        "音乐": "松本文纪",
+        "动画制作": "TROYCA"
+      },
+      "cast": [
+        "小野贤章",
+        "赤尾光",
+        "高桥未奈美",
+        "细谷佳正",
+        "日笠阳子",
+        "春野杏"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://atri-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV13J4m1g79S/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22097455",
+          "area": "大陆"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22099155",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全13话"
+    },
+    {
+      "id": "2024-07:215aa294",
+      "title": "天穗之咲稻姬",
+      "title_jp": "天穂のサクナヒメ",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/fe488ccbc97d6313b5fd4d1f74ec9ebc512995925.jpg",
+      "origin": "game",
+      "tags": [
+        "神魔",
+        "种田",
+        "冒险"
+      ],
+      "air": {
+        "raw": "7/6周六深夜",
+        "weekday": 6
+      },
+      "staff": {
+        "原作": "Edelweiss",
+        "导演": "吉原正行",
+        "编剧": "花田十辉",
+        "副导演": "藤井康雄",
+        "人设原案": "村山龙大",
+        "动画人设": "藤岛未央",
+        "总作监": "水野纱世",
+        "音乐": "藤泽庆昌",
+        "动画制作": "P.A.WORKS"
+      },
+      "cast": [
+        "大空直美",
+        "衣川里佳",
+        "鸣海崇志",
+        "矢野龙太",
+        "久保田光",
+        "前田聪马",
+        "古贺葵",
+        "桃河里香",
+        "各务立基",
+        "小日向美和",
+        "龟山雄慈"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://sakuna-anime.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1P7421f736/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22053155",
+          "area": "大陆"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=138263",
+          "area": "港台"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全13话"
+    },
+    {
+      "id": "2024-07:271f67ed",
+      "title": "德里科的托儿所",
+      "title_jp": "Delico's Nursery / デリコズ・ナーサリー",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/34c79c77684bdbb67630707464a5dc19512995925.jpg",
+      "origin": "other",
+      "origin_note": "舞台剧衍生",
+      "tags": [
+        "吸血鬼",
+        "悬疑",
+        "带娃"
+      ],
+      "air": {
+        "raw": "8/7周三深夜",
+        "weekday": 3
+      },
+      "staff": {
+        "原作": "末满健一",
+        "编剧": "末满健一",
+        "导演": "锦织博",
+        "人设原案": "荒野",
+        "动画人设": "伊东叶子",
+        "总作监": "伊东叶子",
+        "音乐": "和田俊辅",
+        "动画制作": "J.C.STAFF"
+      },
+      "cast": [
+        "森田成一",
+        "小西克幸",
+        "下野纮",
+        "佐藤拓也",
+        "日高里菜",
+        "小原好美",
+        "伊藤彩沙",
+        "福沙奈惠",
+        "和久井优",
+        "安济知佳"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://delicosnursery.com/"
+        },
+        {
+          "kind": "pv",
+          "url": "https://www.bilibili.com/video/BV1Ni421S71t/"
+        }
+      ],
+      "streams": [
+        {
+          "platform": "crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GKEH2G04K",
+          "area": "环大陆"
+        }
+      ],
+      "status": "finished",
+      "episodes": "全13话"
+    },
+    {
+      "id": "2024-07:720a25db",
+      "title": "JOCHUM",
+      "title_jp": "ジェオチャム",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e69d378bc49f0ed41f07c6023e8c5eb1512995925.jpg",
+      "origin": "other",
+      "origin_note": "吉祥物形象衍生",
+      "tags": [
+        "三丽鸥",
+        "奇妙日常"
+      ],
+      "air": {
+        "note": "泡面番"
+      },
+      "staff": {
+        "原作": "三丽鸥",
+        "导演": "作田弹",
+        "编剧": "加藤阳一",
+        "动画制作": "Fanworks"
+      },
+      "cast": [
+        "野口百合",
+        "竹田海渡",
+        "草野太一",
+        "吉村那奈美",
+        "宇野翔真",
+        "川口樱",
+        "石桥桃",
+        "杉山优斗",
+        "山崎真花",
+        "天希花音",
+        "三野雄大"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://jochum.sanrio.co.jp/"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:11e575be",
+      "title": "现代误译",
+      "title_jp": "現代誤訳",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/1552b4af89f34cb9f255cb5fdaa2f9c2512995925.jpg",
+      "origin": "other",
+      "origin_note": "声优短剧衍生",
+      "tags": [
+        "名言",
+        "错译",
+        "短剧"
+      ],
+      "air": {
+        "raw": "7/6周六深夜",
+        "note": "泡面番"
+      },
+      "staff": {
+        "企划": "超电导dB",
+        "导演": "津田健次郎 浪川大辅",
+        "编剧": "岩井勇气",
+        "音乐": "ChibaNyan",
+        "动画制作": "ILCASHIPS"
+      },
+      "cast": [
+        "津田健次郎",
+        "浪川大辅",
+        "下野纮",
+        "梶裕贵",
+        "内山昂辉",
+        "山下大辉",
+        "宫野真守"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://gendai-goyaku.com/"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:e6351e91",
+      "title": "暗芝居 第13期",
+      "title_jp": "闇芝居 十三期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/e049ef7f789276c885d0658e381a3651512995925.jpg",
+      "origin": "other",
+      "origin_note": "都市传说衍生画剧",
+      "tags": [
+        "怪谈",
+        "都市传说"
+      ],
+      "air": {
+        "raw": "7/14周日深夜",
+        "note": "泡面番"
+      },
+      "staff": {
+        "演出": "船田晃",
+        "脚本": "熊本浩武 佐佐木充郭 吉川兆二 青木砂织 小佐野弹",
+        "作画": "日暮桃花 jimmy 海老原优 本乡诗乃 西山Hiroshi&rie 冈田真 山川典夫",
+        "协力": "ILCASHIPS LeonStudio",
+        "制作": "ILCA"
+      },
+      "cast": [
+        "津田宽治",
+        "高畑琴美",
+        "新纳多朗",
+        "松林慎司",
+        "清水优",
+        "山口贵也",
+        "星野勇太",
+        "相泽梨纱",
+        "恋汐林檎"
+      ],
+      "links": [
+        {
+          "kind": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/yamishibai13/"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:09c04481",
+      "title": "新 狼与香辛料",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d8840781422558a84ea3f7d27934c37e512995925.jpg",
+      "continuing": true,
+      "status": "finished",
+      "episodes": "全25话",
+      "air": {
+        "weekday": 1
+      },
+      "streams": [
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/title/81768918",
+          "area": "环大陆"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:1cfefe3c",
+      "title": "关于我转生变成史莱姆这档事 第3期",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d3f680b43c412bbe2bacd026afb68373512995925.jpg",
+      "continuing": true,
+      "status": "finished",
+      "episodes": "全24话",
+      "air": {
+        "weekday": 5
+      },
+      "streams": [
+        {
+          "platform": "viu",
+          "url": "https://www.viu.com/ott/hk/zh/vod/2382026",
+          "area": "香港"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/z2kgzxx3xl",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=128514",
+          "area": "港台"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:dbd016e8",
+      "title": "乌鸦不择主",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/a85ec50a77b66a84fb0225b8541240b0512995925.jpg",
+      "continuing": true,
+      "status": "finished",
+      "episodes": "全20话",
+      "air": {
+        "weekday": 6
+      }
+    },
+    {
+      "id": "2024-07:e5223db2",
+      "title": "杀手寓言",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/7bd1c5fb64f2ff89e60fa72b66ba8d80512995925.jpg",
+      "continuing": true,
+      "status": "finished",
+      "episodes": "全25话",
+      "air": {
+        "weekday": 6
+      }
+    },
+    {
+      "id": "2024-07:0825a611",
+      "title": "Wonderful 光之美少女",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/2619870609c7f6730354051e50fd13dd512995925.jpg",
+      "continuing": true,
+      "status": "finished",
+      "episodes": "全50话",
+      "air": {
+        "weekday": 7
+      }
+    },
+    {
+      "id": "2024-07:58fc0379",
+      "title": "新干线变形机器人 改变世界",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/192f0ae9bdad870aa8f521aa57bd68b0512995925.jpg",
+      "continuing": true,
+      "status": "finished",
+      "episodes": "全39话",
+      "air": {
+        "weekday": 7
+      }
+    },
+    {
+      "id": "2024-07:e837cefb",
+      "title": "夜樱家的大作战",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/58784b248314cfc2bb523d5b2de99ad7512995925.jpg",
+      "continuing": true,
+      "status": "finished",
+      "episodes": "全27话",
+      "air": {
+        "weekday": 7
+      },
+      "streams": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md22134462",
+          "area": "大陆"
+        },
+        {
+          "platform": "iqiyi",
+          "url": "https://www.iq.com/album/mudpxga29t",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=129301",
+          "area": "港台"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:9fcc9dfb",
+      "title": "恶魔的破坏",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/b345af3a1619e872dc88695b50e116e1512995925.jpg",
+      "continuing": true,
+      "air": {
+        "web": true
+      },
+      "streams": [
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=140064",
+          "area": "港台"
+        },
+        {
+          "platform": "bahamut",
+          "url": "https://acg.gamer.com.tw/acgDetail.php?s=140064"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:48a8db4f",
+      "title": "Code Geass 夺还的罗塞",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/d46b3bfd16c0772ee6d608993a9b5346512995925.jpg",
+      "continuing": true,
+      "air": {
+        "web": true
+      },
+      "streams": [
+        {
+          "platform": "disney_plus",
+          "url": "https://www.disneyplus.com/zh-hk/series/code-geass-roze-of-the-recapture/4XHzb6tQBRtd",
+          "area": "环大陆"
+        },
+        {
+          "platform": "disney_plus",
+          "url": "https://www.disneyplus.com/zh-hk/series/code-geass-roze-of-the-recapture/4XHzb6tQBRtd"
+        }
+      ]
+    },
+    {
+      "id": "2024-07:937345f9",
+      "title": "拳愿阿修罗 第2期 Part.2",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/5bd52894ad1435312872b5229a082eff512995925.jpg",
+      "continuing": true,
+      "air": {
+        "web": true
+      },
+      "streams": [
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/title/80992228",
+          "area": "环大陆"
+        },
+        {
+          "platform": "netflix",
+          "url": "https://www.netflix.com/title/80992228"
+        }
+      ]
+    }
+  ]
+}
