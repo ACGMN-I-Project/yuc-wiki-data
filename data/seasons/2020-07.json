@@ -4,7 +4,7 @@
   "season": "2020-07",
   "source_url": "https://yuc.wiki/202007/",
   "updated_at": "2020-06-27",
-  "built_at": "2026-12-21T15:36:27Z",
+  "built_at": "2026-12-21T17:48:33Z",
   "count": 22,
   "items": [
     {
@@ -372,9 +372,9 @@
           "label": "1期正片"
         },
         {
-          "kind": "related",
+          "kind": "pv",
           "url": "https://www.bilibili.com/video/BV18Q4y1P7YS",
-          "label": "2期PV"
+          "label": "2期PV→"
         }
       ],
       "streams": [
@@ -512,9 +512,9 @@
           "label": "1期正片"
         },
         {
-          "kind": "related",
+          "kind": "pv",
           "url": "https://www.bilibili.com/bangumi/play/ep328994",
-          "label": "2期PV"
+          "label": "2期PV→"
         }
       ],
       "streams": [
@@ -839,9 +839,9 @@
           "label": "1期正片"
         },
         {
-          "kind": "related",
+          "kind": "pv",
           "url": "https://www.bilibili.com/video/BV1EV411k7Qq",
-          "label": "2期PV"
+          "label": "2期PV→"
         }
       ],
       "streams": [

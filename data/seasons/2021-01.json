@@ -4,7 +4,7 @@
   "season": "2021-01",
   "source_url": "https://yuc.wiki/202101/",
   "updated_at": "2020-12-29",
-  "built_at": "2026-12-21T15:36:27Z",
+  "built_at": "2026-12-21T17:48:33Z",
   "count": 55,
   "items": [
     {
@@ -863,7 +863,7 @@
           "url": "https://7-taizai.net/"
         },
         {
-          "kind": "cm",
+          "kind": "pv",
           "url": "https://www.bilibili.com/av885393168",
           "label": "CM&PV1"
         }
@@ -2149,7 +2149,7 @@
           "url": "https://kumo-anime.com/"
         },
         {
-          "kind": "cm",
+          "kind": "pv",
           "url": "https://www.bilibili.com/av755285353",
           "label": "CM&PV1"
         }
